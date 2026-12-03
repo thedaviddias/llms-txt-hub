@@ -1,0 +1,47 @@
+---
+category: 'developer-tools'
+description: 'Open-source document scanner and image viewer for web apps: straighten, crop and clean up photos of receipts, invoices and more. JavaScript, Vue and React.'
+llmsFullUrl: 'https://paperpic.dev/llms-full.txt'
+llmsUrl: 'https://paperpic.dev/llms.txt'
+name: 'PaperPic'
+publishedAt: '2026-12-03'
+website: 'https://paperpic.dev/'
+---
+
+# PaperPic
+
+Open\-source document scanner and image viewer for web apps: straighten, crop and clean up photos of receipts, invoices and more\. JavaScript, Vue and React\.
+
+## About PaperPic
+
+PaperPic is an open-source document scanner and image viewer for web apps. Users straighten, crop and clean up photos of receipts, invoices and other documents, and reviewers read them with zoom. It runs in the browser with no server, and has no runtime dependencies in the core.
+
+## Features
+
+- **Straighten** photos taken at an angle: the viewer finds the document and returns a flat page
+- **Crop**, **rotate** and **flip**
+- **Clean up** into gray or crisp black and white without shadows
+- **Redact** an account number or a signature
+- **Viewer** with zoom, pan and fit to width or height
+- **Undo and redo** every edit, then get the result as a `Blob`
+- **Private**: the image stays on the device until your code sends it
+- **Accessible**: keyboard shortcuts and screen reader announcements
+
+## Packages
+
+- `@paperpic/core`: plain JavaScript or any framework
+- `@paperpic/vue`: Vue 3.5 or newer
+- `@paperpic/react`: React 19 or newer
+
+## llms.txt
+
+- [llms.txt](https://paperpic.dev/llms.txt) lists every docs page with its description and a link to its Markdown version.
+- [llms-full.txt](https://paperpic.dev/llms-full.txt) holds every page in a single file.
+
+## Getting Started
+
+```
+npm install @paperpic/core
+```
+
+Coding agents can also install the PaperPic skill with `npx skills add paperpic/paperpic`, or read the docs through [Context7](https://context7.com/paperpic/paperpic).
