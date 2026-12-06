@@ -14237,5 +14237,14 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.xugj520.cn&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Quantova",
+    "domain": "https://quantova.org/",
+    "description": "Quantova is a post quantum Layer 1 blockchain. Every account, signature, consensus vote and key exchange uses the NIST standardized post quantum algorithms from the genesis block, with no elliptic curve cryptography anywhere.",
+    "llmsTxtUrl": "https://quantova.org/llms.txt",
+    "category": "security-identity",
+    "favicon": "https://www.google.com/s2/favicons?domain=quantova.org&sz=128",
+    "publishedAt": "2026-12-07"
   }
 ]
