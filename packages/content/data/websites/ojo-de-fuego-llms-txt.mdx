@@ -1,0 +1,30 @@
+---
+name: 'Ojo de Fuego'
+description: 'Free tracker of firefighter public job calls (oposiciones de bombero) in Spain, with official documents per call, a public API and an MCP server. Content in Spanish.'
+website: 'https://ojodefuego.com'
+llmsUrl: 'https://ojodefuego.com/llms.txt'
+category: 'international'
+publishedAt: '2026-12-07'
+---
+
+# Ojo de Fuego
+
+Ojo de Fuego follows firefighter selection processes (oposiciones de bombero) across Spain. Each call has its own record with status, number of positions, deadlines and links to the official documents published in state, regional and provincial gazettes. It also lists firefighter positions already approved in public employment offers but not yet called. The site is in Spanish and is run by a firefighter based in Cádiz.
+
+## Key Focus Areas
+
+- Radar of firefighter calls: free, no account needed
+- One record per call, with the official documents and the date sources were last checked
+- Firefighter positions approved but not yet called
+- Citable figures with source and date, plus open CSV data (CC BY 4.0)
+- Optional study area with questions from official exams (subscription)
+
+## Agent Surfaces
+
+- **MCP server**: `https://ojodefuego.com/mcp`
+- **Public API (OpenAPI)**: `https://ojodefuego.com/api/publico/openapi.json`
+- **Docs for AI assistants**: `https://ojodefuego.com/ia`
+
+## About llms.txt Implementation
+
+The `llms.txt` is written in Spanish. It gives the live counts of the Radar (processes, documents, administrations), then lists the main sections: the Radar and its records, calls by region, fire services census, approved-but-not-called positions, citable figures, guides, regulations and tools. It states that the official publication always prevails over what the site shows.
