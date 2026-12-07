@@ -1,0 +1,46 @@
+---
+category: 'developer-tools'
+description: 'A speech-to-text API that bills only for the speech it hears. File upload or live word stream. Start free with no email or card; then $0.10 per speech-hour.'
+llmsFullUrl: ''
+llmsUrl: 'https://verbi.services/llms.txt'
+name: 'Verbi — speech-to-text API'
+publishedAt: '2026-12-07'
+website: 'https://verbi.services/?s=llmstxthub'
+---
+
+# Verbi — speech\-to\-text API
+
+A speech\-to\-text API that bills only for the speech it hears\. File upload or live word stream\. Start free with no email or card; then $0\.10 per speech\-hour\.
+
+## What Verbi is
+
+Verbi is a speech-to-text API for files and live audio. Send a file in one HTTP call and get the complete transcript back in the same response, or stream live audio over a WebSocket: words show while they are spoken, then settle into text as accurate as a file's.
+
+## Billing
+
+Verbi bills only for the speech it hears. Silence is free, so a microphone can stay open all day.
+
+- **Price**: a flat $0.10 per speech-hour, prepaid from $1
+- **Free tier**: 2 speech-hours a month; 10 a month plus a one-time 20 hours with a verified email
+
+## Features
+
+- **Languages**: 25 European languages, with language detection
+- **Speakers**: speaker labels on files and live streams
+- **Timing**: word timestamps with confidence, and SRT/VTT captions
+- **Glossary**: rare names and terms spelled the way they are typed
+- **Sounds**: music, singing and everyday sounds, each with its start and end
+- **Privacy**: nothing is retained, not the audio, not the transcript, not a voiceprint
+
+## About the llms.txt
+
+The whole product is documented in one file an AI coding agent can read and integrate from: `https://verbi.services/llms.txt.` A second page, `https://verbi.services/tips-and-quirks.txt,` covers advanced techniques and daily running. The OpenAPI contract is at `https://verbi.services/api/openapi.yaml.`
+
+## Getting started
+
+One POST mints an API key, with no email and no card:
+
+```
+VERBI_KEY=$(curl -s -XPOST "https://verbi.services/v1/signup" | python3 -c 'import sys,json;print(json.load(sys.stdin)["api_key"])')
+curl -s "https://verbi.services/live-sample.wav" | curl -s -XPOST "https://files.verbi.services/v1/transcribe" -H "Authorization: Bearer $VERBI_KEY" --data-binary @-
+```
