@@ -1,0 +1,22 @@
+---
+category: 'finance-fintech'
+description: 'Polish company & officer registry search (2.4M+ KRS/CEIDG entities, financial statements, VAT/VIES, KRZ insolvency, KNF alerts) with plain-text /KRS/AI endpoints and free remote MCP.'
+llmsUrl: 'https://firmy.ai/llms.txt'
+name: 'firmy.ai'
+publishedAt: '2026-12-08'
+website: 'https://firmy.ai/'
+---
+
+# firmy.ai
+
+firmy.ai is a Polish business intelligence and public-registry search platform published by Wondel.ai sp. z o.o. (Warsaw). It aggregates official Polish corporate filings and verification sources without requiring an account.
+
+## Key Focus Areas
+
+- **Polish Official Registries**: Over 1.21M KRS entities (companies, foundations, associations), CEIDG sole proprietorships, and 1.26M corporate officer profiles with source dates and citations.
+- **Compliance & Financial Verification**: Statutory KRS financial statements (P&L, balance sheet, ratios), Ministry of Finance VAT white list, EU VIES, KRZ insolvency filings, KNF warning list, EU/MSWiA sanctions, and public procurement notices.
+- **Agent-Ready Access**: Free anonymous remote MCP server (`https://firmy.ai/mcp`, official registry `ai.firmy/mcp`) alongside plain-text AI endpoints (`/KRS/AI/{krs}` with CSV financial statements and JSON KPIs, plus `/osoba/AI/{id}`).
+
+## About llms.txt Implementation
+
+The `https://firmy.ai/llms.txt` index documents citation rules distinguishing registry facts, AI summaries, and user reviews, along with canonical URL patterns for companies, officers, cities, PKD industry directories, and plain-text `/AI/` endpoints.
