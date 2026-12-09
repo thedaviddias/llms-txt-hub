@@ -1,0 +1,25 @@
+---
+name: 'HairLossCompare'
+description: 'Dated US self-pay prices for hair-loss prescriptions, blood tests, laser devices, and hair transplants, with public CSV/JSON datasets, OpenAPI, and an anonymous MCP server.'
+website: 'https://hairlosscompare.com'
+llmsUrl: 'https://hairlosscompare.com/llms.txt'
+llmsFullUrl: 'https://hairlosscompare.com/llms-full.txt'
+category: 'data-analytics'
+publishedAt: '2026-12-09'
+---
+
+# HairLossCompare
+
+HairLossCompare tracks dated US self-pay cash prices for hair-loss prescriptions (finasteride, oral and topical minoxidil, dutasteride, spironolactone, compounded combos), diagnostic blood tests (ferritin, thyroid, vitamin D, hormones), FDA-cleared laser devices, and US and Turkey hair transplant clinics. Every price cites its clinic source page and check date.
+
+## Key Focus Areas
+
+- Dated US telehealth subscription and 12-month renewal cost benchmarks across 25+ clinics
+- Hair-loss diagnostic blood test cash prices with HSA/FSA eligibility across in-person and at-home labs
+- Interactive 12-month cost calculator and Norwood / Ludwig treatment matcher
+- Open CC BY 4.0 CSV and JSON datasets at `/data`
+- Anonymous remote MCP server at `https://hairlosscompare.com/api/mcp` (`com.hairlosscompare/hair-loss-prices`) and OpenAPI spec at `/openapi.json`
+
+## About llms.txt Implementation
+
+HairLossCompare publishes both `/llms.txt` (concise index of price tables, state eligibility guides, calculators, and machine-readable endpoints) and `/llms-full.txt` (full Markdown benchmark tables for every tracked clinic, medicine, blood test, and transplant package) so AI assistants can cite dated cash prices accurately.
