@@ -1,0 +1,18 @@
+---
+name: Edge Agent Web-Intel & AgentSafe Pre-Flight
+description: 6 pay-per-call x402 & MCP tools on Cloudflare Workers (USDC on Base) for web-to-Markdown, RDAP/DoH merchant trust, AI-readiness, npm/PyPI preflight, and prompt-injection scanning.
+website: https://edge-agent-intel-x402.gangsterswiftkter.workers.dev
+llmsUrl: https://edge-agent-intel-x402.gangsterswiftkter.workers.dev/llms.txt
+category: developer-tools
+publishedAt: '2026-12-10'
+---
+
+# Edge Agent Web-Intel & AgentSafe Pre-Flight
+
+Pay-per-call HTTP 402 (USDC on Base) and Streamable HTTP MCP tools on Cloudflare Workers:
+
+- `POST /v1/read` (`$0.004`): Web-to-Markdown + OpenGraph + JSON-LD
+- `POST /v1/merchant-trust` (`$0.015`): RDAP age + Cloudflare DoH SPF/DMARC/MX + phishing check
+- `POST /v1/agent-ready` (`$0.010`): `/llms.txt` + AI-bot `robots.txt` + SSR JSON-LD audit
+- `POST /v1/package-preflight` (`$0.005`): npm/PyPI OSV + age + install-hook + typosquat check
+- `POST /v1/text-guard` (`$0.003`): prompt-injection, hidden Unicode & secret-leak scan
