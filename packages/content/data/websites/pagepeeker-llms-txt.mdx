@@ -1,0 +1,47 @@
+---
+category: 'developer-tools'
+description: 'Hosted MCP server for website screenshots: any URL, the browser window or the whole page, any size, the image returned to the model. Free plan included.'
+llmsFullUrl: 'https://pagepeeker.com/llms-full.txt'
+llmsUrl: 'https://pagepeeker.com/llms.txt'
+name: 'PagePeeker'
+publishedAt: '2026-12-10'
+website: 'https://pagepeeker.com/'
+---
+
+# PagePeeker
+
+Hosted MCP server for website screenshots: any URL, the browser window or the whole page, any size, the image returned to the model\. Free plan included\.
+
+PagePeeker is a website screenshot API with a hosted MCP server. Send a URL and get back an image of the page, rendered in Chrome.
+
+## Key Focus Areas
+
+- **API documentation**: all eight REST endpoints, every option, limits, and errors and failures
+- **Signed links**: showing screenshots in web pages with `<img src>`, without exposing the API key
+- **AI integration**: a hosted MCP server that returns the screenshot to the model as an image
+- **Developer tools**: code samples in Python, PHP, Node and curl, plus an OpenAPI 3.1 spec
+
+## About llms.txt Implementation
+
+`llms.txt` and `llms-full.txt` are generated from the same source as the docs site, so they stay current with every docs change.
+
+- [llms.txt](https://pagepeeker.com/llms.txt): the product, the plans, and links to a Markdown copy of each of the 17 docs pages
+- [llms-full.txt](https://pagepeeker.com/llms-full.txt): every docs page in one file
+- Markdown copies: add `.md` in place of a docs page's last slash, as in [/docs/v3/options.md](https://pagepeeker.com/docs/v3/options.md). Each page also links its copy with `rel="alternate"`
+- [openapi.json](https://pagepeeker.com/openapi.json): the endpoints, options, answer fields and error codes
+
+## Features
+
+- The browser window or the whole page, at any size
+- JPEG, PNG or WebP, with resizing to a thumbnail and 2x or 3x scale
+- Waiting for the page or a CSS selector
+- Blocking cookie banners and ads
+- Dark mode, user agent and language
+- Each screenshot comes with the page's title, description and icon
+- Repeat requests are answered from the cache at no cost, and failed renders cost nothing
+
+## Getting Started
+
+1. [Sign up](https://pagepeeker.com/signup/). The Free plan has 500 renders a month and every feature.
+2. Create a key on the [API keys](https://my.pagepeeker.com/api-keys/) page.
+3. Follow the [Quickstart](https://pagepeeker.com/docs/v3/) for a first screenshot in three steps, or connect an AI agent through the [MCP server](https://pagepeeker.com/docs/v3/mcp/).
