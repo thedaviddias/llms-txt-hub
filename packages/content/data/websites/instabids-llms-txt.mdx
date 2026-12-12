@@ -1,0 +1,25 @@
+---
+category: 'ecommerce-retail'
+description: 'InstaBids is an AI-run marketplace for homeowners and property managers: describe a home job once, by chat or through your own AI assistant, add photos, and contractors bid in writing on the same scope, compared apples to apples, with no phone calls or home visits before you pick.'
+llmsFullUrl: 'https://instabids.ai/llms-full.txt'
+llmsUrl: 'https://instabids.ai/llms.txt'
+name: 'InstaBids'
+publishedAt: '2026-12-12'
+website: 'https://instabids.ai/'
+---
+
+# InstaBids
+
+InstaBids is an AI-run marketplace for homeowners and property managers: describe a home job once, by chat or through your own AI assistant, add photos, and contractors bid in writing on the same scope, compared apples to apples, with no phone calls or home visits before you pick.
+
+Homeowners anywhere in the US can post a job; once you send it, InstaBids finds contractors to bid on it.
+
+## Key Focus Areas
+
+- **AI-Native Home Job Intake**: Outside AI assistants can start a private homeowner draft via Streamable HTTP MCP (`https://instabids.ai/api/agent/public-mcp`), Plain Text (`/api/agent/text`), REST (`/api/agent/v1/drafts`), or A2A (`/.well-known/agent-card.json`).
+- **Pre-Pick Privacy**: Contractors bid in writing on the same scope; the homeowner chooses who gets their contact information.
+- **Open Discovery**: Full agent-readable documentation at `/llms.txt`, `/llms-full.txt`, `/.well-known/mcp.json`, and `/developers`.
+
+## About llms.txt Implementation
+
+InstaBids maintains `/llms.txt` and `/llms-full.txt` alongside `/.well-known/mcp.json` and `/.well-known/agent-card.json` so AI assistants can discover how InstaBids works and help homeowners prepare a written bid card.
