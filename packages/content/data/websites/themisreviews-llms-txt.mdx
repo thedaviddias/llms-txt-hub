@@ -1,0 +1,24 @@
+---
+name: 'ThemisReviews'
+description: 'Smart home product rankings by protocol and platform (Z-Wave, Zigbee, Thread, Matter, Wi-Fi), scored 0-100 from live Amazon data.'
+website: 'https://themisreviews.com'
+llmsUrl: 'https://themisreviews.com/llms.txt'
+llmsFullUrl: 'https://themisreviews.com/llms-full.txt'
+category: 'content-media'
+publishedAt: '2026-12-11'
+---
+
+# ThemisReviews
+
+ThemisReviews ranks smart home gear by the system it has to work with. Readers pick their platform (Home Assistant, SmartThings, Hubitat, Apple Home, Alexa, Google Home) and protocol, then compare switches, sensors, locks and hubs that work on it. Each of the 162 review pages scores ten products 0-100 on published weights, names award picks, lists which systems each product works with, and flags one listing to avoid. Prices, ratings and review counts come from the live Amazon listing on the date shown for each page.
+
+## Key Focus Areas
+
+- Smart home device rankings by protocol (Z-Wave, Zigbee, Thread, Matter, Wi-Fi, Bluetooth, Lutron)
+- Platform compatibility (Home Assistant, SmartThings, Hubitat, Apple Home, Alexa, Google Home)
+- Transparent 0-100 scoring with published weights
+- Dated price, rating and review data
+
+## About llms.txt Implementation
+
+The llms.txt lists every review page grouped by protocol, with its award picks, prices and capture date. llms-full.txt holds every review page as markdown. Each page also has a markdown twin (`.md`) and a JSON twin (`.json`) at the same path, and the site publishes products.json (one row per product across the site), changes.json, an Atom feed, openapi.json and a `/.well-known/api-catalog`.
