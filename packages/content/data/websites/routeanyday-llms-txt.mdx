@@ -1,6 +1,6 @@
 ---
 name: 'RouteAnyDay'
-description: "Zero-auth travel search gateway for AI agents and developers providing live flights, hotels, attractions, geocoding, and weather via Streamable HTTP MCP and OpenAPI 3.1 REST API."
+description: "Zero-auth travel search gateway for AI agents and developers providing live flights, hotels, attractions, city/airport lookup, and verified booking links via Streamable HTTP MCP and OpenAPI 3.1 REST API."
 website: 'https://routeanyday.com'
 llmsUrl: 'https://routeanyday.com/llms.txt'
 category: 'developer-tools'
@@ -9,11 +9,12 @@ publishedAt: '2026-12-11'
 
 # RouteAnyDay
 
-RouteAnyDay is a live travel search gateway built for AI agents and developers. It exposes real-time flight, hotel, attraction, location geocoding, and weather search over both a zero-auth Streamable HTTP MCP server (`https://routeanyday.com/mcp`) and an OpenAPI 3.1 REST API.
+RouteAnyDay is a live travel search gateway built for AI agents and developers. It exposes real-time flight, hotel, attraction, city/airport lookup, offer inspection, and verified booking link resolution over both a zero-auth Streamable HTTP MCP server (`https://routeanyday.com/mcp`) and an OpenAPI 3.1 REST API.
 
 ## Key Features
 
 - **Live Flight & Hotel Search**: Real-time itineraries, hotel rates, filters, and direct booking links
-- **Attractions & Weather**: Destination sights, ratings, ticket links, and 7-day weather forecasts
+- **Attractions & Places Lookup**: Local sights, tours, tickets, free POIs, and city/airport resolution by name, IATA code, or country
+- **Offer Inspection & Seller Quotes**: Inspect full offer details and resolve live verified seller quotes and partner booking links
 - **Streamable HTTP MCP**: Zero-auth endpoint listed in the Official MCP Registry (`com.routeanyday/travel`)
 - **OpenAPI 3.1 REST API**: Documented endpoints with CORS enabled and structured JSON responses
