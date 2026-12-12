@@ -14237,5 +14237,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.xugj520.cn&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "GLP1Prices.co",
+    "domain": "https://glp1prices.co",
+    "description": "Daily US and Canadian GLP-1 cash price index (1,255+ verified quotes across 521 providers) with dose ladders, HSA/FSA clinics, 2027 insurance coverage, keyless REST API, and Streamable HTTP MCP server (CC BY 4.0).",
+    "llmsTxtUrl": "https://glp1prices.co/llms.txt",
+    "llmsFullTxtUrl": "https://glp1prices.co/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=glp1prices.co&sz=128",
+    "publishedAt": "2026-12-09"
   }
 ]
