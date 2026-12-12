@@ -1,0 +1,25 @@
+---
+name: 'GLP1Prices.co'
+description: 'Daily US and Canadian GLP-1 cash price index (1,256+ verified quotes across 521 providers) with 50-state telehealth coverage, dose ladders, HSA/FSA clinics, 2027 insurance coverage, keyless REST API, and Streamable HTTP MCP server (CC BY 4.0).'
+website: 'https://glp1prices.co'
+llmsUrl: 'https://glp1prices.co/llms.txt'
+llmsFullUrl: 'https://glp1prices.co/llms-full.txt'
+category: 'data-analytics'
+publishedAt: '2026-12-09'
+---
+
+# GLP1Prices.co
+
+GLP1Prices.co is a daily cash-price index for tirzepatide and semaglutide across the United States and Canada (1,256+ verified self-pay quotes across 521 telehealth and pharmacy providers), normalized per 30 days with hidden membership fees counted in. Compounded GLP-1 medications are not FDA-approved.
+
+## Key Focus Areas
+
+- All 50 US states + DC cash-pay telehealth hubs (`/prices/states`) with verified state licensing coverage
+- Compounded tirzepatide and semaglutide price ladders by weekly dose and plan length
+- FDA-approved brand self-pay benchmarks (LillyDirect Zepbound vials, NovoCare Wegovy, Mounjaro, Ozempic)
+- 2027 US insurance, Medicare, Medicaid, and PBM coverage decisions across 89 audited plans
+- Keyless CC BY 4.0 REST API (`/openapi.json`, `/api/v1/compare`), open CSV/JSON datasets (`/data`), and Streamable HTTP MCP server (`/api/mcp`)
+
+## About llms.txt Implementation
+
+GLP1Prices.co's `llms.txt` and `llms-full.txt` expose live starting-dose medians, 50-state cash-pay hub links, per-milligram and dose-tier figures, named-provider answers with source dates, and machine-readable API/MCP documentation so AI assistants can cite accurate, dated cash prices.
