@@ -1,0 +1,23 @@
+---
+category: 'developer-tools'
+description: 'An API for adding booking pages and video calls to a website, with an MCP server for working with meeting notes.'
+llmsFullUrl: ''
+llmsUrl: 'https://meetful.com/llms.txt'
+name: 'Meetful'
+publishedAt: '2026-11-26'
+website: 'https://meetful.com/'
+---
+
+# Meetful
+
+Meetful runs video meetings in a browser. A team can use the same room for recurring calls or let visitors choose a time on a booking page.
+
+## Working with Meetful
+
+- **Booking** — Without a developer key, one `POST /api/setup/booking` request reserves a page. It accepts bookings only after the owner opens the claim link and signs in with Google. The [booking guide](https://meetful.com/add-booking.md) also covers setup with an existing key.
+- **Meeting notes** — [Connect an MCP client](https://meetful.com/connect) to retrieve action items and the transcript quotes behind them from recordings you can access.
+- **Speaker labels** — Each participant needs their own microphone for individual attribution. A shared microphone does not identify the people around it.
+
+## Using llms.txt
+
+The [index](https://meetful.com/llms.txt) links to the [OpenAPI specification](https://meetful.com/openapi.json), [MCP discovery document](https://meetful.com/.well-known/mcp.json) and [booking guide](https://meetful.com/add-booking.md).
