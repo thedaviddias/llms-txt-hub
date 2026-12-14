@@ -1,0 +1,24 @@
+---
+name: 'Kandinsky ImageSR 2.0 Studio'
+description: 'Free browser studio for the MIT-licensed Kandinsky ImageSR 2.0 upscaler: 1x/2x/4x up to 8192 px with a 0–8 creativity dial, no local GPU and no Hugging Face Space queue.'
+website: 'https://kandinskyimagesr.app'
+llmsUrl: 'https://kandinskyimagesr.app/llms.txt'
+llmsFullUrl: 'https://kandinskyimagesr.app/llms-full.txt'
+category: 'ai-ml'
+publishedAt: '2026-12-14'
+---
+
+# Kandinsky ImageSR 2.0 Studio
+
+An independent browser front end for Kandinsky Lab's MIT-licensed ImageSR 2.0 diffusion super-resolution model. The model takes no text prompt; it exposes a scale (1x / 2x / 4x) and a 0–8 creativity dial, so the studio intentionally ships only those two controls plus a draggable before/after split.
+
+## Key Focus Areas
+
+- **Zero-prompt super-resolution** — 1x native-detail restoration, 2x and 4x upscaling up to 8192 px on the longest side.
+- **The 0–8 creativity dial** — 0–2 keeps glyph and face geometry locked (screenshots, UI, logos, product labels); 3–5 restores pores and fabric weave; 6–8 synthesises texture for hair, foliage and heavily compressed sources.
+- **No local hardware** — the 7.39 GiB BF16 transformer runs on serverless GPU workers, so a browser is enough; two runs are available without an account.
+- **Published telemetry** — the measured production timings (1x / 2x / 4x, queue position, concurrent burst) are public as raw JSON, alongside the script that produced them.
+
+## About llms.txt Implementation
+
+The site publishes an `llms.txt` and an `llms-full.txt` describing the model's published specs (weights, per-scale timesteps, licensing), the measured production timings, and the honest limits of the tool. Sources are labelled: vendor facts from the Hugging Face model card and the fal.ai pricing page, measurements from the site's own production runs. It also ships a documented `robots.txt` that explicitly allows AI crawlers (GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot, Google-Extended) while keeping paid and API routes out of the crawl.
