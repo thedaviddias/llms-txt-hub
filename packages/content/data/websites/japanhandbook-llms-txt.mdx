@@ -1,0 +1,24 @@
+---
+name: 'JapanHandbook'
+description: 'Primary-source-backed civic handbook, calculators, and AI-agent fact API for foreign residents living in Japan (EN/JA/zh-Hans).'
+website: 'https://japanhandbook.jp'
+llmsUrl: 'https://japanhandbook.jp/llms.txt'
+llmsFullUrl: 'https://japanhandbook.jp/llms-full.txt'
+category: 'international'
+publishedAt: '2026-12-16'
+---
+
+# JapanHandbook
+
+JapanHandbook is an open-source, zero-JavaScript civic handbook and calculator suite for foreign long-term residents in Japan, backed by official `.go.jp` and `.lg.jp` primary sources across English, Japanese, and Simplified Chinese.
+
+## Key Focus Areas
+
+- Immigration, residency, taxes, housing, healthcare, banking, and consumer protection guides backed by official Japanese government sources
+- Interactive civic calculators (FY2026 take-home pay, apartment move-in/move-out costs, HSP/PR points, tax residency, loan comparison, medicine import checker, Wareki form helper)
+- Municipal ward/city hubs (Kanto & Kansai) and printable City Hall counter visit packets
+- Zero-JS Pure-Rust architecture with low-token Markdown and JSON endpoints for AI agents
+
+## About llms.txt Implementation
+
+JapanHandbook's `llms.txt` indexes all public Markdown/JSON APIs, 98 civic guides, 13 municipal hubs, 16 counter packets, and 9 tools—including the single-call `/api/v1/agent/fact?q=...&format=md` endpoint and `Accept: text/markdown` negotiation—while `llms-full.txt` provides the full concatenated Markdown corpus.
