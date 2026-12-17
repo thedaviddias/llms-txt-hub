@@ -1,0 +1,35 @@
+---
+category: 'finance-fintech'
+description: 'Upload AI-prepared IRS Form 7004 ($9) & 4868 ($5) PDFs—zero re-typing, no account or subscription. Live zero-auth MCP server (/api/mcp) & llms.txt.'
+llmsFullUrl: 'https://www.taxhoss.com/llms-full.txt'
+llmsUrl: 'https://www.taxhoss.com/llms.txt'
+name: 'TaxHoss'
+publishedAt: '2026-12-17'
+website: 'https://www.taxhoss.com/'
+---
+
+# TaxHoss
+
+Upload AI\-prepared IRS Form 7004 \($9\) \& 4868 \($5\) PDFs—zero re\-typing, no account or subscription\. Live zero\-auth MCP server \(/api/mcp\) \& llms\.txt\.
+
+## Overview
+
+**TaxHoss** ([taxhoss.com](https://www.taxhoss.com/)) is a tax extension hub built for both humans and AI agents, focused on **IRS Form 7004** (business extensions for Form 1065, Form 1120-S, and Form 1120) and **IRS Form 4868** (individual and default Single-Member LLC extensions).
+
+## Key Features & Free Tools
+
+- **Live Zero-Auth Remote MCP Server (`/api/mcp`):** Streamable HTTP MCP server exposing 8 tools (`validate_7004`, `prepare_7004_draft`, `check_7004_status`, `validate_4868`, `prepare_4868_draft`, `check_4868_status`, `derive_name_control`, and `explain_reject_code`) for Claude Desktop, Cursor, ChatGPT, and custom AI agents.
+- **Stateless Pre-Flight Validation (Zero PII Stored):** Free real-time [Form 7004 Pre-Flight Checker](https://www.taxhoss.com/form-7004-checker) and [IRS 4-Character Business Name Control Lookup](https://www.taxhoss.com/irs-name-control) checking EIN prefixes, Part I return codes (`09`, `25`, `12`), MeF 35/22-character address limits, and IRC §7503 due dates.
+- **Zero-PII Hosted Browser Handoff:** Sensitive actions—including Form 4868 SSNs, explicit IRC §7216 taxpayer consent, and checkout—are strictly isolated to an expiring hosted TLS browser session on `taxhoss.com`, never inside AI chat logs.
+- **AI-Prepared Filing Guides & Calculators:** Step-by-step references for [filing an AI-prepared tax extension](https://www.taxhoss.com/file-ai-prepared-tax-extension), [uploading a completed Form 7004 PDF](https://www.taxhoss.com/transmit-form-7004-pdf), [Form 1065 / 1120-S late filing penalty math](https://www.taxhoss.com/penalty-calculator), and [50-state Form 7004 conformity](https://www.taxhoss.com/state-business-tax-extensions).
+
+## Machine-Readable AI & Developer Specs
+
+- **LLM Context Index:** `https://www.taxhoss.com/llms.txt` · `https://www.taxhoss.com/llms-full.txt`
+- **MCP Discovery & Tool Schemas:** `https://www.taxhoss.com/.well-known/mcp.json` · `https://www.taxhoss.com/mcp-spec.json`
+- **OpenAPI 3.1 Spec:** `https://www.taxhoss.com/openapi.json`
+- **Live Status & Compliance:** `https://www.taxhoss.com/status` · `https://www.taxhoss.com/mef-security-and-privacy`
+
+## Getting Started
+
+Connect directly from any MCP client using `https://www.taxhoss.com/api/mcp` (no API key or account required for validation and sandbox handoff), or browse the [AI Agent & Chatbot Integration Guide](https://www.taxhoss.com/chatbot-form-7004-4868) and open-source repos on GitHub ([`taxhoss/form-7004-mcp`](https://github.com/taxhoss/form-7004-mcp)).
