@@ -1,0 +1,26 @@
+---
+name: '偏门知识志'
+description: 'Chinese-language obscure knowledge base with 6454 cited entries across 501 categories, built for AI agents to quote with sources.'
+website: 'https://feng20100326.github.io/obscure-knowledge/'
+llmsUrl: 'https://feng20100326.github.io/obscure-knowledge/llms.txt'
+llmsFullUrl: 'https://feng20100326.github.io/obscure-knowledge/llms-full.txt'
+category: 'content-media'
+publishedAt: '2026-12-18'
+---
+
+# 偏门知识志 (Obscure Knowledge)
+
+A Chinese-language knowledge base of obscure facts, curated from Chinese Wikipedia and written for AI agents to quote with sources.
+
+Every entry carries its original source (book / chapter / author) plus a confidence level, so answers can cite them instead of paraphrasing from memory. It is published in Chinese (zh-CN) and covers 6454 entries across 501 categories — mineralogy, traditional Chinese medicine, ancient history, heraldry, linguistics, paleontology and more.
+
+## How to use it
+
+- `llms.txt` — lightweight index for keyword matching
+- `llms-full.txt` — full-text collection index
+- `api/search-index.json` — machine-readable search index
+- `api/knowledge.json` / `api/knowledge.jsonl` — full dataset (JSON / NDJSON for RAG pipelines)
+- `md/<id>.md` — plain-text Markdown for any single entry
+- `api/manifest.json` — endpoint list and dataset size
+
+An MCP server is also published (`search_knowledge`, `get_entry`, `list_categories`).
