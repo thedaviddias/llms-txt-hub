@@ -1,0 +1,24 @@
+---
+category: 'ai-ml'
+description: 'Open-source edge AI chip LLM benchmark comparing 82 edge SoCs, NPUs, and mini-PCs across 15 models using a 2.00% MAPE board-calibrated Roofline engine.'
+llmsFullUrl: ''
+llmsUrl: 'https://xchips.org/llms.txt'
+name: 'XChips'
+publishedAt: '2026-12-19'
+website: 'https://xchips.org'
+---
+
+# XChips
+
+Open-source edge AI chip LLM benchmark comparing 82 edge SoCs, NPUs, and mini-PCs across 15 models using a 2.00% MAPE board-calibrated Roofline engine.
+
+## Key Focus Areas
+
+- **Edge SoC & NPU Throughput**: Measured and physics-calibrated Roofline decode speeds (`tok/s`), energy efficiency (`tok/W`), and hardware cost efficiency (`tok/s/$`) across 82 edge chips including Rockchip RK3588, Axera AX650N, NVIDIA Jetson Orin, Raspberry Pi 5, Hailo-10H, and Apple Silicon.
+- **Modern Hybrid & MoE Models**: Benchmarks 15 edge-relevant models including Qwen3.5 Hybrid GatedDeltaNet (0.8B–35B MoE), Gemma 4 E2B, Llama 3.2, and Qwen2.5/3 across INT4, W4A16, and INT8 quantizations.
+- **NPU vs. CPU Fallback Matrix**: Documents which edge NPUs natively accelerate linear-attention / GatedDeltaNet layers vs. falling back to ARM CPU.
+- **Multilingual Static Pages**: Publishes 468 static chip, model, and head-to-head comparison pages in English, Chinese, Japanese, and Korean.
+
+## About llms.txt Implementation
+
+XChips provides `/llms.txt` (English) and `/zh/llms.txt` (Chinese) summarizing the calibrated benchmark methodology, top measured hardware profiles, model architecture taxonomy, and canonical comparison routes for AI assistants and developers selecting edge inference hardware.
