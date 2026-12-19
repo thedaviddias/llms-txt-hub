@@ -1,0 +1,24 @@
+---
+name: 'ApiRufy'
+description: 'Cloud REST API and compact Remote Streamable HTTP MCP gateway (~743 tokens) for 72 Russian web services (174 methods) with RUB pay-as-you-go billing and 152-FZ PII sanitization.'
+website: 'https://apirufy.ru'
+llmsUrl: 'https://apirufy.ru/llms.txt'
+llmsFullUrl: 'https://apirufy.ru/llms-full.txt'
+category: 'developer-tools'
+publishedAt: '2026-12-19'
+---
+
+# ApiRufy
+
+ApiRufy is a Russian cloud REST API and stateless Streamable HTTP MCP platform covering 72 core Russian web services and 6 utility groups (174 methods total), including Wildberries, Ozon, Avito, EGRUL, Fedresurs, hh.ru, Yandex Wordstat, 2GIS, CBR, MOEX, VK, and Telegram.
+
+## Key Focus Areas
+
+- **Compact Remote MCP (~743 tokens)**: Exposes 6 fixed discovery and execution tools over Streamable HTTP (`https://api.apirufy.ru/mcp`) plus 12 scoped packs instead of dumping tens of thousands of schema tokens into LLM context.
+- **Pay-As-You-Go in RUB**: Transparent per-request pricing starting at 0.05–0.25 RUB with 0 RUB charged on upstream 5xx errors or anti-bot blocks, plus a 5 calls/day unauthenticated demo endpoint.
+- **152-FZ Zero-PII Architecture**: Hosted in Russia with automatic input and output sanitization removing personal phone numbers, emails, and names of individuals.
+- **AgentReady Documentation**: Ships machine-readable `/llms.txt`, `/llms-full.txt`, `/pricing.md`, `/SKILL.md`, `/agents.md`, `/openapi.json`, and `Accept: text/markdown` content negotiation.
+
+## About llms.txt Implementation
+
+ApiRufy provides a structured `/llms.txt` navigation index linking to Markdown mirrors of every connector, MCP guide, comparison, n8n recipe, and pricing page, alongside a single-file `/llms-full.txt` catalog containing all 72 services, 174 methods, RUB rates, and API schemas for AI coding agents.
