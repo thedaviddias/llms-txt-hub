@@ -1,0 +1,23 @@
+---
+name: 'Unterm'
+description: 'Pure-Rust GPU terminal & local-first agent runtime for Claude Code, Codex & Agy CLI exposing 165 MCP methods, Git worktree fleets, OS-vault secret-isolated connectors, and LAN/Tailscale mobile approvals (MIT, $0).'
+website: 'https://unterm.app'
+llmsUrl: 'https://unterm.app/llms.txt'
+llmsFullUrl: 'https://unterm.app/llms-full.txt'
+category: 'developer-tools'
+publishedAt: '2026-12-20'
+---
+
+# Unterm
+
+Unterm is a cross-platform (macOS, Windows, Linux) pure-Rust GPU terminal and local-first MCP runtime purpose-built for running AI coding CLIs like Claude Code, OpenAI Codex CLI, Antigravity (agy), Gemini CLI, Qwen Code, and Kimi Code CLI.
+
+## Key Focus Areas
+
+- **Zero-jump Claude Code scrollback (+38% faster repaints)**: Holds replaced scrollback rows across chunked `CSI 3 J` repaints and recycles row buffers (`7.8 ms → 4.8 ms`).
+- **165-method local MCP surface & OS-vault Connectors**: Exposes authenticated `127.0.0.1` terminal control (`--mcp-trim` saving ~30k tokens/turn) and connects GitHub, Linear, Stripe, Notion, and Jira without leaking API keys into prompts or env vars.
+- **Multi-agent Fleet Arena & zero-cloud mobile cockpit**: Parallel isolated Git worktrees, hidden Git checkpoints (`refs/unterm/checkpoints/*`), and LAN/Tailscale phone approvals.
+
+## About llms.txt Implementation
+
+Unterm ships a concise `/llms.txt` overview alongside an auto-generated `/llms-full.txt` reference compiling its competitor matrix, CLI/MCP documentation, architecture specs, and release engineering write-ups.
