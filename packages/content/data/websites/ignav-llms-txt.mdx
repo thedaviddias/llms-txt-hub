@@ -1,0 +1,24 @@
+---
+name: 'Ignav'
+description: 'Self-serve flight search REST API and hosted MCP server for live airfares, cheapest-date calendars, airport IATA lookup, and direct booking links.'
+website: 'https://ignav.com/'
+llmsUrl: 'https://ignav.com/llms.txt'
+llmsFullUrl: 'https://ignav.com/llms-full.txt'
+category: 'developer-tools'
+publishedAt: '2026-12-20'
+---
+
+# Ignav
+
+Ignav is a self-serve REST API and hosted Model Context Protocol (MCP) server for live flight prices, flexible-date fare calendars, airport code lookup, and direct airline and booking-site handoff links.
+
+## Key Focus Areas
+
+- **Flight Search API**: Search one-way, round-trip, multi-city, and open-jaw fares via JSON endpoints (`POST /api/fares/search`, `/one-way`, `/round-trip`).
+- **Flexible-Date Calendars**: Compare lowest available fares across up to 31 departure dates in a single request (`POST /api/fares/cheapest-dates`).
+- **Direct Booking Links**: Retrieve airline and booking-site checkout URLs for selected itineraries (`POST /api/fares/booking-links`).
+- **Hosted MCP Server**: Connect AI agents to live flight tools over Streamable HTTP at `https://ignav.com/mcp`.
+
+## About llms.txt Implementation
+
+Ignav publishes both `/llms.txt` and `/llms-full.txt` alongside a public OpenAPI schema (`/openapi.json`) and Markdown documentation endpoints so coding agents and LLMs can inspect endpoints, parameters, errors, and pricing accurately.
