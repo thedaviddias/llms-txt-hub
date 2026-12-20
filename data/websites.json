@@ -12050,6 +12050,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "TheFaceRatio",
+    "domain": "https://thefaceratio.com/",
+    "description": "Free 100% browser-local 478-landmark facial harmony, face shape, bilateral symmetry, golden ratio phi (1.618), canthal tilt, and 12-season OKLab color analysis studio across 6 languages (0 KB uploaded for local analysis).",
+    "llmsTxtUrl": "https://thefaceratio.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=thefaceratio.com&sz=128",
+    "publishedAt": "2026-12-20"
+  },
+  {
     "name": "Téléassistance Sénior",
     "domain": "https://www.tele-assistance-senior.fr",
     "description": "Téléassistance pour 24,90 € / mois. N° 1 en France avec plus de 250 000 abonnés. Installation par nos techniciens à domicile en moins de 7 jours.",
