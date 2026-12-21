@@ -1,0 +1,23 @@
+---
+name: 'SkillHall'
+description: 'Open, vendor-free registry of 123 contract-tested AI agent skills and 31 project bundles with dual SHA-256 pinning and a static JSON API.'
+website: 'https://pipeline-foundry.github.io/SkillHall/'
+llmsUrl: 'https://pipeline-foundry.github.io/SkillHall/llms.txt'
+llmsFullUrl: ''
+category: 'developer-tools'
+publishedAt: '2026-12-21'
+---
+
+# SkillHall
+
+SkillHall is an open, vendor-free registry of 123 contract-tested AI agent skills (gentskills.io/v1) across 8 domains and 31 curated project bundles.
+
+## Key Focus Areas
+
+- **Contract-Tested Agent Skills**: Static AST and Markdown contract checks, explicit Use when / Do not use for boundaries, and public fixture examples.
+- **Dual SHA-256 Pinning**: Every skill publishes independent skill_md_sha256 and rchive_sha256 digests verified by a zero-dependency Python stdlib CLI.
+- **Static Agent API**: Pre-baked /api/v1/index.json, /api/v1/curated.json, /api/v1/domains.json, and /api/v1/tags.json alongside /llms.txt.
+
+## About llms.txt Implementation
+
+Our /llms.txt index lists all 31 curated project bundles and 123 verified skills with token estimates, raw SKILL.md links, JSON manifest links, and pinned SHA-256 digests so agents can discover and verify skills without scraping HTML.
