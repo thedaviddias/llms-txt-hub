@@ -1,0 +1,25 @@
+---
+name: 'CDLJobs.Now'
+description: 'US CDL truck driver job board with live carrier-posted pay, 4,378 FMCSA-registered CDL schools, state licensing guides, carrier comparisons, and public MCP & A2A endpoints.'
+website: 'https://cdljobs.now/'
+llmsUrl: 'https://cdljobs.now/llms.txt'
+llmsFullUrl: 'https://cdljobs.now/llms-full.txt'
+category: 'ai-ml'
+priority: 'medium'
+publishedAt: '2026-12-21'
+---
+
+# CDLJobs.Now
+
+> US CDL truck driving jobs, live posted hourly pay by state and driving kind, side-by-side carrier comparisons, 4,378 FMCSA-registered CDL schools, researched school tuition and WIOA grants, and CDL permit practice tests.
+
+## Key Focus Areas
+
+- Live US CDL Class A and Class B jobs by state, city, corridor, and endorsement
+- Carrier-vs-carrier pay and home-time comparisons
+- 51-state CDL licensing guides, researched school costs, and paid CDL training programs
+- Public read-only MCP server (`https://cdljobs.now/api/mcp`) and A2A Agent Card (`https://cdljobs.now/.well-known/agent-card.json`)
+
+## About llms.txt Implementation
+
+CDLJobs.Now publishes both `llms.txt` and `llms-full.txt` alongside `/.well-known/ai-catalog.json`, `/.well-known/mcp.json`, and `/openapi.json` so AI assistants and agents can discover live US commercial driving pay, schools, and open positions.
