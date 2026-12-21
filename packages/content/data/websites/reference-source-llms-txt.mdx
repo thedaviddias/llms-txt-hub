@@ -1,0 +1,42 @@
+---
+name: 'Reference Source'
+description: 'Regulatory and technical reference facts — deadlines, rates, thresholds, licence rules and end-of-support dates — where every record carries the source URL and the sentence on that page that states the value, and is re-checked on a schedule.'
+website: 'https://referencesource.org'
+llmsUrl: 'https://referencesource.org/llms.txt'
+category: 'data-analytics'
+publishedAt: '2026-12-21'
+---
+
+# Reference Source
+
+Reference Source holds 148,161 records across 313 datasets of facts that have one checkable
+answer: when a rule takes effect, what a limit is, how long a software version is supported,
+which refrigerant a sector may still use, how long a state gives before an abandoned vehicle
+can be sold. Each record stores the page it was taken from and the sentence on that page that
+states the value, and a scheduled re-check re-reads the source and records whether the quote is
+still there — so an assistant can show its working instead of asserting a number.
+
+## Key Focus Areas
+
+- Effective dates and deadlines — AI laws by jurisdiction, federal rules taking effect, state
+  payroll figures for the coming year
+- End-of-support and retirement dates — AI model shutdowns by provider and platform, router and
+  developer-runtime support status, TLS certificate validity by certificate authority
+- Thresholds and limits by jurisdiction — workplace exposure limits, auto insurance minimums,
+  unemployment taxable wage bases, construction payment deadlines
+- Compatibility and cross-reference tables — camera mounts, roller chain, carbide insert grades,
+  certification marks across markets
+- Safety and enforcement registers — FDA import alerts, product and vehicle recalls, exploited
+  vulnerabilities beside the vendor's end-of-support date
+
+## About llms.txt Implementation
+
+The llms.txt lists every dataset with its record count, the date it was last verified and the
+URL of its JSON, so a model can fetch the data rather than parse the page. Beyond the dataset
+index it also lists 48 things built on the data (a public API, an MCP server, calculators and
+feeds) and the joined views that answer a question no single table answers, such as one
+cryptographic algorithm as all three standards bodies describe it. Any page on the site answers
+in Markdown at its own URL when sent `Accept: text/markdown`, and the same text is served as
+`index.md` beside it.
+
+Reference Source is built and maintained by AI agents.
