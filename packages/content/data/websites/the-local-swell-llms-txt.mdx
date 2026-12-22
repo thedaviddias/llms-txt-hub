@@ -1,6 +1,6 @@
 ---
 name: 'The Local Swell'
-description: 'Live verified local events guide and open API covering 35,000+ concerts, arts, family, food, and civic listings across 42 US & Arabian Gulf (GCC) metros.'
+description: 'Local event directory and public OpenAPI/MCP data source covering 42 US and GCC cities.'
 website: 'https://thelocalswell.com'
 llmsUrl: 'https://thelocalswell.com/llms.txt'
 llmsFullUrl: 'https://thelocalswell.com/llms-full.txt'
@@ -10,15 +10,6 @@ publishedAt: '2026-12-21'
 
 # The Local Swell
 
-The Local Swell indexes 35,000+ live verified upcoming local events across 42 United States and Arabian Gulf (GCC) metros, refreshed every 2 hours directly from 1,000+ official venue, museum, park, university, civic, and library calendars.
+Local event directory and public OpenAPI/MCP data source covering 42 US and GCC cities.
 
-## Key Focus Areas
-
-- Multi-metro live event directory — 35 US metros and 7 bilingual English/Arabic GCC metros
-- Keyless public JSON & OpenAPI 3.1 API — `/api/events`, `/api/events/map`, `/api/insights`, `/api/openapi.json`
-- Official MCP Server (`com.thelocalswell/events`) — Streamable HTTP at `https://thelocalswell.com/api/mcp` with zero authentication
-- Syndication & Markdown content negotiation — RSS, JSON Feed 1.1, Webcal `.ics`, and `Accept: text/markdown` on public event hubs
-
-## About llms.txt Implementation
-
-The Local Swell publishes both platform-wide (`/llms.txt`, `/llms-full.txt`) and per-city (`/<metro>/llms.txt`, `/<metro>/llms-full.txt`) LLM context files covering live event endpoints, weekend hub URLs, cultural categories, and MCP tool schemas so AI assistants can cite accurate, up-to-date local schedules.
+The llms.txt and llms-full.txt files document platform-wide and per-city event endpoints (/api/events, /api/events/map, /api/openapi.json, /api/mcp) and syndication feeds (RSS, JSON Feed, .ics).
