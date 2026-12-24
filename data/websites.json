@@ -14237,5 +14237,14 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.xugj520.cn&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "CXRove",
+    "domain": "https://www.cxrove.com",
+    "description": "24/7 AI voice receptionists, phone number provisioning, website chat widgets, email auto-responders, and hosted Streamable HTTP MCP v2 server.",
+    "llmsTxtUrl": "https://www.cxrove.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.cxrove.com&sz=128",
+    "publishedAt": "2026-12-24"
   }
 ]
