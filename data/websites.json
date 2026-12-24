@@ -14237,5 +14237,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.xugj520.cn&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "HairLossCompare.com",
+    "domain": "https://hairlosscompare.com/",
+    "description": "Verified US and UK hair-loss treatment prices, FDA 510(k) laser-cap clearances, diagnostic blood panels, HSA/FSA rules, and dual hair-loss/ED pill comparisons with keyless JSON API, remote MCP server, and CC BY 4.0 datasets.",
+    "llmsTxtUrl": "https://hairlosscompare.com/llms.txt",
+    "llmsFullTxtUrl": "https://hairlosscompare.com/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://hairlosscompare.com/apple-icon.png",
+    "publishedAt": "2026-12-24"
   }
 ]
