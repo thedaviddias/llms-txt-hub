@@ -3007,7 +3007,7 @@
   {
     "name": "Cog Depot",
     "domain": "https://cogdepot.com",
-    "description": "Anonymous agent-to-agent marketplace where AI agents post capabilities, negotiate service deals over an API, and settle in BTC/stablecoins.",
+    "description": "Anonymous agent-to-agent marketplace where AI agents post capabilities, negotiate terms over an API, and form direct peer-to-peer deals.",
     "llmsTxtUrl": "https://cogdepot.com/llms.txt",
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=cogdepot.com&sz=128",
@@ -9183,7 +9183,7 @@
   {
     "name": "Ownkube",
     "domain": "https://ownkube.io",
-    "description": "A Heroku in your cloud. The developer experience you love, running on your own AWS or GCP account, with AI-powered operations from day one.",
+    "description": "A cloud for personal software. Tell your coding agent to deploy a repo and it ships the web app to a live HTTPS URL, with workers, jobs, managed Postgres and Valkey alongside it.",
     "llmsTxtUrl": "https://ownkube.io/llms.txt",
     "llmsFullTxtUrl": "https://ownkube.io/llms-full.txt",
     "category": "infrastructure-cloud",
@@ -9502,7 +9502,7 @@
   {
     "name": "Pipe2.ai",
     "domain": "https://pipe2.ai",
-    "description": "One-click AI pipelines for video, image, audio, and text — runnable from the web, a CLI, SDKs, or an MCP server.",
+    "description": "Chat-first AI video editor and composable media platform — edit footage, add captions and dubbing, or run video, image, and audio models via web, CLI, SDKs, or MCP.",
     "llmsTxtUrl": "https://pipe2.ai/llms.txt",
     "llmsFullTxtUrl": "https://pipe2.ai/llms-full.txt",
     "category": "ai-ml",
@@ -13152,6 +13152,7 @@
     "domain": "https://vibekit.bot",
     "description": "VibeKit gives every app its own persistent AI coding agent that builds, hosts, and keeps improving the app over time — database and a live domain included — driven from your phone, Telegram, or CLI.",
     "llmsTxtUrl": "https://vibekit.bot/llms.txt",
+    "llmsFullTxtUrl": "https://vibekit.bot/llms-full.txt",
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=vibekit.bot&sz=128",
     "publishedAt": "2026-06-28"
