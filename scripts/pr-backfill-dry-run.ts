@@ -1162,7 +1162,8 @@ export async function assessSubmissionGuidelines(input: {
   return toGuidelineAssessment(await assessSubmission(input))
 }
 
-const assessSubmission = async (input: {
+/** Assess one parsed entry without authorizing or publishing it. */
+export const assessSubmission = async (input: {
   frontmatter: SubmissionFrontmatter
   inspectResource?: PublicationAssessmentDependencies['inspectResource']
   now?: () => Date
@@ -1420,7 +1421,9 @@ const defaultOpenPullRequestDependencies = (
   getFileContent: fetchRepositoryFileContent,
   listOpenPullRequests: async page => {
     const values = await ghApiJson<GitHubPullRequestListItem[]>([
-      `repos/${repo}/pulls?state=open&page=${page}&per_page=${PAGE_SIZE}`
+      `repos/${repo}/pulls?state=open&page=${page}&per_page=${PAGE_SIZE}`,
+      '--jq',
+      'map({number, base: {sha: .base.sha}, head: {sha: .head.sha, repo: {full_name: .head.repo.full_name}}})'
     ])
     return values.map(value => ({
       baseSha: value.base?.sha ?? '',
@@ -1860,7 +1863,26 @@ async function analyzePullRequest(
       wouldMerge: decision.wouldMerge,
       wouldMergeReason: decision.reason
     })
+    /**
+     * Render the same evidence before and after the final merge checks.
+     */
+    const makeCard = (mergeAction: MergeAction) =>
+      buildReviewCard({
+        repo,
+        number: details.number,
+        headSha: details.head.sha,
+        classification,
+        guidelineStatus: moderation.guidelineStatus,
+        guidelineReasons: moderation.guidelineReasons,
+        reviewStatus,
+        baseDuplicateStatus,
+        openPullRequestDuplicateStatus,
+        mergeAction,
+        submission: moderation.reviewSubmission
+      })
     const mergeAction = await executeMergeAction({
+      publishPlan: () =>
+        syncReviewCard(repo, details.number, details.head.sha, makeCard(mergePlan)),
       authorization,
       headSha: details.head.sha,
       mergePlan,
@@ -1881,19 +1903,7 @@ async function analyzePullRequest(
       repo
     })
 
-    const reviewCard = buildReviewCard({
-      repo,
-      number: details.number,
-      headSha: details.head.sha,
-      classification,
-      guidelineStatus: moderation.guidelineStatus,
-      guidelineReasons: moderation.guidelineReasons,
-      reviewStatus,
-      baseDuplicateStatus,
-      openPullRequestDuplicateStatus,
-      mergeAction,
-      submission: moderation.reviewSubmission
-    })
+    const reviewCard = makeCard(mergeAction)
     if (!options.dryRun && process.env.GITHUB_ACTIONS === 'true') {
       await syncReviewCard(repo, details.number, details.head.sha, reviewCard)
     }
@@ -2161,6 +2171,7 @@ export async function executeMergeAction(input: {
   authorization: MergeAuthorization
   headSha: string
   mergePlan: MergeAction
+  publishPlan?: () => Promise<boolean>
   prNumber: number
   revalidation?: MergeRevalidationContext
   repo: string
@@ -2172,6 +2183,15 @@ export async function executeMergeAction(input: {
   try {
     const revalidation = input.revalidation
     if (!revalidation) throw new Error('Missing trusted revalidation context.')
+    // Post the decision before refreshing every mutable merge prerequisite.
+    if (!(await input.publishPlan?.())) {
+      return {
+        attempted: false,
+        mode: 'applied',
+        reason: 'Could not confirm a review comment for the current commit.',
+        status: 'skipped'
+      }
+    }
     const decision = await runFinalMergeSequence({
       authorize: (prepared, latest) =>
         deriveRevalidatedMergeDecision({
@@ -2274,7 +2294,9 @@ async function fetchOpenPullRequests(options: DryRunOptions): Promise<GitHubPull
       throw new Error('Open pull request pagination exceeded its deadline.')
     }
     const batch = await ghApiJson<GitHubPullRequestListItem[]>([
-      `repos/${options.repo}/pulls?state=open&page=${page}&per_page=${PAGE_SIZE}`
+      `repos/${options.repo}/pulls?state=open&page=${page}&per_page=${PAGE_SIZE}`,
+      '--jq',
+      'map({number, base: {sha: .base.sha}, head: {sha: .head.sha, repo: {full_name: .head.repo.full_name}}})'
     ])
 
     if (batch.length === 0) {
@@ -2600,7 +2622,7 @@ async function syncReviewCard(
   number: number,
   headSha: string,
   body: string
-): Promise<void> {
+): Promise<boolean> {
   const result = await publishReviewCard(
     { repo, number, headSha, body },
     {
@@ -2614,6 +2636,7 @@ async function syncReviewCard(
   )
   if (result === 'failed')
     process.stderr.write(`PR #${number}: review card could not be published.\n`)
+  return result === 'published' || result === 'unchanged'
 }
 
 /**

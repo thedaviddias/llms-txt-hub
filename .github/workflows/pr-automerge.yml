@@ -1,11 +1,8 @@
 name: Auto-merge MDX Entry PRs
 
 on:
-  pull_request_target:
-    branches: ['main']
-    types: [opened, reopened, synchronize, edited, labeled, unlabeled, ready_for_review]
   workflow_run:
-    workflows: ['PR Review']
+    workflows: ['PR Review', 'PR Metadata']
     types: [completed]
   workflow_dispatch:
     inputs:
@@ -15,13 +12,13 @@ on:
         type: string
 
 concurrency:
-  group: auto-merge-mdx-${{ github.event.pull_request.number || github.event.workflow_run.pull_requests[0].number || inputs.pr_number || github.run_id }}
+  group: auto-merge-mdx-${{ github.event.workflow_run.pull_requests[0].number || inputs.pr_number || github.run_id }}
   cancel-in-progress: true
 
 jobs:
   automerge:
     name: Auto-merge
-    if: github.repository_owner == 'thedaviddias'
+    if: github.repository == 'thedaviddias/llms-txt-hub' && github.ref == 'refs/heads/main'
     permissions:
       actions: read
       contents: write
@@ -36,6 +33,10 @@ jobs:
           fetch-depth: 1
           persist-credentials: false
           ref: main
+
+      - id: resolve
+        if: github.event_name == 'workflow_run'
+        uses: ./.github/actions/resolve-pr
 
       - name: Capture trusted base SHA
         id: base
@@ -52,9 +53,17 @@ jobs:
       - name: Resolve trusted event context
         id: context
         env:
+          RESOLVED_PR: ${{ steps.resolve.outputs.number }}
           EVENT_NAME: ${{ github.event_name }}
           EVENT_PATH: ${{ github.event_path }}
         run: |
+          if [ "$EVENT_NAME" = workflow_run ]; then
+            if [[ "$RESOLVED_PR" =~ ^[1-9][0-9]*$ ]]; then
+              echo "pr_number=$RESOLVED_PR" >> "$GITHUB_OUTPUT"
+              echo "should_process=true" >> "$GITHUB_OUTPUT"
+            fi
+            exit 0
+          fi
           pnpm exec tsx scripts/pr-backfill-dry-run.ts \
             --derive-event-context "$EVENT_PATH" "$EVENT_NAME" >> "$GITHUB_OUTPUT"
 

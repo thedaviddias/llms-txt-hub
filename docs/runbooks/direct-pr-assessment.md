@@ -20,6 +20,26 @@ Direct queue links also work without saved views:
 [Standard review](https://github.com/thedaviddias/llms-txt-hub/pulls?q=is%3Apr+is%3Aopen+label%3A%22lane%3Astandard%22+sort%3Acreated-asc),
 [Blocked](https://github.com/thedaviddias/llms-txt-hub/pulls?q=is%3Apr+is%3Aopen+label%3A%22status%3Ablocked%22+sort%3Acreated-asc).
 
+## Workflow triggers and large queues
+
+PR Review runs with the normal fork approval policy. PR Metadata uses an empty
+permission set for edits, labels and ready-for-review events. The trusted label
+and intake workflows run when either workflow is requested. The assessment runs
+on completion. All three load code from main and match the originating repository,
+branch and commit to one open PR. Unbound runs cannot select a different PR or
+start a full scan. A metadata event never substitutes for a passing PR Review.
+
+When more than 300 PRs are open, the automatic duplicate check fails closed.
+For a larger backlog, dispatch **Audit open submissions** on main. It reads up
+to 5,000 open heads, fetches Git objects without checking out contributor code
+and runs the shared assessment for individual regular website files. It
+performs Web Risk and resource checks and saves a two-day JSONL report with
+commit IDs and reason codes. The audit has no write permissions and does not
+sign, approve, comment or merge. A resource pass alone cannot establish
+uniqueness, compatibility with main or approval. Recheck the head, publication
+policy, duplicates and CI before acting. For partial runs, compare the report
+against the current open list and treat missing entries as unreviewed.
+
 ## Submission review card
 
 After analysis, the trusted scanner builds a card containing the assessed head
@@ -35,9 +55,10 @@ marked `<!-- pr-review-decision-card -->`. The separate structural intake commen
 remains managed by PR Intake. The publisher paginates comments, updates the
 oldest matching bot-owned card, leaves contributor comments untouched, and skips
 identical content. It refreshes the PR head immediately before writing and skips
-outdated heads. Comment failures produce a generic diagnostic without changing
-the merge outcome. The card is a snapshot: subsequent pushes or check changes
-can invalidate it. A scan that fails before producing evidence still uses the
+outdated heads. Before a merge attempt, the scanner must confirm a
+PR-specific plan on the current commit. A failed or stale write stops the
+attempt. The scanner then refreshes the merge gates and updates the card with
+the outcome. Subsequent pushes or check changes can invalidate that snapshot. A scan that fails before producing evidence still uses the
 existing failure labels and logs; it cannot publish a new card.
 
 Contributor text is bounded and escaped, credential-bearing and non-HTTP links

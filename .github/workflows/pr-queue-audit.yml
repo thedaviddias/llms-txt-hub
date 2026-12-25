@@ -1,0 +1,42 @@
+name: Audit open submissions
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency: open-submission-audit
+
+jobs:
+  audit:
+    if: github.repository == 'thedaviddias/llms-txt-hub' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: ./.github/actions/install
+      - name: Snapshot open heads without checking them out
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --paginate 'repos/thedaviddias/llms-txt-hub/pulls?state=open&base=main&per_page=100' \
+            --jq 'map({number, sha:.head.sha})' | jq -s 'add | unique_by(.number) | reverse' > queue-heads.json
+          git fetch --no-tags --no-recurse-submodules origin '+refs/pull/*/head:refs/audit/*'
+      - name: Review bounded MDX as data
+        env:
+          GOOGLE_WEB_RISK_API_KEY: ${{ secrets.GOOGLE_WEB_RISK_API_KEY }}
+        run: |
+          test -n "$GOOGLE_WEB_RISK_API_KEY"
+          pnpm exec tsx scripts/pr-queue-audit.ts
+      - name: Save decisions for maintainer review
+        if: always() && hashFiles('queue-results.jsonl') != ''
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: submission-audit
+          path: queue-results.jsonl
+          retention-days: 2

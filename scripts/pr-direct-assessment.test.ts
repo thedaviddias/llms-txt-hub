@@ -448,6 +448,16 @@ describe('direct PR final revalidation', () => {
       repo: 'invalid/repo-do-not-call'
     })
     expect(result).toEqual(mergePlan)
+    const publishPlan = vi.fn(async () => false)
+    const blocked = await executeMergeAction({
+      ...value,
+      mergePlan: { ...mergePlan, mode: 'applied' },
+      publishPlan,
+      repo: 'invalid/repo-do-not-call'
+    })
+    expect(publishPlan).toHaveBeenCalledOnce()
+    expect(blocked).toMatchObject({ attempted: false, status: 'skipped' })
+    expect(blocked.reason).toContain('review comment')
   })
 })
 
