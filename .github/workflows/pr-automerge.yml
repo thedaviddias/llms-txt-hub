@@ -35,8 +35,10 @@ jobs:
     needs: context
     if: github.event_name == 'workflow_dispatch' || needs.context.outputs.number != ''
     concurrency:
-      group: auto-merge-mdx-${{ needs.context.outputs.number || 'all' }}
-      cancel-in-progress: true
+      # A manual full scan can update any individual PR's review card.
+      group: auto-merge-mdx-writes
+      queue: max
+      cancel-in-progress: false
     permissions:
       actions: read
       contents: write
@@ -114,5 +116,7 @@ jobs:
               repo: context.repo.repo,
               issue_number: prNumber,
               body:
-                'Trusted PR automation failed while validating, labeling, or merging this PR. Check the Auto-merge MDX Entry PRs workflow logs for the exact failure.'
+                'Review of #' + prNumber + ' stopped before the workflow could confirm the outcome. ' +
+                '[Check run ' + context.runId + '](' + process.env.GITHUB_SERVER_URL + '/' +
+                process.env.GITHUB_REPOSITORY + '/actions/runs/' + context.runId + ') for details.'
             })

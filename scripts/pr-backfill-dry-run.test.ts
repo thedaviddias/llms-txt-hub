@@ -1781,11 +1781,13 @@ describe('trusted workflow wiring', () => {
     expect(workflow).toContain('derive-event-context')
   })
 
-  it('bounds each run and cancels stale work with per-PR concurrency', () => {
+  it('queues full scans and single PR writes together without interrupting a posted plan', () => {
     const workflow = readFileSync('.github/workflows/pr-automerge.yml', 'utf8')
 
-    expect(workflow).toContain('cancel-in-progress: true')
-    expect(workflow).toContain('auto-merge-mdx-${{ needs.context.outputs.number')
+    expect(workflow).toContain('group: auto-merge-mdx-writes\n')
+    expect(workflow).toContain('queue: max')
+    expect(workflow).toContain('cancel-in-progress: false')
+    expect(workflow).not.toContain('cancel-in-progress: true')
     expect(workflow).not.toContain('github.run_id')
     expect(workflow).toContain('timeout-minutes:')
   })

@@ -29,6 +29,11 @@ on completion. All three load code from main and match the originating repositor
 branch and commit to one open PR. Unbound runs cannot select a different PR or
 start a full scan. A metadata event never substitutes for a passing PR Review.
 
+Single-PR assessments and manual full scans share one write queue. A new
+request waits for the active run to finish updating its review cards. GitHub
+[queues up to 100 pending jobs](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#jobsjob_idconcurrency).
+After a burst, check for cancelled runs and retrigger affected PRs individually.
+
 When more than 300 PRs are open, the automatic duplicate check fails closed.
 For a larger backlog, dispatch **Audit open submissions** on main. It reads up
 to 5,000 open heads, fetches Git objects without checking out contributor code
