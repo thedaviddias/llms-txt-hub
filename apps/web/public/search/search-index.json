@@ -7095,6 +7095,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Cubeyay",
+    "description": "Free website that teaches beginners, including children, to solve the 3x3 puzzle cube: 3D practice cube, 7-step course, camera scanner, solver, and a free solve API and MCP server for agents.",
+    "url": "/cubeyay-llms-txt",
+    "content": "# Cubeyay\n\nFree website that teaches beginners, including children, to solve the 3x3 puzzle cube: 3D practice cube, 7\\-step course, camera scanner, solver, and a free solve API and MCP server for agents\\.\n\n## Key Focus Areas\n\n- **Beginner course**: a 7-step layer-by-layer method in simple words, with a 3D demo for every step.\n- **Solver**: scan or paint a 3x3 or 4x4 cube and watch the solution on a 3D cube; camera pictures stay on the device.\n- **For agents**: a no-key JSON solve API (OpenAPI at /openapi.json) and a remote MCP server at /mcp.\n\n## About llms.txt Implementation\n\nThe llms.txt lists every guide page by section plus the agent endpoints; llms-full.txt has all guide text in one file, and each page has a markdown twin at its URL plus index.md.",
+    "category": "other",
+    "slug": "cubeyay-llms-txt",
+    "website": "https://cubeyay.com/",
+    "llmsUrl": "https://cubeyay.com/llms.txt",
+    "llmsFullUrl": "https://cubeyay.com/llms-full.txt"
+  },
+  {
     "name": "CueFrame",
     "description": "The video editing API. Your agent or code writes the edit — clips, captions, brand — and CueFrame renders the finished video, the same way every time.",
     "url": "/cueframe-llms-txt",
@@ -9535,6 +9546,17 @@
     "website": "https://www.feedbacksync.ai",
     "llmsUrl": "https://www.feedbacksync.ai/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "FeedMCP",
+    "description": "Hosted 4-tool OAuth MCP server and unified REST API for live public social media and ad library data across 21 platforms including YouTube, X, Instagram, TikTok, LinkedIn, Reddit, and 4 ad libraries.",
+    "url": "/feedmcp-llms-txt",
+    "content": "",
+    "category": "developer-tools",
+    "slug": "feedmcp-llms-txt",
+    "website": "https://feedmcp.com/",
+    "llmsUrl": "https://feedmcp.com/llms.txt",
+    "llmsFullUrl": "https://feedmcp.com/llms-full.txt"
   },
   {
     "name": "Felicia Delaney Style, Beauty, Lifestyle and Wigs Blog",
@@ -19248,6 +19270,17 @@
     "website": "https://developer.paysafe.com/en/",
     "llmsUrl": "https://developer.paysafe.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "PDFCourt",
+    "description": "Browser-based PDF workspace for internal jump links, clickable tables of contents, exact page insertion, Bates numbering, true redaction, and hidden prompt detection.",
+    "url": "/pdfcourt-llms-txt",
+    "content": "",
+    "category": "automation-workflow",
+    "slug": "pdfcourt-llms-txt",
+    "website": "https://pdfcourt.com/",
+    "llmsUrl": "https://pdfcourt.com/llms.txt",
+    "llmsFullUrl": "https://pdfcourt.com/llms-full.txt"
   },
   {
     "name": "Peakly Resilienzify",

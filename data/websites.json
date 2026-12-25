@@ -4678,6 +4678,16 @@
     "publishedAt": "2025-05-29"
   },
   {
+    "name": "FeedMCP",
+    "domain": "https://feedmcp.com/",
+    "description": "Hosted 4-tool OAuth MCP server and unified REST API for live public social media and ad library data across 21 platforms including YouTube, X, Instagram, TikTok, LinkedIn, Reddit, and 4 ad libraries.",
+    "llmsTxtUrl": "https://feedmcp.com/llms.txt",
+    "llmsFullTxtUrl": "https://feedmcp.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=feedmcp.com&sz=128",
+    "publishedAt": "2026-12-16"
+  },
+  {
     "name": "Ferla Family - Cargo Bikes",
     "domain": "https://ferlafamilybikes.com/",
     "description": "The most advanced Bikes for Family for Sale 🚲 Explore the Best Electric Bicycles for Families: Award-Winning Design, Free Shipping, Financing Available :phone: +1 (213) 757-2009 - Bikes with Cart in FERLA",
