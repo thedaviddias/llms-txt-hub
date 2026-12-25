@@ -16,6 +16,7 @@ import {
   main,
   moderatePullRequest,
   parseArgs,
+  syncReviewCard,
   verifyFinalMergeAttestation
 } from './pr-backfill-dry-run.ts'
 import { classifyPullRequest } from './pr-triage.ts'
@@ -631,5 +632,34 @@ describe('direct PR command wiring', () => {
     expect(workflow).toContain('--assess-direct --concurrency 4')
     expect(workflow).toContain('ref: main')
     expect(workflow).toContain('persist-credentials: false')
+  })
+})
+
+describe('local plan feedback', () => {
+  it('patches the confirmed comment ID after local revalidation', async () => {
+    vi.stubEnv('GITHUB_ACTIONS', 'false')
+    runtime.exec.mockClear()
+    const localPlan = {}
+    runtime.exec.mockImplementation(async (_, args) => {
+      if (args[1] === `repos/${repo}/pulls/42`)
+        return { stdout: JSON.stringify({ head: { sha: headSha } }) }
+      if (args.includes('POST')) return { stdout: JSON.stringify({ id: 72, body: 'plan' }) }
+      return { stdout: '{}' }
+    })
+    try {
+      expect(await syncReviewCard(repo, 42, headSha, 'plan', localPlan)).toBe(true)
+      expect(await syncReviewCard(repo, 42, headSha, 'outcome', localPlan)).toBe(true)
+      expect(
+        runtime.exec.mock.calls
+          .filter(([, args]) => args.includes('--method'))
+          .map(([, args]) => args)
+      ).toEqual([
+        ['api', `repos/${repo}/issues/42/comments`, '--method', 'POST', '-f', 'body=plan'],
+        ['api', `repos/${repo}/issues/comments/72`, '--method', 'PATCH', '-f', 'body=outcome']
+      ])
+    } finally {
+      vi.unstubAllEnvs()
+      runtime.exec.mockReset()
+    }
   })
 })

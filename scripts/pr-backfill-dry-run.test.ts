@@ -1785,7 +1785,8 @@ describe('trusted workflow wiring', () => {
     const workflow = readFileSync('.github/workflows/pr-automerge.yml', 'utf8')
 
     expect(workflow).toContain('cancel-in-progress: true')
-    expect(workflow).toContain('github.event.workflow_run.pull_requests[0].number')
+    expect(workflow).toContain('auto-merge-mdx-${{ needs.context.outputs.number')
+    expect(workflow).not.toContain('github.run_id')
     expect(workflow).toContain('timeout-minutes:')
   })
 })

@@ -1880,9 +1880,10 @@ async function analyzePullRequest(
         mergeAction,
         submission: moderation.reviewSubmission
       })
+    const localPlan: { id?: number } = {}
     const mergeAction = await executeMergeAction({
       publishPlan: () =>
-        syncReviewCard(repo, details.number, details.head.sha, makeCard(mergePlan)),
+        syncReviewCard(repo, details.number, details.head.sha, makeCard(mergePlan), localPlan),
       authorization,
       headSha: details.head.sha,
       mergePlan,
@@ -1904,8 +1905,8 @@ async function analyzePullRequest(
     })
 
     const reviewCard = makeCard(mergeAction)
-    if (!options.dryRun && process.env.GITHUB_ACTIONS === 'true') {
-      await syncReviewCard(repo, details.number, details.head.sha, reviewCard)
+    if (!options.dryRun && (process.env.GITHUB_ACTIONS === 'true' || localPlan.id)) {
+      await syncReviewCard(repo, details.number, details.head.sha, reviewCard, localPlan)
     }
 
     return {
@@ -2617,20 +2618,45 @@ export async function moderatePullRequest(
 /**
  * Publish display evidence separately from authorization and keep reporting failures nonfatal.
  */
-async function syncReviewCard(
+export async function syncReviewCard(
   repo: string,
   number: number,
   headSha: string,
-  body: string
+  body: string,
+  localPlan: { id?: number }
 ): Promise<boolean> {
+  const local = process.env.GITHUB_ACTIONS !== 'true'
   const result = await publishReviewCard(
     { repo, number, headSha, body },
     {
       listComments: () =>
-        paginateGhApi<ReviewCardComment>(`repos/${repo}/issues/${number}/comments`),
+        local
+          ? Promise.resolve([])
+          : paginateGhApi<ReviewCardComment>(`repos/${repo}/issues/${number}/comments`),
       getHead: async () => (await fetchPullRequestDetails(repo, number)).head.sha,
       write: async (endpoint, method, card) => {
-        await execGh(['api', endpoint, '--method', method, '-f', `body=${card}`])
+        if (local && !localPlan.id) {
+          const created = await ghApiJson<ReviewCardComment>([
+            endpoint,
+            '--method',
+            'POST',
+            '-f',
+            `body=${card}`
+          ])
+          if (!Number.isSafeInteger(created.id) || created.id < 1 || created.body !== card)
+            throw new Error('Could not confirm the local review comment.')
+          localPlan.id = created.id
+          return
+        }
+        const target = localPlan.id ? `repos/${repo}/issues/comments/${localPlan.id}` : endpoint
+        await execGh([
+          'api',
+          target,
+          '--method',
+          localPlan.id ? 'PATCH' : method,
+          '-f',
+          `body=${card}`
+        ])
       }
     }
   )
