@@ -1739,11 +1739,17 @@ describe('trusted workflow wiring', () => {
   it('runs on every authorization-relevant PR mutation without checking out untrusted code', () => {
     const workflow = readFileSync('.github/workflows/pr-automerge.yml', 'utf8')
 
-    expect(workflow).toContain('labeled')
-    expect(workflow).toContain('unlabeled')
-    expect(workflow).toContain('edited')
+    const metadata = readFileSync('.github/workflows/pr-metadata.yml', 'utf8')
+    expect(metadata).toContain('edited, labeled, unlabeled, ready_for_review')
+    expect(metadata).toContain('permissions: {}')
+    for (const name of ['labels', 'pr-intake', 'pr-automerge']) {
+      const source = readFileSync(`.github/workflows/${name}.yml`, 'utf8')
+      expect(source).not.toContain('pull_request_target')
+      expect(source).toContain('uses: ./.github/actions/resolve-pr')
+      expect(source).toContain('persist-credentials: false')
+    }
     expect(workflow).toContain('workflow_run:')
-    expect(workflow).toContain("workflows: ['PR Review']")
+    expect(workflow).toContain("workflows: ['PR Review', 'PR Metadata']")
     expect(workflow).toContain('types: [completed]')
     expect(workflow).toContain('Checkout trusted base')
     expect(workflow).not.toContain('github.event.pull_request.head.sha')
@@ -1775,11 +1781,27 @@ describe('trusted workflow wiring', () => {
     expect(workflow).toContain('derive-event-context')
   })
 
-  it('bounds each run and cancels stale work with per-PR concurrency', () => {
+  it('queues full scans and single PR writes together without interrupting a posted plan', () => {
     const workflow = readFileSync('.github/workflows/pr-automerge.yml', 'utf8')
 
-    expect(workflow).toContain('cancel-in-progress: true')
-    expect(workflow).toContain('github.event.workflow_run.pull_requests[0].number')
+    expect(workflow).toContain('group: auto-merge-mdx-writes\n')
+    expect(workflow).toContain('queue: max')
+    expect(workflow).toContain('cancel-in-progress: false')
+    expect(workflow).not.toContain('cancel-in-progress: true')
+    expect(workflow).not.toContain('github.run_id')
     expect(workflow).toContain('timeout-minutes:')
+  })
+})
+
+describe('read-only queue assessment', () => {
+  it('accepts exactly one regular MDX blob and rejects mixed changes and symlinks', async () => {
+    const { websiteBlob } = await import('./pr-queue-audit.ts')
+    const blob = 'b'.repeat(40)
+    const diff = `:000000 100644 ${'0'.repeat(40)} ${blob} A\0packages/content/data/websites/site.mdx\0`
+    expect(websiteBlob(diff)).toBe(blob)
+    expect(websiteBlob(diff + diff)).toBeUndefined()
+    expect(websiteBlob(diff.replace('100644', '120000'))).toBeUndefined()
+    expect(websiteBlob(diff.replace('site.mdx', 'nested/site.mdx'))).toBeUndefined()
+    expect(websiteBlob(diff.replace('site.mdx', 'site.js'))).toBeUndefined()
   })
 })
