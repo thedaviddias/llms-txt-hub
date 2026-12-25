@@ -4510,6 +4510,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Bump Tools",
+    "description": "36 free browser-local and Streamable HTTP MCP audio mastering, LUFS loudness, cover art, stem prep, royalty CSV audit, mix QC, DJ library, live stage, tuner, MIDI, and guitar rig tools for independent artists.",
+    "url": "/tools-bump-fm-llms-txt",
+    "content": "# Bump Tools\n\nBump Tools (`tools.bump.fm`) provides 36 free browser-local and Streamable HTTP MCP utilities for independent musicians, producers, and audio engineers—covering mastering, EBU R128 LUFS loudness, release checks, cover art, stem prep, royalty CSV auditing, mix translation, STFT audio repair, DJ library migration, live stage click stems, tuning, pedalboard power physics, MIDI, and promo clips, alongside 8 modular Agent Skills.\n\n## Key Focus Areas\n\n- Audio Mastering, EBU R128 LUFS Loudness & Release Readiness\n- Mix QC, Speaker Translation & STFT Audio Repair\n- Stem Prep, Songwriting, Audio-to-MIDI & Sample Management\n- Independent Music Royalty CSV Auditing & Playlist Bot Forensics\n- DJ Library Migration (Rekordbox/Traktor/CDJ), Live Stage Click Stems & Guitar Rig Physics\n- Remote Streamable HTTP MCP (`https://tools.bump.fm/api/mcp`) & Modular Agent Skills\n\n## About llms.txt Implementation\n\nThe `llms.txt` index at `https://tools.bump.fm/llms.txt` documents all 36 browser-local and MCP-accessible tools grouped by workflow category, along with links to each tool page, `https://tools.bump.fm/SKILL.md`, and `https://tools.bump.fm/server.json`.",
+    "category": "content-media",
+    "slug": "tools-bump-fm-llms-txt",
+    "website": "https://tools.bump.fm",
+    "llmsUrl": "https://tools.bump.fm/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Bumsa Talent Solutions",
     "description": "Bumsa offers expert RPO services in Toronto and digital marketing solutions across Canada to improve hiring, increase leads, and scale your business growth.",
     "url": "/bumsa-talent-solutions-llms-txt",
