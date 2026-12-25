@@ -10439,6 +10439,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "FundedThisWeek",
+    "description": "Daily verified U.S. SEC EDGAR Form D operating startup funding intelligence, open CC BY 4.0 datasets, Clay-ready CSVs, and MCP server.",
+    "url": "/fundedthisweek-llms-txt",
+    "content": "# FundedThisWeek\n\nDaily verified U\\.S\\. SEC EDGAR Form D operating startup funding intelligence, open CC BY 4\\.0 datasets, Clay\\-ready CSVs, and MCP server\\.",
+    "category": "finance-fintech",
+    "slug": "fundedthisweek-llms-txt",
+    "website": "https://fundedthisweek.com/",
+    "llmsUrl": "https://fundedthisweek.com/llms.txt",
+    "llmsFullUrl": "https://fundedthisweek.com/llms-full.txt"
+  },
+  {
     "name": "Fundradar",
     "description": "Browse private equity and venture capital funds activity in Italy for free.",
     "url": "/fundradar-llms-txt",
@@ -22944,6 +22955,17 @@
     "website": "https://showswatched.com",
     "llmsUrl": "https://showswatched.com/llms.txt",
     "llmsFullUrl": "https://showswatched.com/llms-full.txt"
+  },
+  {
+    "name": "ShuffleTurn",
+    "description": "Free browser-based live polls, moderated Q&A, quizzes, turn-order boards, classroom name pickers, and no-email Secret Santa generator with zero attendee sign-up.",
+    "url": "/shuffleturn-llms-txt",
+    "content": "",
+    "category": "automation-workflow",
+    "slug": "shuffleturn-llms-txt",
+    "website": "https://shuffleturn.com/",
+    "llmsUrl": "https://shuffleturn.com/llms.txt",
+    "llmsFullUrl": "https://shuffleturn.com/llms-full.txt"
   },
   {
     "name": "Shwompy",
