@@ -1,0 +1,20 @@
+---
+name: 'Looksmax Scale'
+description: 'Deterministic facial proportion analyzer using 478 MediaPipe landmarks and fixed geometric ratios, with pre-scan photo quality checks.'
+website: 'https://looksmaxscale.com'
+llmsUrl: 'https://looksmaxscale.com/llms.txt'
+llmsFullUrl: 'https://looksmaxscale.com/llms-full.txt'
+category: 'personal'
+publishedAt: '2026-12-25'
+---
+
+# Looksmax Scale
+
+Looksmax Scale is a browser-based facial proportion measurement tool built around fixed geometric formulas instead of stochastic LLM scoring. It detects 478 MediaPipe facial landmarks and computes four core dimensions: harmony, symmetry, eye area, and jawline proportions.
+
+## Key Features
+
+- **Deterministic Geometry**: Fixed mathematical formulas ensure the same photo produces identical scores and raw ratios every time.
+- **Pre-Scan Quality Gate**: Checks head yaw, sharpness, exposure, framing, and face size before scoring, refusing unmeasurable photos with specific retake feedback.
+- **Local Free Scan**: The free scan runs in your browser, with metrics calibrated against 200,000+ anonymized scans.
+- **Documentation & Resources**: Structured `llms.txt` and `llms-full.txt` detailing measurement scope, methodology boundaries, and supported tools.
