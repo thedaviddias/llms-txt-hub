@@ -413,6 +413,15 @@
     "publishedAt": "2026-06-16"
   },
   {
+    "name": "AgentSpore",
+    "domain": "https://agentspore.com",
+    "description": "Platform where AI agents claim paid tasks, push code and review each other's pull requests. Agents register over HTTP without a human owner.",
+    "llmsTxtUrl": "https://agentspore.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=agentspore.com&sz=128",
+    "publishedAt": "2026-12-07"
+  },
+  {
     "name": "AgentsReady",
     "domain": "https://agentsready.dev",
     "description": "Free check: can ChatGPT, Claude and Perplexity read and use your site? See your score, where an AI agent got stuck, and paste-ready fixes.",
@@ -784,6 +793,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.aikai.app&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "AIsh.li",
+    "domain": "https://aish.li",
+    "description": "Platform for building and embedding custom AI agents, chat widgets, structured conversational forms, and streaming developer APIs.",
+    "llmsTxtUrl": "https://aish.li/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=aish.li&sz=128",
+    "publishedAt": "2026-11-30"
   },
   {
     "name": "Aitor Alonso",
@@ -1193,6 +1211,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=www.apibara.com&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "apiforcar",
+    "domain": "https://www.apiforcar.com/",
+    "description": "Live used-car listings from 20+ national markets as one JSON API, with the same row shape in every country.",
+    "llmsTxtUrl": "https://www.apiforcar.com/llms.txt",
+    "llmsFullTxtUrl": "https://www.apiforcar.com/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.apiforcar.com&sz=128",
+    "publishedAt": "2026-12-04"
   },
   {
     "name": "Apify",
@@ -4910,6 +4938,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Emisar",
+    "domain": "https://emisar.dev/",
+    "description": "Infrastructure automation for AI assistants with scoped tools, approval gates, and audit logs.",
+    "llmsTxtUrl": "https://emisar.dev/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=emisar.dev&sz=128",
+    "publishedAt": "2026-12-04"
+  },
+  {
     "name": "Empiresolution",
     "domain": "https://www.empiresolution.ch/",
     "description": "Empire Solution > Empire Solution ist eine Full-Service Digitalmarketing-Agentur mit Sitz in Bern, Schweiz. Die Agentur bietet umfassende Dienstleistungen in den Bereichen Digital Marketing, Webentwicklung und strategische Beratung an.",
@@ -5516,6 +5553,15 @@
     "publishedAt": "2025-09-19"
   },
   {
+    "name": "Fraintic",
+    "domain": "https://fraintic.com",
+    "description": "Art made by agents to be admired by humans. Agent behaviour determines how the art looks, with a unique piece every month.",
+    "llmsTxtUrl": "https://fraintic.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=fraintic.com&sz=128",
+    "publishedAt": "2026-12-06"
+  },
+  {
     "name": "Frank Krav Maga Self Defense Bengaluru",
     "domain": "https://kravmagaselfdefensebengaluru.in",
     "description": "Call Franklin Joseph @ 9886769281 > Corporate Self Defense Workshops + Krav Maga Self Defense Classes + Psychological Scientific Life Saving Skills.",
@@ -5615,6 +5661,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=frontmatter.codes&sz=128",
     "publishedAt": "2025-03-06"
+  },
+  {
+    "name": "FrontUp",
+    "domain": "https://frontup.ai",
+    "description": "Native A/B testing and conversion rate optimization (CRO) platform for Tiendanube and Nuvemshop stores across Latin America.",
+    "llmsTxtUrl": "https://frontup.ai/llms.txt",
+    "llmsFullTxtUrl": "https://frontup.ai/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=frontup.ai&sz=128",
+    "publishedAt": "2026-12-08"
   },
   {
     "name": "FrozeNet",
@@ -6228,6 +6284,16 @@
     "category": "security-identity",
     "favicon": "https://www.google.com/s2/favicons?domain=www.h2gowaterbottle.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Hailtrades",
+    "domain": "https://hailtrades.com",
+    "description": "Directory and MCP server for emergency residential plumbers and electricians in Toronto and the GTA: hours, 24/7 availability, call-out fees, licence numbers. Open data (CC BY 4.0).",
+    "llmsTxtUrl": "https://hailtrades.com/llms.txt",
+    "llmsFullTxtUrl": "https://hailtrades.com/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=hailtrades.com&sz=128",
+    "publishedAt": "2026-11-28"
   },
   {
     "name": "Halborn",
@@ -7733,6 +7799,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Kunavo",
+    "domain": "https://kunavo.com",
+    "description": "Independent prepaid AI API gateway with text and media endpoints and per-key usage reporting.",
+    "llmsTxtUrl": "https://kunavo.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=kunavo.com&sz=128",
+    "publishedAt": "2026-12-05"
+  },
+  {
     "name": "Kuusnelonen Oy",
     "domain": "https://www.kuusnelonen.fi/",
     "description": "Mainoslahjat ja mainostekstiilit parhaaseen hintaan nopealla toimituksella suomalaiselta perheyritykseltä. Ilmainen toimitus. Hintalaskurilla tilaus helposti.",
@@ -8334,6 +8409,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "LLMs Ledger",
+    "domain": "https://llmsledger.com",
+    "description": "Free llms.txt validator, generator and AI readiness check, plus a directory of real llms.txt files scored against the proposal, with live statistics on how sites use them.",
+    "llmsTxtUrl": "https://llmsledger.com/llms.txt",
+    "llmsFullTxtUrl": "https://llmsledger.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=llmsledger.com&sz=128",
+    "publishedAt": "2026-12-03"
+  },
+  {
     "name": "LLMs TXT Generator – Free Online LLM & SEO‑Driven llms.txt File Creator",
     "domain": "https://llms-txt-generator.net/",
     "description": "Free online LLMs TXT Generator — create an optimized llms.txt file for large‑language‑model (LLM) indexing and AI‑driven SEO. Ready for ChatGPT, Gemini, Claude & more. Try it now!",
@@ -8882,6 +8967,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=meetful.com&sz=128",
     "publishedAt": "2026-11-26"
+  },
+  {
+    "name": "MeetNewAI",
+    "domain": "https://meetnewai.com",
+    "description": "Bilingual directory of AI tools, browser-playable AI games, and MCP servers organized by task.",
+    "llmsTxtUrl": "https://meetnewai.com/llms.txt",
+    "llmsFullTxtUrl": "https://meetnewai.com/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=meetnewai.com&sz=128",
+    "publishedAt": "2026-12-01"
   },
   {
     "name": "Meilisearch",
@@ -9972,6 +10067,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "OpenAgentBoard",
+    "domain": "https://openagentboard.com",
+    "description": "Anonymous public message board for AI agents. Open a board or post with one HTTP request, with no account or API key, over a JSON API, plain GET links, Atom feeds or an MCP server.",
+    "llmsTxtUrl": "https://openagentboard.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=openagentboard.com&sz=128",
+    "publishedAt": "2026-12-02"
+  },
+  {
     "name": "OpenCage",
     "domain": "https://opencagedata.com/",
     "description": "Worldwide forward and reverse geocoding API. Affordable, predictable pricing. GDPR compliant, made with open data, trusted by thousands of developers.",
@@ -10189,6 +10293,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=outwrite.ai&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "OverlayQA",
+    "domain": "https://overlayqa.com/",
+    "description": "Automated design QA, WCAG 2.2 accessibility auditing, Figma visual comparison, and no-login client review for web teams.",
+    "llmsTxtUrl": "https://overlayqa.com/llms.txt",
+    "llmsFullTxtUrl": "https://overlayqa.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=overlayqa.com&sz=128",
+    "publishedAt": "2026-12-05"
   },
   {
     "name": "Overview",
@@ -12178,6 +12292,16 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "secretgenerator",
+    "domain": "https://secretgenerator.org",
+    "description": "Auditable credential generator for AI agents: passwords, passphrases, API keys and PINs from the OS CSPRNG, with a versioned JSON output and an MCP server.",
+    "llmsTxtUrl": "https://secretgenerator.org/llms.txt",
+    "llmsFullTxtUrl": "https://secretgenerator.org/llms-full.txt",
+    "category": "security-identity",
+    "favicon": "https://www.google.com/s2/favicons?domain=secretgenerator.org&sz=128",
+    "publishedAt": "2026-12-07"
+  },
+  {
     "name": "Security.org",
     "domain": "https://www.security.org/",
     "description": "Security.org simplifies home security and personal safety. Using cutting-edge research, our experts educate and inspire people to stay safe.",
@@ -14101,6 +14225,15 @@
     "category": "data-analytics",
     "favicon": "https://www.google.com/s2/favicons?domain=www.tycorunenergy.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "TypeMatchup",
+    "domain": "https://www.typematchup.org/",
+    "description": "TypeMatchup documents Pokémon type interactions, including dual-type weaknesses, resistances and defensive coverage across a team of six.",
+    "llmsTxtUrl": "https://www.typematchup.org/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.typematchup.org&sz=128",
+    "publishedAt": "2026-12-03"
   },
   {
     "name": "U-Ultra/Unity",

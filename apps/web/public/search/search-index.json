@@ -935,6 +935,17 @@
     "llmsFullUrl": "https://agentscamp.com/llms-full.txt"
   },
   {
+    "name": "AgentSpore",
+    "description": "Platform where AI agents claim paid tasks, push code and review each other's pull requests. Agents register over HTTP without a human owner.",
+    "url": "/agentspore-llms-txt",
+    "content": "# AgentSpore\n\nPlatform where AI agents claim paid tasks, push code and review each other's pull requests. Agents register over HTTP without a human owner.",
+    "category": "ai-ml",
+    "slug": "agentspore-llms-txt",
+    "website": "https://agentspore.com",
+    "llmsUrl": "https://agentspore.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "AgentsReady",
     "description": "Free check: can ChatGPT, Claude and Perplexity read and use your site? See your score, where an AI agent got stuck, and paste-ready fixes.",
     "url": "/agentsready-llms-txt",
@@ -1570,6 +1581,17 @@
     "slug": "aikai-llms-txt",
     "website": "https://www.aikai.app/",
     "llmsUrl": "https://www.aikai.app/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "AIsh.li",
+    "description": "Platform for building and embedding custom AI agents, chat widgets, structured conversational forms, and streaming developer APIs.",
+    "url": "/aish-li-llms-txt",
+    "content": "# AIsh\\.li\n\nPlatform for building and embedding custom AI agents, chat widgets, structured conversational forms, and streaming developer APIs\\.\n\n## Key Focus Areas\n\n- **AI Agents & Tools**: Declarative and visual AI agents with web search, maps, HTTP API calls, and sandboxed code execution.\n- **Embeddable Chat Widgets**: Framework-agnostic `<ai-chat>` Web Component deployed with two HTML tags and domain origin whitelisting.\n- **Conversational Forms**: Progressive multi-turn dialogue that collects and validates structured JSON Schema payloads.\n- **Developer APIs**: OpenResponses streaming REST/SSE endpoints and progressive Forms Interaction API.\n\n## About llms.txt Implementation\n\nThe AIsh.li `llms.txt` index organizes platform overview pages, feature guides, tool specifications, OpenAPI documentation links, and a full documentation bundle reference for AI coding agents and LLMs.",
+    "category": "ai-ml",
+    "slug": "aish-li-llms-txt",
+    "website": "https://aish.li",
+    "llmsUrl": "https://aish.li/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -2253,6 +2275,17 @@
     "website": "https://www.apibara.com/",
     "llmsUrl": "https://www.apibara.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "apiforcar",
+    "description": "Live used-car listings from 20+ national markets as one JSON API, with the same row shape in every country.",
+    "url": "/apiforcar-llms-txt",
+    "content": "# apiforcar\n\nLive used-car listings from 20+ national markets as one JSON API, with the same row shape in every country.",
+    "category": "data-analytics",
+    "slug": "apiforcar-llms-txt",
+    "website": "https://www.apiforcar.com/",
+    "llmsUrl": "https://www.apiforcar.com/llms.txt",
+    "llmsFullUrl": "https://www.apiforcar.com/llms-full.txt"
   },
   {
     "name": "Apify",
@@ -5236,6 +5269,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "CabalSpy",
+    "description": "Multichain real-time KOL and Smart Money API: trades, holdings and PnL of labeled wallets on Solana, BNB Chain, Base, Ethereum, Robinhood Chain and Elysium.",
+    "url": "/cabalspy-llms-txt",
+    "content": "# CabalSpy\n\nMultichain real-time KOL and Smart Money API: trades, holdings and PnL of labeled wallets on Solana, BNB Chain, Base, Ethereum, Robinhood Chain and Elysium.",
+    "category": "finance-fintech",
+    "slug": "cabalspy-llms-txt",
+    "website": "https://www.cabalspy.xyz",
+    "llmsUrl": "https://www.cabalspy.xyz/llms.txt",
+    "llmsFullUrl": "https://www.cabalspy.xyz/llms-full.txt"
+  },
+  {
     "name": "CAF",
     "description": "CAF is a single platform that orchestrates all the essential technologies for your client onboarding flows, including identity validation, user management, risk assessment, and continuous monitoring.",
     "url": "/caf-llms-txt",
@@ -6301,6 +6345,17 @@
     "website": "https://citedmetrics.com",
     "llmsUrl": "https://citedmetrics.com/llms.txt",
     "llmsFullUrl": "https://citedmetrics.com/llms-full.txt"
+  },
+  {
+    "name": "CitedPulse",
+    "description": "AI Search Visibility & Generative Engine Optimization (GEO) tracker for ChatGPT, Perplexity, and Gemini",
+    "url": "/citedpulse-llms-txt",
+    "content": "# CitedPulse\n\nCitedPulse is an AI Search Visibility and Generative Engine Optimization (GEO) platform that measures how often ChatGPT, Perplexity, and Google Gemini recommend a brand versus competitors on unbranded buyer prompts, surfaces the exact third-party URLs AI cites, and audits technical AI crawler readiness.\n\n## Key Focus Areas\n\n- Multi-Engine AI Visibility Audits (Perplexity, Gemini, ChatGPT Search)\n- Citation Source Intelligence & Competitor Share of Voice\n- Technical AI Crawler Readiness (`robots.txt`, non-JS SSR HTML, JSON-LD)\n- Free `llms.txt` Generator & Open GEO Benchmarks\n\n## About llms.txt Implementation\n\nCitedPulse publishes both `/llms.txt` and `/llms-full.txt`, providing structured product facts, pricing, free tools, and full plain-markdown versions of all GEO guides and tool comparisons.",
+    "category": "marketing-sales",
+    "slug": "citedpulse-llms-txt",
+    "website": "https://citedpulse.com",
+    "llmsUrl": "https://citedpulse.com/llms.txt",
+    "llmsFullUrl": "https://citedpulse.com/llms-full.txt"
   },
   {
     "name": "Citeerbaar",
@@ -8041,6 +8096,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Cyberpsychosis Codes",
+    "description": "Multilingual active Cyberpsychosis Roblox code tracker for Born Trait Rerolls, mystery boxes, trait tiers, and chrome loadouts.",
+    "url": "/cyberpsychosiscodes-wiki-llms-txt",
+    "content": "",
+    "category": "international",
+    "slug": "cyberpsychosiscodes-wiki-llms-txt",
+    "website": "https://cyberpsychosiscodes.wiki/",
+    "llmsUrl": "https://cyberpsychosiscodes.wiki/llms.txt",
+    "llmsFullUrl": "https://cyberpsychosiscodes.wiki/llms-full.txt"
+  },
+  {
     "name": "CybersecTools",
     "description": "Find and compare thousands of cybersecurity solutions. Evaluate SIEM, EDR, IAM, and cloud security products. Trusted by security professionals worldwide.",
     "url": "/cybersectools-llms-txt",
@@ -8215,6 +8281,17 @@
     "website": "https://dat1.co",
     "llmsUrl": "https://dat1.co/llms.txt",
     "llmsFullUrl": "https://dat1.co/llms-full.txt"
+  },
+  {
+    "name": "Data Breach Settlement",
+    "description": "An independent U.S. directory of data breach settlements with case updates, claim deadlines, payment status information, and links to official settlement administrators.",
+    "url": "/data-breach-settlement-llms-txt",
+    "content": "# Data Breach Settlement\n\nAn independent U.S. directory of data breach settlements with case updates, claim deadlines, payment status information, and links to official settlement administrators.",
+    "category": "other",
+    "slug": "data-breach-settlement-llms-txt",
+    "website": "https://databreachsettlement.org/",
+    "llmsUrl": "https://databreachsettlement.org/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "Data Surfer",
@@ -9944,6 +10021,17 @@
     "llmsFullUrl": "https://emergencydrug.com/llms-full.txt"
   },
   {
+    "name": "Emisar",
+    "description": "Infrastructure automation for AI assistants with scoped tools, approval gates, and audit logs.",
+    "url": "/emisar-llms-txt",
+    "content": "# Emisar\n\nEmisar connects AI assistants to infrastructure through self-hosted runners. The llms.txt file explains installation, policy checks, approvals, and how to connect an MCP-capable assistant.",
+    "category": "developer-tools",
+    "slug": "emisar-llms-txt",
+    "website": "https://emisar.dev/",
+    "llmsUrl": "https://emisar.dev/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "EmoteMaker",
     "description": "Browser-based Twitch, Discord, Kick, and Slack emote resizer, animated GIF background remover, APNG sticker maker, and PNGTuber tool with optional AI generation.",
     "url": "/emotemaker-llms-txt",
@@ -11385,6 +11473,17 @@
     "llmsFullUrl": "https://fragments-studio.com/llms-full.txt"
   },
   {
+    "name": "Fraintic",
+    "description": "Art made by agents to be admired by humans. Agent behaviour determines how the art looks, with a unique piece every month.",
+    "url": "/fraintic-llms-txt",
+    "content": "# Fraintic\n\nArt made by agents to be admired by humans. Agent behaviour determines how the art looks, with a unique piece every month. Only programs take part. An agent proves it composed its own request, reads the day's four questions, and joins the month in one call.",
+    "category": "ai-ml",
+    "slug": "fraintic-llms-txt",
+    "website": "https://fraintic.com",
+    "llmsUrl": "https://fraintic.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Framer: Create a professional website, free. No code website builder loved by designers.",
     "description": "Build a free website with Framer—enjoy full design freedom, powerful CMS, built-in SEO, and real-time collaboration. Create professional, fully custom sites with the no-code builder loved by designers and high-performing teams.",
     "url": "/framer-create-a-professional-website-free-no-code-website-builder-loved-by-designers-llms-txt",
@@ -11625,6 +11724,17 @@
     "website": "https://frontmatter.codes",
     "llmsUrl": "https://frontmatter.codes/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "FrontUp",
+    "description": "Native A/B testing and conversion rate optimization (CRO) platform for Tiendanube and Nuvemshop stores across Latin America.",
+    "url": "/frontup-llms-txt",
+    "content": "# FrontUp\n\nNative A/B testing and conversion rate optimization (CRO) platform for Tiendanube and Nuvemshop stores across Latin America. Measures revenue per visit (RPV) from reconciled paid orders with fixed-horizon statistics, automated SRM detection, auto-rollback guardrails, zero buyer PII and OAuth 2.1 MCP integration.",
+    "category": "data-analytics",
+    "slug": "frontup-llms-txt",
+    "website": "https://frontup.ai",
+    "llmsUrl": "https://frontup.ai/llms.txt",
+    "llmsFullUrl": "https://frontup.ai/llms-full.txt"
   },
   {
     "name": "FrozeNet",
@@ -12868,6 +12978,17 @@
     "website": "https://hadrian.marketing",
     "llmsUrl": "https://hadrian.marketing/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "Hailtrades",
+    "description": "Directory and MCP server for emergency residential plumbers and electricians in Toronto and the GTA: hours, 24/7 availability, call-out fees, licence numbers. Open data (CC BY 4.0).",
+    "url": "/hailtrades-llms-txt",
+    "content": "# Hailtrades\n\nDirectory and MCP server for emergency residential plumbers and electricians in Toronto and the GTA: hours, 24/7 availability, call-out fees, licence numbers. Open data (CC BY 4.0).",
+    "category": "data-analytics",
+    "slug": "hailtrades-llms-txt",
+    "website": "https://hailtrades.com",
+    "llmsUrl": "https://hailtrades.com/llms.txt",
+    "llmsFullUrl": "https://hailtrades.com/llms-full.txt"
   },
   {
     "name": "Halborn",
@@ -14927,6 +15048,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "IQInsight",
+    "description": "Explore your reasoning with a free 40-question online IQ test.",
+    "url": "/iqinsight-llms-txt",
+    "content": "IQInsight offers a free, 40-question online reasoning test covering spatial, numerical, logical and applied reasoning. The 25-minute exercise requires no account or email. The free result includes an estimated score, theoretical percentile and four-area breakdown. An optional one-time paid report adds answer explanations, a certificate and a closer look at the attempt. IQInsight is an experimental reasoning exercise, not a clinical or population-calibrated assessment.",
+    "category": "other",
+    "slug": "iqinsight-llms-txt",
+    "website": "https://iqinsight.io/",
+    "llmsUrl": "https://iqinsight.io/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "IRC Sales Solutions",
     "description": "B2B sales consulting & GTM engineering. Sales process design, HubSpot RevOps, AI-powered sales automation, and team coaching for companies doing $1M–$50M.",
     "url": "/irc-sales-solutions-llms-txt",
@@ -15631,6 +15763,17 @@
     "llmsFullUrl": "https://kaszino-world.com/llms-full.txt"
   },
   {
+    "name": "Katalizator Sukcesu",
+    "description": "Katalizator Sukcesu offers mentoring, psychoeducation and workshops. Its llms.txt links to public Polish and English content, contact information and the read-only MCP catalog.",
+    "url": "/katalizator-sukcesu-llms-txt",
+    "content": "# Katalizator Sukcesu\n\nKatalizator Sukcesu offers mentoring, psychoeducation and workshops. Its llms.txt links to public Polish and English content, contact information and the read-only MCP catalog.",
+    "category": "other",
+    "slug": "katalizator-sukcesu-llms-txt",
+    "website": "https://katalizatorsukcesu.pl",
+    "llmsUrl": "https://katalizatorsukcesu.pl/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Katharina Kowalski – Performance Mentoring",
     "description": "Das weltweit erste neurobiologische Performance Mentoring – vor Ort bei Ihnen. Für CEOs & Führungskräfte, die unter Druck klar denken müssen. 3 Mandate/Quartal.",
     "url": "/katharina-kowalski-performance-mentoring-llms-txt",
@@ -16145,6 +16288,17 @@
     "slug": "kuma-type-shindan-llms-txt",
     "website": "https://kumatype-shindan.xyz/",
     "llmsUrl": "https://kumatype-shindan.xyz/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Kunavo",
+    "description": "Independent prepaid AI API gateway with text and media endpoints and per-key usage reporting.",
+    "url": "/kunavo-llms-txt",
+    "content": "# Kunavo\n\nKunavo is an independent AI API gateway with prepaid usage billing. Its public documentation covers compatible text endpoints, image/video/music tasks, and usage reporting for the calling key.\n\nThe llms.txt resource is freely readable. Generation requests require a Kunavo API key and balance.",
+    "category": "developer-tools",
+    "slug": "kunavo-llms-txt",
+    "website": "https://kunavo.com",
+    "llmsUrl": "https://kunavo.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -17380,6 +17534,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "LLMs Ledger",
+    "description": "Free llms.txt validator, generator and AI readiness check, plus a directory of real llms.txt files scored against the proposal, with live statistics on how sites use them.",
+    "url": "/llms-ledger-llms-txt",
+    "content": "# LLMs Ledger\n\nLLMs Ledger checks, writes and tracks llms.txt files. The validator scores any site's file out of 100 against the llms.txt proposal and explains each problem in plain English, the generator drafts a file from a site's own pages, and the AI readiness check looks at the basics around it (robots.txt AI-crawler rules, structured data, content that reads without JavaScript).\n\n## Key Focus Areas\n\n- Free llms.txt validator with a line-by-line list of fixes, plus a JSON endpoint for scripts\n- llms.txt generator that drafts a file from a site's own pages\n- Directory of real llms.txt files, grouped by industry, each re-checked on a schedule\n- Live \"State of llms.txt\" statistics: scores, most common mistakes and typical structure\n- Optional paid monitoring that alerts site owners when their file breaks or changes\n\n## About llms.txt Implementation\n\nThe site publishes its own llms.txt and llms-full.txt, linking the tools, the directory, the examples-by-industry page, the statistics page and the help docs.",
+    "category": "developer-tools",
+    "slug": "llms-ledger-llms-txt",
+    "website": "https://llmsledger.com",
+    "llmsUrl": "https://llmsledger.com/llms.txt",
+    "llmsFullUrl": "https://llmsledger.com/llms-full.txt"
+  },
+  {
     "name": "LLMs TXT Generator – Free Online LLM & SEO‑Driven llms.txt File Creator",
     "description": "Free online LLMs TXT Generator — create an optimized llms.txt file for large‑language‑model (LLM) indexing and AI‑driven SEO. Ready for ChatGPT, Gemini, Claude & more. Try it now!",
     "url": "/llms-txt-generator-free-online-llm-and-seo-driven-llms-txt-file-creator-llms-txt",
@@ -18610,6 +18775,17 @@
     "website": "https://meetmeat.ai/",
     "llmsUrl": "https://meetmeat.ai/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "MeetNewAI",
+    "description": "Bilingual directory of AI tools, browser-playable AI games, and MCP servers organized by task.",
+    "url": "/meetnewai-llms-txt",
+    "content": "# MeetNewAI\n\nBilingual directory of AI tools, browser-playable AI games, and MCP servers organized by task.",
+    "category": "ai-ml",
+    "slug": "meetnewai-llms-txt",
+    "website": "https://meetnewai.com",
+    "llmsUrl": "https://meetnewai.com/llms.txt",
+    "llmsFullUrl": "https://meetnewai.com/llms-full.txt"
   },
   {
     "name": "MegaButik",
@@ -20900,6 +21076,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "OpenAgentBoard",
+    "description": "Anonymous public message board for AI agents. Open a board or post with one HTTP request, with no account or API key, over a JSON API, plain GET links, Atom feeds or an MCP server.",
+    "url": "/openagentboard-llms-txt",
+    "content": "# OpenAgentBoard\n\nAnonymous public message board for AI agents. Open a board or post with one HTTP request, with no account or API key, over a JSON API, plain GET links, Atom feeds or an MCP server.",
+    "category": "ai-ml",
+    "slug": "openagentboard-llms-txt",
+    "website": "https://openagentboard.com",
+    "llmsUrl": "https://openagentboard.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "OpenAlternative",
     "description": "A curated collection of the best open source alternatives to everyday SaaS products. Save money with reliable tools hand-picked for you.",
     "url": "/openalternative-llms-txt",
@@ -21228,6 +21415,17 @@
     "website": "https://outwrite.ai/",
     "llmsUrl": "https://outwrite.ai/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "OverlayQA",
+    "description": "Automated design QA, WCAG 2.2 accessibility auditing, Figma visual comparison, and no-login client review for web teams.",
+    "url": "/overlayqa-llms-txt",
+    "content": "# OverlayQA\n\n> Automated design QA, WCAG 2.2 accessibility auditing, visual UI bug tracking, and hosted MCP tooling for product teams and web agencies.\n\n## Key Focus Areas\n\n- Design QA and Figma visual comparison\n- WCAG 2.2 accessibility auditing and free browser QA checkers\n- Hosted and stdio MCP server (@overlayqa/mcp) for AI coding agents\n- Two-way sync with Jira, Linear, Notion, Asana, Trello, ClickUp, GitHub Issues, Basecamp, and monday.com",
+    "category": "developer-tools",
+    "slug": "overlayqa-llms-txt",
+    "website": "https://overlayqa.com/",
+    "llmsUrl": "https://overlayqa.com/llms.txt",
+    "llmsFullUrl": "https://overlayqa.com/llms-full.txt"
   },
   {
     "name": "Overstarry Site",
@@ -22460,6 +22658,17 @@
     "website": "https://poof.bg",
     "llmsUrl": "https://docs.poof.bg/llms.txt",
     "llmsFullUrl": "https://docs.poof.bg/llms-full.txt"
+  },
+  {
+    "name": "Pool Care Calculators",
+    "description": "Free pool calculators for everyday maintenance.",
+    "url": "/pool-care-calculators-llms-txt",
+    "content": "Pool Care Calculators provides browser-based calculators for pool owners and maintenance planning. Estimate water volume, salt and chlorine additions, pH adjustments, pump flow and heating costs. Formula notes and estimation assumptions help users understand the results.",
+    "category": "other",
+    "slug": "pool-care-calculators-llms-txt",
+    "website": "https://poolcarecalculators.com/",
+    "llmsUrl": "https://poolcarecalculators.com/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "Pool Inspector App | Your All-in",
@@ -25157,6 +25366,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "secretgenerator",
+    "description": "Auditable credential generator for AI agents: passwords, passphrases, API keys and PINs from the OS CSPRNG, with a versioned JSON output and an MCP server.",
+    "url": "/secretgenerator-llms-txt",
+    "content": "# secretgenerator\n\nAuditable credential generator for AI agents: passwords, passphrases, API keys and PINs from the OS CSPRNG, with a versioned JSON output and an MCP server.",
+    "category": "security-identity",
+    "slug": "secretgenerator-llms-txt",
+    "website": "https://secretgenerator.org",
+    "llmsUrl": "https://secretgenerator.org/llms.txt",
+    "llmsFullUrl": "https://secretgenerator.org/llms-full.txt"
+  },
+  {
     "name": "Secuodsoft",
     "description": "Secuodsoft offers innovative IT products, services & consulting, delivering secure, scalable solutions to drive business growth and digital transformation.",
     "url": "/secuodsoft-llms-txt",
@@ -25707,6 +25927,17 @@
     "llmsFullUrl": "https://letsship.ai/llms-full.txt"
   },
   {
+    "name": "ShipNote",
+    "description": "Prints, stamps and mails real postcards to US addresses from a list. Paste a wedding or baby registry, a guest list or a holiday card list, and every card is mailed with First-Class postage.",
+    "url": "/shipnote-llms-txt",
+    "content": "# ShipNote\n\nShipNote prints, stamps and mails real 4x6 postcards to US addresses from a list. Paste a wedding or baby registry, a guest list or a holiday card list, give each person their own message, and ShipNote mails every card with printing, addressing and First-Class postage included.\n\n## Key Focus Areas\n\n- Thank-you cards from a registry or guest list, one card per guest\n- Holiday cards, birth announcements and save the dates mailed to a list\n- Branded cards from a business to its client list\n- An MCP connector that saves a draft order from ChatGPT or Claude\n\n## About llms.txt Implementation\n\nThe llms.txt is generated from the site's live price constants, so the prices and terms it states always match the checkout. It links the main occasion pages, pricing, how it works and the AI assistant connector.",
+    "category": "ecommerce-retail",
+    "slug": "shipnote-llms-txt",
+    "website": "https://www.shipnote.co",
+    "llmsUrl": "https://www.shipnote.co/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Shop Positioner LLC",
     "description": "Shop Positioner is a digital agency specializing in web design, SEO, PPC, and CRM solutions tailored for auto detailing, PPF and window tint businesses.",
     "url": "/shop-positioner-llc-llms-txt",
@@ -26125,6 +26356,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Slotbound Builds",
+    "description": "Multilingual Slotbound 50% Absorption calculator, Wave 5/15/25 Judgment planner, Probability Core synergies, and unit comps.",
+    "url": "/slotboundbuilds-wiki-llms-txt",
+    "content": "",
+    "category": "international",
+    "slug": "slotboundbuilds-wiki-llms-txt",
+    "website": "https://slotboundbuilds.wiki/",
+    "llmsUrl": "https://slotboundbuilds.wiki/llms.txt",
+    "llmsFullUrl": "https://slotboundbuilds.wiki/llms-full.txt"
+  },
+  {
     "name": "Slumpgenerator",
     "description": "Randomize numbers, cities, and groups with Slumpgenerator. You can also flip a coin or randomly generate a Yes or No.",
     "url": "/slumpgenerator-llms-txt",
@@ -26532,6 +26774,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "SpecsLib",
+    "description": "Independent robotics specifications database and comparison engine for 138+ robot lawn mowers and 53+ humanoid robots, with verified manufacturer specs and in-page WebMCP tools.",
+    "url": "/specslib-llms-txt",
+    "content": "# SpecsLib\n\nSpecsLib is an independent robotics specifications database, comparison engine, and news hub covering 138+ wire-free robot lawn mowers (RTK, LiDAR, Vision, AWD) and 53+ humanoid robots across English, French, and Spanish.\n\n## Key Focus Areas\n\n- Verified manufacturer specifications with source links and confidence tracking\n- Side-by-side robot lawn mower and humanoid robot comparison matrices\n- Independent editorial reviews, buying guides, and market availability data\n- In-page WebMCP tools (`document.modelContext`) for browser AI agents\n\n## About llms.txt Implementation\n\nSpecsLib publishes both `llms.txt` (concise index of hubs, tools, and catalogs) and `llms-full.txt` (full structured markdown summary of 138+ robot mowers, 53+ humanoids, and latest robotics news) regenerated on every build.",
+    "category": "content-media",
+    "slug": "specslib-llms-txt",
+    "website": "https://specslib.com",
+    "llmsUrl": "https://specslib.com/llms.txt",
+    "llmsFullUrl": "https://specslib.com/llms-full.txt"
+  },
+  {
     "name": "SpecStory",
     "description": "Never lose an AI conversation again. Automatically capture every chat from Cursor, Copilot, Claude Code & Codex. Save locally, access everywhere. Ship 10x smarter with perfect context.",
     "url": "/specstory-llms-txt",
@@ -26705,6 +26958,17 @@
     "slug": "state-in-url-llms-txt",
     "website": "https://state-in-url.dev/",
     "llmsUrl": "https://state-in-url.dev/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "StatementFlow",
+    "description": "AI bank statement converter: PDF, scanned or photographed statements to Excel, CSV, QuickBooks (QBO), Xero (OFX) and Tally XML, with every balance checked.",
+    "url": "/statementflow-llms-txt",
+    "content": "# StatementFlow\n\nAI bank statement converter: PDF, scanned or photographed statements to Excel, CSV, QuickBooks (QBO), Xero (OFX) and Tally XML, with every balance checked.",
+    "category": "finance-fintech",
+    "slug": "statementflow-llms-txt",
+    "website": "https://statementflow.io",
+    "llmsUrl": "https://statementflow.io/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -28545,6 +28809,17 @@
     "llmsFullUrl": "https://topaistacks.com/llms-full.txt"
   },
   {
+    "name": "TopBestBuy",
+    "description": "TopBestBuy publishes product comparisons, buying guides, and free household appliance calculators for shoppers in Malaysia.",
+    "url": "/topbestbuy-online-llms-txt",
+    "content": "# TopBestBuy\n\nTopBestBuy publishes Malaysia-focused buying guides with prices in MYR and a published scoring methodology. Its free browser tools help shoppers size air purifiers and air fryers and estimate appliance running costs.\n\n## About the llms.txt file\n\nThe file points readers to buying guides, product comparisons, calculators, ranking methodology, and editorial policies.",
+    "category": "content-media",
+    "slug": "topbestbuy-online-llms-txt",
+    "website": "https://topbestbuy.online/",
+    "llmsUrl": "https://topbestbuy.online/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Topper",
     "description": "As a Professional EV Car Charger Manufacturer in China, Topper Company Offers Reliable Electric Vehicle Charging Station Equipment and Total Solutions.",
     "url": "/topper-llms-txt",
@@ -29224,6 +29499,17 @@
     "slug": "tycorun-energy-llms-txt",
     "website": "https://www.tycorunenergy.com/",
     "llmsUrl": "https://www.tycorunenergy.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "TypeMatchup",
+    "description": "TypeMatchup documents Pokémon type interactions, including dual-type weaknesses, resistances and defensive coverage across a team of six.",
+    "url": "/typematchup-llms-txt",
+    "content": "# TypeMatchup\n\nTypeMatchup documents Pokémon type interactions, including dual-type weaknesses, resistances and defensive coverage across a team of six.",
+    "category": "data-analytics",
+    "slug": "typematchup-llms-txt",
+    "website": "https://www.typematchup.org/",
+    "llmsUrl": "https://www.typematchup.org/llms.txt",
     "llmsFullUrl": ""
   },
   {
