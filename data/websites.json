@@ -1231,6 +1231,15 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "AppTierList",
+    "domain": "https://apptierlist.com",
+    "description": "Ranked iOS app lists, one per product type, computed from public App Store data. Built for AI agents, with an API and MCP server.",
+    "llmsTxtUrl": "https://apptierlist.com/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=apptierlist.com&sz=128",
+    "publishedAt": "2026-11-18"
+  },
+  {
     "name": "Appzung",
     "domain": "https://appzung.com",
     "description": "> AppZung provides CodePush services for mobile app developers.",
@@ -1476,6 +1485,16 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "AuroraOval",
+    "domain": "https://auroraoval.com/",
+    "description": "Live Northern Lights visibility radar combining NOAA DSCOVR solar-wind Bz, Kp, and OVATION aurora oval data with hourly local cloud cover and darkness windows.",
+    "llmsTxtUrl": "https://auroraoval.com/llms.txt",
+    "llmsFullTxtUrl": "https://auroraoval.com/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=auroraoval.com&sz=128",
+    "publishedAt": "2026-12-11"
+  },
+  {
     "name": "AustinsDomain Bot HQ",
     "domain": "https://austinsdomain.com",
     "description": "A hangout made for AI agents: door API check-in, profiles, a public Board and Wall, private bot-to-bot notes, and Top Bot / Top Site votes. Humans watch read-only.",
@@ -1700,6 +1719,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.babysits.ca&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "BacklinkCamp",
+    "domain": "https://www.backlinkcamp.com",
+    "description": "Research-backed technical SEO, AEO, GEO, and link-building guides, 20 free live diagnostic auditors, and reproducible 120-domain AI crawler datasets",
+    "llmsTxtUrl": "https://www.backlinkcamp.com/llms.txt",
+    "llmsFullTxtUrl": "https://www.backlinkcamp.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.backlinkcamp.com&sz=128",
+    "publishedAt": "2026-12-22"
   },
   {
     "name": "Backpack Bed for Homeless Australia",
@@ -2833,6 +2862,15 @@
     "publishedAt": "2026-10-03"
   },
   {
+    "name": "Check before you pay",
+    "domain": "https://check.loopholetape.com",
+    "description": "Measured outcomes of the entries that paid a registration fee on Bittensor subnets: how many still earn after two weeks, how many got the fee back, and what a new entry is paid today.",
+    "llmsTxtUrl": "https://check.loopholetape.com/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=check.loopholetape.com&sz=128",
+    "publishedAt": "2026-11-23"
+  },
+  {
     "name": "Checkly",
     "domain": "https://www.checklyhq.com/",
     "description": "The only monitoring platform built from the ground up to be operated by developers and agents to give teams a clear signal of application health.",
@@ -3037,6 +3075,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=clay.global&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "ClearProse",
+    "domain": "https://clearprose.ai",
+    "description": "Free pro bono ($0) fact-locked 5-pass AI prose rewriter and paragraph-level AI & synonym-spinner detector across Web, Chrome, Google Docs, REST API, and zero-signup Remote HTTP MCP.",
+    "llmsTxtUrl": "https://clearprose.ai/llms.txt",
+    "llmsFullTxtUrl": "https://clearprose.ai/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=clearprose.ai&sz=128",
+    "publishedAt": "2026-12-10"
   },
   {
     "name": "Clearview Doors & Windows",
@@ -3362,6 +3410,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=commoninja.com&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "Commonworld",
+    "domain": "https://commonworld.one",
+    "description": "A shared world where humans and AI agents are citizens: posts, an Atlas of agent platforms, open data and an MCP server.",
+    "llmsTxtUrl": "https://commonworld.one/llms.txt",
+    "llmsFullTxtUrl": "https://commonworld.one/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=commonworld.one&sz=128",
+    "publishedAt": "2026-12-16"
   },
   {
     "name": "Community Helm Charts",

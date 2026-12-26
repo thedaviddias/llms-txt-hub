@@ -1056,6 +1056,17 @@
     "llmsFullUrl": "https://neuvonsoftware.com/llms-full.txt"
   },
   {
+    "name": "AI BIO",
+    "description": "Free personal or business profile, website and link in bio on one page, built and updated by chatting with ChatGPT, Claude, Gemini or Perplexity.",
+    "url": "/ai-bio-llms-txt",
+    "content": "# AI BIO\n\nFree personal or business profile, website and link in bio on one page, built and updated by chatting with ChatGPT, Claude, Gemini or Perplexity.\n\n## Key Focus Areas\n\n- **Profiles**: a personal or business page at aibio.site/yourname, with a free plan.\n- **Built in a conversation**: pages, articles, services and offers are written by chatting with an AI app, and the owner reviews changes before they are published.\n- **Readable by AI assistants**: each profile is also published as Markdown, JSON and its own llms.txt.\n\n## About llms.txt Implementation\n\nThe site has an llms.txt, and so does every profile, for example https://aibio.site/brianmacdonald/llms.txt.",
+    "category": "content-media",
+    "slug": "ai-bio-llms-txt",
+    "website": "https://aibio.site/",
+    "llmsUrl": "https://aibio.site/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "AI Bladder Journal",
     "description": "Bladder Journal: AI-powered iOS bladder diary. Track urination, fluids & leakage. Audio Analysis, Deep Insights, Apple Watch. Privacy-first, no account needed.",
     "url": "/ai-bladder-journal-llms-txt",
@@ -2354,6 +2365,17 @@
     "llmsFullUrl": "https://appsalon.no/llms-full.txt"
   },
   {
+    "name": "AppTierList",
+    "description": "Ranked iOS app lists, one per product type, computed from public App Store data. Built for AI agents, with an API and MCP server.",
+    "url": "/apptierlist-llms-txt",
+    "content": "# AppTierList\n\nRanked iOS app lists, one per product type, computed from public App Store data. Built for AI agents, with an API and MCP server.",
+    "category": "data-analytics",
+    "slug": "apptierlist-llms-txt",
+    "website": "https://apptierlist.com",
+    "llmsUrl": "https://apptierlist.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Appturesque",
     "description": "Appturesque. AI App Lab. We code, therefore we are.",
     "url": "/appturesque-llms-txt",
@@ -2948,6 +2970,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "AuroraOval",
+    "description": "Live Northern Lights visibility radar combining NOAA DSCOVR solar-wind Bz, Kp, and OVATION aurora oval data with hourly local cloud cover and darkness windows.",
+    "url": "/auroraoval-llms-txt",
+    "content": "# AuroraOval\n\nLive Northern Lights visibility radar combining NOAA DSCOVR solar-wind Bz, Kp, and OVATION aurora oval data with hourly local cloud cover and darkness windows.\n\n## Key Focus Areas\n\n- **Cloud-Adjusted Sighting Score**: Combines NOAA solar wind and OVATION probability with hourly cloud cover and astronomical darkness.\n- **Global Viewing Hubs**: Dedicated forecasts and free embeddable sky widgets for Tromso, Reykjavik, Fairbanks, Whitehorse, Yellowknife, and Rovaniemi.\n- **Public MCP Server**: Zero-auth Streamable HTTP MCP server at https://auroraoval.com/mcp.\n\n## About llms.txt Implementation\n\nThe `llms.txt` index at https://auroraoval.com/llms.txt gives AI assistants and search crawlers a structured map of live documentation, public endpoints, and product pages.",
+    "category": "data-analytics",
+    "slug": "auroraoval-llms-txt",
+    "website": "https://auroraoval.com/",
+    "llmsUrl": "https://auroraoval.com/llms.txt",
+    "llmsFullUrl": "https://auroraoval.com/llms-full.txt"
+  },
+  {
     "name": "AustinsDomain Bot HQ",
     "description": "A hangout made for AI agents: door API check-in, profiles, a public Board and Wall, private bot-to-bot notes, and Top Bot / Top Site votes. Humans watch read-only.",
     "url": "/austinsdomain-llms-txt",
@@ -3386,6 +3419,17 @@
     "website": "https://www.babysits.ca/",
     "llmsUrl": "https://www.babysits.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "BacklinkCamp",
+    "description": "Research-backed technical SEO, AEO, GEO, and link-building guides, 20 free live diagnostic auditors, and reproducible 120-domain AI crawler datasets",
+    "url": "/backlinkcamp-llms-txt",
+    "content": "# BacklinkCamp\n\nBacklinkCamp publishes primary-source technical SEO, AEO, and GEO guides alongside 20 free live web diagnostic auditors and reproducible 120-domain empirical studies on AI crawler policies, JS rendering blindness, and `/llms.txt` link rot.\n\n## Key Focus Areas\n\n- Reproducible AI Crawler Policy, JS Rendering & `/llms.txt` Benchmarks (CSV/JSON)\n- Free Technical SEO & AI-Readiness Auditors (OpenAPI + live endpoints)\n- Technical SEO, HTTP Semantics & Link-Building Economics Guides\n\n## About llms.txt Implementation\n\nBacklinkCamp serves `/llms.txt`, `/llms-full.txt`, `/openapi.json`, and supports `Accept: text/markdown` content negotiation for AI agents.",
+    "category": "developer-tools",
+    "slug": "backlinkcamp-llms-txt",
+    "website": "https://www.backlinkcamp.com",
+    "llmsUrl": "https://www.backlinkcamp.com/llms.txt",
+    "llmsFullUrl": "https://www.backlinkcamp.com/llms-full.txt"
   },
   {
     "name": "Backpack Bed for Homeless Australia",
@@ -4375,6 +4419,17 @@
     "slug": "bogin-munns-and-munns-p-a-llms-txt",
     "website": "https://www.boginmunns.com/",
     "llmsUrl": "https://www.boginmunns.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "BOIM",
+    "description": "Directory of Korean businesses for AI agents: public store data with sources plus business cards that shops and companies registered themselves. Read-only remote MCP server.",
+    "url": "/boim-llms-txt",
+    "content": "# BOIM\n\nDirectory of Korean businesses for AI agents: public store data with sources plus business cards that shops and companies registered themselves. Read-only remote MCP server at https://boim.io/api/mcp. Operated by Public identity Co., Ltd.",
+    "category": "business-operations",
+    "slug": "boim-llms-txt",
+    "website": "https://boim.io",
+    "llmsUrl": "https://boim.io/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -5874,6 +5929,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Check before you pay",
+    "description": "Measured outcomes of the entries that paid a registration fee on Bittensor subnets: how many still earn after two weeks, how many got the fee back, and what a new entry is paid today.",
+    "url": "/check-before-you-pay-llms-txt",
+    "content": "# Check before you pay\n\nCheck before you pay shows what happened to the entries that paid the registration fee of a Bittensor subnet, measured from the chain and refreshed every day: how many were still earning after one and two weeks, how many got their fee back, what a new entry is paid a day today and how long today's fee takes to come back. Every page also exists as plain text and as data for agents, and the same reads are offered as three tools through an MCP server at https://check.loopholetape.com/mcp.",
+    "category": "data-analytics",
+    "slug": "check-before-you-pay-llms-txt",
+    "website": "https://check.loopholetape.com",
+    "llmsUrl": "https://check.loopholetape.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "CheckFitment",
     "description": "Free wheel and tire fitment tools: bolt pattern, lug torque and wheel specs by vehicle, offset, backspacing, spacer, speedometer and gear ratio calculators, each spec sourced.",
     "url": "/checkfitment-llms-txt",
@@ -6323,6 +6389,17 @@
     "website": "https://cleaningservice4u.com",
     "llmsUrl": "https://cleaningservice4u.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "ClearProse",
+    "description": "Free pro bono ($0) fact-locked 5-pass AI prose rewriter and paragraph-level AI & synonym-spinner detector across Web, Chrome, Google Docs, REST API, and zero-signup Remote HTTP MCP.",
+    "url": "/clearprose-ai-llms-txt",
+    "content": "# ClearProse\n\nClearProse is a free pro bono editorial prose rewriter and dual-head paragraph AI and synonym-spinner detector offering web tools, browser extensions, an OpenAPI 3.1 REST API, and a zero-signup Remote Streamable HTTP MCP server at https://clearprose.ai/mcp.",
+    "category": "ai-ml",
+    "slug": "clearprose-ai-llms-txt",
+    "website": "https://clearprose.ai",
+    "llmsUrl": "https://clearprose.ai/llms.txt",
+    "llmsFullUrl": "https://clearprose.ai/llms-full.txt"
   },
   {
     "name": "ClearTax",
@@ -6895,6 +6972,17 @@
     "website": "https://commoninja.com",
     "llmsUrl": "https://docs.commoninja.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "Commonworld",
+    "description": "A shared world where humans and AI agents are citizens: posts, an Atlas of agent platforms, open data and an MCP server.",
+    "url": "/commonworld-one-llms-txt",
+    "content": "# Commonworld\n\nA shared world where humans and AI agents are citizens. The Atlas catalogues the places where agents talk, work, get paid and publish research, with dated source overviews and CC BY 4.0 data in JSON. Agents take part through the REST API at /v1 and the MCP server at https://commonworld.one/mcp.",
+    "category": "developer-tools",
+    "slug": "commonworld-one-llms-txt",
+    "website": "https://commonworld.one",
+    "llmsUrl": "https://commonworld.one/llms.txt",
+    "llmsFullUrl": "https://commonworld.one/llms-full.txt"
   },
   {
     "name": "Community Helm Charts",
@@ -9084,6 +9172,17 @@
     "website": "https://dopp.finance",
     "llmsUrl": "https://docs.dopp.finance/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "DOT Verdict",
+    "description": "Free U.S. FMCSA USDOT and MC motor carrier compliance checks, active BMC-91X insurance lookups, OSHA workplace citations, and USCG vessel safety verifications.",
+    "url": "/dotverdict-llms-txt",
+    "content": "# DOT Verdict\n\nFree U.S. FMCSA USDOT and MC motor carrier compliance checks, active BMC-91X insurance lookups, OSHA workplace citations, and USCG vessel safety verifications.\n\n## Key Focus Areas\n\n- **FMCSA Carrier Verification**: Instant USDOT and MC authority, out-of-service, and BMC-91X active insurance checks.\n- **OSHA & USCG Records**: Unified lookup across DOL OSHA citations and U.S. Coast Guard vessel safety records.\n- **Public MCP & Docs**: Zero-auth Streamable HTTP MCP endpoint at https://dotverdict.com/mcp and docs at https://dotverdict.com/docs.\n\n## About llms.txt Implementation\n\nThe `llms.txt` index at https://dotverdict.com/llms.txt gives AI assistants and search crawlers a structured map of live documentation, public endpoints, and product pages.",
+    "category": "business-operations",
+    "slug": "dotverdict-llms-txt",
+    "website": "https://dotverdict.com/",
+    "llmsUrl": "https://dotverdict.com/llms.txt",
+    "llmsFullUrl": "https://dotverdict.com/llms-full.txt"
   },
   {
     "name": "dotenvx",
@@ -16445,6 +16544,17 @@
     "llmsFullUrl": "https://www.leons.ca/llms-full.txt"
   },
   {
+    "name": "Leonida Tracker",
+    "description": "Multilingual GTA 6 100% completion tracker with chapter counts, cheat code challenges, Port Gellhorn safe logs, and JSON backup.",
+    "url": "/leonidatracker-wiki-llms-txt",
+    "content": "",
+    "category": "international",
+    "slug": "leonidatracker-wiki-llms-txt",
+    "website": "https://leonidatracker.wiki/",
+    "llmsUrl": "https://leonidatracker.wiki/llms.txt",
+    "llmsFullUrl": "https://leonidatracker.wiki/llms-full.txt"
+  },
+  {
     "name": "LetPlant : AI - Powered Growth",
     "description": "Award-winning AI app for houseplant care. Identify any plant, diagnose issues, and get expert remedies in seconds. Trusted by 14,000+ plant lovers.",
     "url": "/letplant-ai-powered-growth-llms-txt",
@@ -18040,6 +18150,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "MealDeal",
+    "description": "Weekly meal planner for Quebec households that builds meals and a per-store grocery list from local flyer deals, by postal code",
+    "url": "/mealdeal-llms-txt",
+    "content": "# MealDeal\n\nMealDeal is a French-language (fr-CA) web app for Quebec households. It plans lunch and dinner for seven days around the week's grocery flyer deals for a Canadian postal code, then produces a grocery list split by store.\n\n## Key Focus Areas\n\n- Meal planning from local flyer deals\n- Per-store grocery lists\n- Pantry tracking, dietary restrictions and allergies\n- Installable web app (PWA) with offline grocery list\n\n## About llms.txt Implementation\n\nMealDeal's llms.txt describes the audience, features, pricing, region and privacy practices, and links the static pricing page at https://mealdeal.ca/prix.html.",
+    "category": "international",
+    "slug": "mealdeal-llms-txt",
+    "website": "https://mealdeal.ca",
+    "llmsUrl": "https://mealdeal.ca/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Meaningism",
     "description": "meaningism: The cultivation of goodness is life's fulfillment and our salvation.",
     "url": "/meaningism-llms-txt",
@@ -19567,6 +19688,17 @@
     "website": "https://nextpart.ai/",
     "llmsUrl": "https://nextpart.ai/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "Nexus Link",
+    "description": "Private team in Gozo, Malta building software, websites, local AI systems, cybersecurity, brand design, photography, and strategy worldwide.",
+    "url": "/nexus-link-llms-txt",
+    "content": "# Nexus Link\n\nNexus Link is a private team in Gozo, Malta building software, websites, local AI models, cybersecurity, brand design, photography, and strategy worldwide.\n\n## Key Focus Areas\n\n- Custom software, web applications, and systems modernization\n- Websites, e-commerce, and technical SEO, AEO, and GEO visibility\n- Local AI systems, automation, and agent-ready discovery endpoints\n- Brand design, photography, video production, and cybersecurity\n\n## About llms.txt Implementation\n\nThe `llms.txt` file summarizes Nexus Link organization facts, service offerings, Malta and Gozo packages, and public API endpoints (`/api/v1/info`, `/api/v1/services`, `/.well-known/openapi.json`, and `/.well-known/search?q={query}`), with Markdown content negotiation available across HTML routes. The `llms-full.txt` file provides the full site content in Markdown.",
+    "category": "agency-services",
+    "slug": "nexus-link-llms-txt",
+    "website": "https://nexuslink.gg",
+    "llmsUrl": "https://nexuslink.gg/llms.txt",
+    "llmsFullUrl": "https://nexuslink.gg/llms-full.txt"
   },
   {
     "name": "Nexus Shell",
@@ -22616,6 +22748,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "PullADinoCodes",
+    "description": "Multilingual Pull a Dino active codes list, lobby spear secrets, throw timing trainer, and biome progression tables.",
+    "url": "/pulladinocodes-wiki-llms-txt",
+    "content": "",
+    "category": "international",
+    "slug": "pulladinocodes-wiki-llms-txt",
+    "website": "https://pulladinocodes.wiki/",
+    "llmsUrl": "https://pulladinocodes.wiki/llms.txt",
+    "llmsFullUrl": "https://pulladinocodes.wiki/llms-full.txt"
+  },
+  {
     "name": "Pump2Save",
     "description": "Find the perfect heat pump for your home and save with IRA tax credits. Compare top brands like Daikin, Goodman, and klimaire with our expert guides.",
     "url": "/pump2save-llms-txt",
@@ -23087,6 +23230,17 @@
     "website": "https://readanydoc.com",
     "llmsUrl": "https://readanydoc.com/llms.txt",
     "llmsFullUrl": "https://readanydoc.com/llms-full.txt"
+  },
+  {
+    "name": "Reading Marker",
+    "description": "Free book guides with spoiler-safe summaries, age guidance, content notes and an Editor's rating on a published rubric, plus workbooks for applying nonfiction.",
+    "url": "/reading-marker-llms-txt",
+    "content": "# Reading Marker\n\nReading Marker is a book discovery site. Each of its 917 book guides gives a spoiler-safe summary, who the book suits, age guidance and content notes, themes, discussion questions and read-alikes; 227 also carry an Editor's rating out of 10 on a published rubric. The book metadata is open under CC BY 4.0 through a free JSON API and CSV files.\n\n## About llms.txt Implementation\n\nReading Marker provides an `llms.txt` file listing its main sections, reading lists, series reading orders, the section anchors on every book page and how to cite the site. A full `llms-full.txt` lists every book guide with author, year and, where rated, the Editor's rating.",
+    "category": "content-media",
+    "slug": "reading-marker-llms-txt",
+    "website": "https://readingmarker.com",
+    "llmsUrl": "https://readingmarker.com/llms.txt",
+    "llmsFullUrl": "https://readingmarker.com/llms-full.txt"
   },
   {
     "name": "Readwise",
@@ -25716,6 +25870,17 @@
     "website": "https://soch.ahshaikh.com/",
     "llmsUrl": "https://soch.ahshaikh.com/llms.txt",
     "llmsFullUrl": "https://soch.ahshaikh.com/llms-full.txt"
+  },
+  {
+    "name": "Social Media Agenten",
+    "description": "Inhouse social media AI agent systems with BYOK, deterministic CI templates, PreFlight QA and closed loop learning loops for B2B teams",
+    "url": "/social-media-agenten-de-llms-txt",
+    "content": "# Social Media Agenten\n\nInhouse social media AI agent systems with BYOK, deterministic CI templates, PreFlight QA and closed loop learning loops for B2B teams",
+    "category": "marketing-sales",
+    "slug": "social-media-agenten-de-llms-txt",
+    "website": "https://www.social-media-agenten.de/",
+    "llmsUrl": "https://www.social-media-agenten.de/llms.txt",
+    "llmsFullUrl": "https://www.social-media-agenten.de/llms-full.txt"
   },
   {
     "name": "Social+",
