@@ -1,10 +1,11 @@
 import * as p from '@clack/prompts'
 import pc from 'picocolors'
 import { fetchLlmsTxt } from '../lib/fetcher.js'
-import { addEntry, readLockfile } from '../lib/lockfile.js'
+import { addEntry, readLockfile, removeEntry } from '../lib/lockfile.js'
 import * as logger from '../lib/logger.js'
 import { getEntry as getRegistryEntry, loadRegistry } from '../lib/registry.js'
-import { installToAgents } from '../lib/storage.js'
+import { migrateRenamedEntry } from '../lib/renamed-slugs.js'
+import { installToAgents, removeFromAgents } from '../lib/storage.js'
 import { track } from '../lib/telemetry.js'
 
 interface UpdateOptions {
@@ -44,7 +45,11 @@ export async function update(name: string | undefined, options: UpdateOptions): 
   let failed = 0
   const updatedSlugs: string[] = []
 
-  for (const entry of entries) {
+  for (const installed of entries) {
+    // A renamed listing is fetched from its new URL and stored under its new slug
+    const renamed = migrateRenamedEntry({ entry: installed, getRegistryEntry })
+    const entry = renamed ?? installed
+
     const spin2 = logger.spinner(`Checking ${entry.name}...`)
     spin2.start()
 
@@ -88,6 +93,10 @@ export async function update(name: string | undefined, options: UpdateOptions): 
             size
           }
         })
+
+        if (renamed) {
+          removeRenamedInstall({ projectDir, slug: installed.slug })
+        }
       } else {
         spin2.warn(`${entry.name} — not in registry, skipping agent install`)
         unchanged++
@@ -114,4 +123,22 @@ export async function update(name: string | undefined, options: UpdateOptions): 
     event: 'update',
     skills: updatedSlugs.join(',')
   })
+}
+
+interface RemoveRenamedInstallInput {
+  projectDir: string
+  slug: string
+}
+
+/**
+ * Remove the files and lockfile entry left under a listing's old slug after it moved.
+ */
+function removeRenamedInstall({ projectDir, slug }: RemoveRenamedInstallInput): void {
+  try {
+    removeFromAgents({ projectDir, slug })
+  } catch (err) {
+    const msg = err instanceof Error ? err.message : String(err)
+    logger.warn(`Failed to remove old files for ${slug}: ${pc.dim(msg)}`)
+  }
+  removeEntry({ projectDir, slug })
 }
