@@ -1,0 +1,23 @@
+---
+category: 'finance-fintech'
+description: 'Compare published credit card processors and partner rate cards, evaluate underwriting fit for closed or higher-risk accounts, and file a match profile via MCP or OpenAPI.'
+llmsFullUrl: 'https://cardprocessorguide.com/llms-full.txt'
+llmsUrl: 'https://cardprocessorguide.com/llms.txt'
+name: 'Card Processor Guide'
+publishedAt: '2026-12-16'
+website: 'https://cardprocessorguide.com/'
+---
+
+# Card Processor Guide
+
+Card Processor Guide (operated by Bermtek LLC) helps businesses and AI agents compare published credit card processors, inspect advertised partner rate cards, and evaluate underwriting fit—without collecting SSNs, EINs, bank accounts, or card numbers upfront.
+
+## Key Focus Areas
+
+- **AI-Native Discovery**: Publishes `llms.txt`, `llms-full.txt`, and an OpenAPI 3.1.0 spec (`/openapi.json`) alongside a zero-auth streamable HTTP MCP `v0.2.0` server (`https://api.cardprocessorguide.com/mcp`).
+- **Underwriting Fit Evaluation**: Checks country, billing model, fulfillment model, monthly volume band, chargebacks, and MATCH status against published partner playbooks before recommending a conversation.
+- **Consultative Application Flow**: Stores match profiles idempotently (`idempotencyKey`) for human review and pre-populates saved merchant accounts so Bermtek can prepare and submit the right provider packet.
+
+## About llms.txt Implementation
+
+Our `/llms.txt` and `/llms-full.txt` files document the MCP `v0.2.0` tools, resources, prompt, OpenAPI REST endpoints, sanitized partner eligibility matrix, and strict PII refusal rules.
