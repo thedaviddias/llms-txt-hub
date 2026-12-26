@@ -36,15 +36,15 @@ Companion files:
 - **Bibliography audit**: `POST /api/audit` checks a whole BibTeX, RIS, or CSL-JSON bibliography for fabrication and retraction in one call (up to 25 entries per call).
 - **Retraction and open-access checks**: Retraction, correction, and expression-of-concern status from Crossref and Retraction Watch. The best legal open-access copy from Unpaywall.
 - **Formatting and export**: Vancouver, APA, AMA, IEEE, CSE, and 10,000+ CSL styles. Export to BibTeX, RIS, EndNote XML, RefWorks, NBIB/MEDLINE, RDF, CSL-JSON, and CSV.
-- **Identifiers**: DOI, shortDOI, PMID, PMCID, ISBN, ISSN, arXiv ID, NASA ADS bibcode, and WHO IRIS URL.
+- **Identifiers**: DOI, PMID, PMCID, ISBN, ISSN, arXiv ID, NASA ADS bibcode, and WHO IRIS URL.
 
 ## Getting Started
 
 No sign-up or API key is necessary for the free tier.
 
-- **REST**: `curl -X POST https://scholar-sidekick.com/api/format -H "Content-Type: application/json" -d '{"text":"10.1038/nphys1170","style":"apa"}'`
+- **REST**: Send a DOI such as `10.1038/nphys1170` in the `text` field and a citation style such as `apa` in the `style` field to `POST /api/format`.
 - **MCP**: Add the Scholar Sidekick MCP server to Claude, Cursor, or another MCP client. Setup: `https://scholar-sidekick.com/mcp`
 - **CLI**: `npm i -g scholar-sidekick-cli`, then run `scholar`
 - **Python**: `pip install scholar-sidekick`
 
-For higher rate limits, create a free `ssk_` API key at `https://scholar-sidekick.com/account.` Full documentation: `https://scholar-sidekick.com/docs`
+For higher rate limits, create a free `ssk_` API key at `https://scholar-sidekick.com/account`. Full documentation: `https://scholar-sidekick.com/docs`
