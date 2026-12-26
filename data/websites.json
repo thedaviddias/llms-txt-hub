@@ -4509,6 +4509,16 @@
     "publishedAt": "2025-02-24"
   },
   {
+    "name": "Dotslug",
+    "domain": "https://dotslug.com",
+    "description": "Instant domain & username checker across 30 curated TLDs (plus any ICANN TLD) and 30 developer/social handles with neutral 7-registrar renewal pricing, REST API, and hosted Streamable HTTP MCP.",
+    "llmsTxtUrl": "https://dotslug.com/llms.txt",
+    "llmsFullTxtUrl": "https://dotslug.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=dotslug.com&sz=128",
+    "publishedAt": "2026-12-09"
+  },
+  {
     "name": "DPG Media Privacy Gate",
     "domain": "https://myprivacy.dpgmedia.nl/consent",
     "description": "DPG Media Privacy Gate provides AI-readable documentation through llms.txt.",
@@ -6768,6 +6778,16 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "Improvado",
+    "domain": "https://improvado.io",
+    "description": "Marketing data platform with an AI agent for campaign reporting",
+    "llmsTxtUrl": "https://improvado.io/llms.txt",
+    "llmsFullTxtUrl": "https://improvado.io/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=improvado.io&sz=128",
+    "publishedAt": "2026-12-04"
+  },
+  {
     "name": "Industrial Advisors LA",
     "domain": "https://industrialadvisorsla.com/",
     "description": "Discover prime warehouses in Los Angeles with Industrial Advisors LA — experts in industrial leasing, sales, and investment across Southern California.",
@@ -8229,6 +8249,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "LobbyClip",
+    "domain": "https://www.lobbyclip.com/",
+    "description": "Create short AI duo videos from two photos, with 480p or 720p MP4 output and one-time credit packs. Public llms.txt explains features and trial limits.",
+    "llmsTxtUrl": "https://www.lobbyclip.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.lobbyclip.com&sz=128",
+    "publishedAt": "2026-12-12"
+  },
+  {
     "name": "LobeHub",
     "domain": "https://lobehub.com",
     "description": "LobeChat brings you the best user experience of ChatGPT, OLLaMA, Gemini, Claude WebUI.",
@@ -8611,6 +8640,15 @@
     "publishedAt": "2025-04-08"
   },
   {
+    "name": "Meetful",
+    "domain": "https://meetful.com/",
+    "description": "An API for adding booking pages and video calls to a website, with an MCP server for working with meeting notes.",
+    "llmsTxtUrl": "https://meetful.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=meetful.com&sz=128",
+    "publishedAt": "2026-11-26"
+  },
+  {
     "name": "Meilisearch",
     "domain": "https://www.meilisearch.com",
     "description": "Meilisearch: A powerful, open-source search engine offering fast and relevant full-text searches. Enhance your search capabilities with features like facet search, semantic search, hybrid search, and geosearch",
@@ -8734,6 +8772,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=mindshub.ai&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "minia2a",
+    "domain": "https://minia2a.uk",
+    "description": "MCP server and x402 API marketplace: search, inspect and call 1,600+ pay-per-call APIs settled in USDC on Base.",
+    "llmsTxtUrl": "https://minia2a.uk/llms.txt",
+    "llmsFullTxtUrl": "https://minia2a.uk/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=minia2a.uk&sz=128",
+    "publishedAt": "2026-12-01"
   },
   {
     "name": "Mintlify",
@@ -10004,6 +10052,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "ParcelPermit",
+    "domain": "https://parcelpermit.com/",
+    "description": "Structured U.S. municipal building permit lookups, contractor filing history, residential project leads, and zoning summaries across 20 major U.S. metros.",
+    "llmsTxtUrl": "https://parcelpermit.com/llms.txt",
+    "llmsFullTxtUrl": "https://parcelpermit.com/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=parcelpermit.com&sz=128",
+    "publishedAt": "2026-12-11"
+  },
+  {
     "name": "Parseable",
     "domain": "https://www.parseable.com",
     "description": "Fast Observability on S3",
@@ -10630,6 +10688,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=www.tryprofound.com&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "Programmatic SEO Tool",
+    "domain": "https://programmaticseotool.com/",
+    "description": "Free client-side bulk page generator that turns keyword matrices and CSV files into clean pages ready to export for CSV, WordPress, or Webflow.",
+    "llmsTxtUrl": "https://programmaticseotool.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=programmaticseotool.com&sz=128",
+    "publishedAt": "2026-11-28"
   },
   {
     "name": "Progress.rocks",
@@ -12402,6 +12469,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=sourcegraph.com&sz=128",
     "publishedAt": "2025-02-24"
+  },
+  {
+    "name": "Space Mushroom",
+    "domain": "https://spacemushroom.com",
+    "description": "Open materials database with sourced values, units and test conditions, plus a read-only MCP server",
+    "llmsTxtUrl": "https://spacemushroom.com/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=spacemushroom.com&sz=128",
+    "publishedAt": "2026-11-02"
   },
   {
     "name": "SpacetimeDB",
@@ -15084,6 +15160,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "YouTube Description Generator",
+    "domain": "https://youtubedescriptiongenerator.com/",
+    "description": "Free browser tool that drafts structured YouTube video descriptions, chapter timestamps, and concise summaries from a video topic or outline.",
+    "llmsTxtUrl": "https://youtubedescriptiongenerator.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=youtubedescriptiongenerator.com&sz=128",
+    "publishedAt": "2026-11-28"
+  },
+  {
     "name": "YubiGeek",
     "domain": "https://www.yubigeek.com/",
     "description": "Découvre Yubigeek, le média dédié au gaming, au streaming, aux setups gaming, à la création de contenu et à toute la culture geek moderne.",
@@ -15120,6 +15205,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=zaphyr.org&sz=128",
     "publishedAt": "2025-03-14"
+  },
+  {
+    "name": "zapit",
+    "domain": "https://zapit.work/",
+    "description": "AI chat over Ukraine's live IT job market: vacancies, salaries and in-demand skills.",
+    "llmsTxtUrl": "https://zapit.work/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=zapit.work&sz=128",
+    "publishedAt": "2026-12-15"
   },
   {
     "name": "Zeffy",

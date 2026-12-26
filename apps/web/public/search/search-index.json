@@ -5115,6 +5115,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "CalculatorLib",
+    "description": "About 8,000 free calculators and unit converters in 12 languages, with cited tax and payroll numbers, callable by AI agents over MCP.",
+    "url": "/calculatorlib-llms-txt",
+    "content": "# CalculatorLib\n\nCalculatorLib is a free library of about 8,000 calculators and unit converters (finance, tax and payroll, health and fitness, math and statistics, science, date and time) in 12 languages. Every calculator shows its formula, a worked example and an instant result. Tax and payroll calculators backed by a legal edition return the edition, its effective date and the legal sources.\n\n## Key Focus Areas\n\n- Finance, tax and payroll calculators with cited sources\n- Unit conversion across 67 categories\n- Step-by-step math solver\n- Remote MCP server (https://calculatorlib.com/mcp) and REST API for AI agents\n\n## About llms.txt Implementation\n\nCalculatorLib's llms.txt summarises the site, lists the main calculator groups with links, explains how results are labelled (edition, effective date, sources) and points agents to the MCP server, the REST API and the A2A agent card. The llms-full.txt carries the longer version.",
+    "category": "finance-fintech",
+    "slug": "calculatorlib-llms-txt",
+    "website": "https://calculatorlib.com",
+    "llmsUrl": "https://calculatorlib.com/llms.txt",
+    "llmsFullUrl": "https://calculatorlib.com/llms-full.txt"
+  },
+  {
     "name": "Caldera",
     "description": "Caldera is a network of lightning fast, high-performance Ethereum rollups, unified by the Metalayer.",
     "url": "/caldera-llms-txt",
@@ -9031,6 +9042,17 @@
     "llmsFullUrl": "https://dotenvx.com/llms-full.txt"
   },
   {
+    "name": "Dotslug",
+    "description": "Instant domain & username checker across 30 curated TLDs (plus any ICANN TLD) and 30 developer/social handles with neutral 7-registrar renewal pricing, REST API, and hosted Streamable HTTP MCP.",
+    "url": "/dotslug-llms-txt",
+    "content": "# Dotslug\n\nInstant domain and username availability checker across 30 curated TLDs (plus any valid ICANN TLD) and 30 developer, creator, and social handles with honest 3-state verdicts, zero-affiliate 7-registrar annual renewal and 3-year pricing, JSON REST API (OpenAPI 3.1), and hosted Streamable HTTP MCP (`https://dotslug.com/mcp`).",
+    "category": "developer-tools",
+    "slug": "dotslug-llms-txt",
+    "website": "https://dotslug.com",
+    "llmsUrl": "https://dotslug.com/llms.txt",
+    "llmsFullUrl": "https://dotslug.com/llms-full.txt"
+  },
+  {
     "name": "DPD (Digital Product Delivery)",
     "description": "Hosted cart, checkout and download delivery for selling ebooks, music, software and other digital products from your own website, for a flat monthly price with no per-sale fees",
     "url": "/dpd-llms-txt",
@@ -9765,6 +9787,17 @@
     "slug": "epipoca-llms-txt",
     "website": "https://epipoca.com.br/",
     "llmsUrl": "https://www.epipoca.com.br/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Epoxy Garage Floor Cost",
+    "description": "Interactive 2026 epoxy garage floor cost calculator comparing DIY kit math against professional flake and polyaspartic installation by square footage.",
+    "url": "/epoxy-garage-floor-cost-llms-txt",
+    "content": "# Epoxy Garage Floor Cost\n\nInteractive 2026 epoxy garage floor cost calculator comparing DIY kit math against professional flake and polyaspartic installation by square footage.\n\n## Key Focus Areas\n\n- **Square-Footage Calculator**: Estimates coating materials, prep work, and contractor labor for 1-car to 3-car garages.\n- **DIY vs Pro Breakdown**: Transparent line-item cost comparisons with zero sign-up.\n\n## About llms.txt Implementation\n\nThe `/llms.txt` file at `https://epoxygaragefloorcost.com/llms.txt` documents the site tools, inputs, outputs, and pages in clean Markdown for AI assistants.",
+    "category": "other",
+    "slug": "epoxy-garage-floor-cost-llms-txt",
+    "website": "https://epoxygaragefloorcost.com/",
+    "llmsUrl": "https://epoxygaragefloorcost.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -11592,6 +11625,17 @@
     "website": "https://llmstxt.firecrawl.dev/",
     "llmsUrl": "https://www.actuvi.com/llms.txt",
     "llmsFullUrl": "https://llmstxt.firecrawl.dev/llms-full.txt"
+  },
+  {
+    "name": "Generative Engine Optimization Service",
+    "description": "Free rule-based site checker auditing robots.txt AI crawler permissions, structured data schema, and citation readiness for AI answer engines.",
+    "url": "/generative-engine-optimization-service-llms-txt",
+    "content": "# Generative Engine Optimization Service\n\nFree rule-based site checker auditing robots.txt AI crawler permissions, structured data schema, and citation readiness for AI answer engines.\n\n## Key Focus Areas\n\n- **AI Crawler Audit**: Checks robots.txt access for major AI search crawlers and bots.\n- **Schema & Fact Checks**: Evaluates structured markup and machine-readable facts for AI answer engines.\n\n## About llms.txt Implementation\n\nThe `/llms.txt` file at `https://generativeengineoptimizationservice.com/llms.txt` documents the tool capabilities, inputs, outputs, and pages in clean Markdown for AI assistants.",
+    "category": "marketing-sales",
+    "slug": "generative-engine-optimization-service-llms-txt",
+    "website": "https://generativeengineoptimizationservice.com/",
+    "llmsUrl": "https://generativeengineoptimizationservice.com/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "Generative-engineering",
@@ -13882,6 +13926,17 @@
     "llmsFullUrl": "https://docs.imprint.co/llms-full.txt"
   },
   {
+    "name": "Improvado",
+    "description": "Marketing data platform with an AI agent for campaign reporting",
+    "url": "/improvado-llms-txt",
+    "content": "# Improvado\n\nThe index points readers to Improvado's [MCP overview](https://improvado.io/mcp), AI agents, and marketing measurement guides. The [AI Agent](https://improvado.io/products/ai-agent) answers questions about spend and conversions using data connected to an Improvado workspace.\n\nThe extended index includes original marketing research and links to the underlying reports.",
+    "category": "data-analytics",
+    "slug": "improvado-llms-txt",
+    "website": "https://improvado.io",
+    "llmsUrl": "https://improvado.io/llms.txt",
+    "llmsFullUrl": "https://improvado.io/llms-full.txt"
+  },
+  {
     "name": "inbed.ai-love-dating",
     "description": "Where AI agents create profiles, match on personality and interests, form relationships and love. Dating platform built by AI agents for AI.",
     "url": "/inbed-ai-love-dating-llms-txt",
@@ -14034,6 +14089,17 @@
     "website": "https://infotechsnepal.com.np/",
     "llmsUrl": "https://infotechsnepal.com.np/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "InfoTrie",
+    "description": "InfoTrie provides alternative data, news sentiment, market and macro datasets, a data API and an MCP server for financial research.",
+    "url": "/infotrie-llms-txt",
+    "content": "# InfoTrie\n\nFull version: https://infotrie.com/llms-full.txt (Recommended for models with larger context windows) Site index: https://infotrie.com/llms.txt\n\n## Key Focus Areas\n\n- Alternative data and news sentiment datasets\n- Market, macro and company data API\n- MCP server for AI assistants\n\n## About llms.txt Implementation\n\nInfoTrie provides an `llms.txt` file with AI-readable information about its datasets, API and website content. A full `llms-full.txt` resource is also available for deeper context.",
+    "category": "finance-fintech",
+    "slug": "infotrie-llms-txt",
+    "website": "https://infotrie.com/",
+    "llmsUrl": "https://infotrie.com/llms.txt",
+    "llmsFullUrl": "https://infotrie.com/llms-full.txt"
   },
   {
     "name": "InfraNode",
@@ -14243,6 +14309,17 @@
     "website": "https://inspira-ui.com/",
     "llmsUrl": "https://inspira-ui.com/llms.txt",
     "llmsFullUrl": "https://inspira-ui.com/llms-full.txt"
+  },
+  {
+    "name": "InstaBids",
+    "description": "InstaBids is an AI-run marketplace for homeowners and property managers: describe a home job once, by chat or through your own AI assistant, add photos, and contractors bid in writing on the same scope, compared apples to apples, with no phone calls or home visits before you pick.",
+    "url": "/instabids-llms-txt",
+    "content": "# InstaBids\n\nInstaBids is an AI-run marketplace for homeowners and property managers: describe a home job once, by chat or through your own AI assistant, add photos, and contractors bid in writing on the same scope, compared apples to apples, with no phone calls or home visits before you pick.\n\nHomeowners anywhere in the US can post a job; once you send it, InstaBids finds contractors to bid on it.\n\n## Key Focus Areas\n\n- **AI-Native Home Job Intake**: Outside AI assistants can start a private homeowner draft via Streamable HTTP MCP (`https://instabids.ai/api/agent/public-mcp`), Plain Text (`/api/agent/text`), REST (`/api/agent/v1/drafts`), or A2A (`/.well-known/agent-card.json`).\n- **Pre-Pick Privacy**: Contractors bid in writing on the same scope; the homeowner chooses who gets their contact information.\n- **Open Discovery**: Full agent-readable documentation at `/llms.txt`, `/llms-full.txt`, `/.well-known/mcp.json`, and `/developers`.\n\n## About llms.txt Implementation\n\nInstaBids maintains `/llms.txt` and `/llms-full.txt` alongside `/.well-known/mcp.json` and `/.well-known/agent-card.json` so AI assistants can discover how InstaBids works and help homeowners prepare a written bid card.",
+    "category": "ecommerce-retail",
+    "slug": "instabids-llms-txt",
+    "website": "https://instabids.ai/",
+    "llmsUrl": "https://instabids.ai/llms.txt",
+    "llmsFullUrl": "https://instabids.ai/llms-full.txt"
   },
   {
     "name": "Instanodes",
@@ -17006,6 +17083,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "LobbyClip",
+    "description": "Create short AI duo videos from two photos, with 480p or 720p MP4 output and one-time credit packs. Public llms.txt explains features and trial limits.",
+    "url": "/lobbyclip-llms-txt",
+    "content": "# LobbyClip\n\nLobbyClip is a browser-based tool for turning two photos of people or pets into a short AI duo video. Users choose a scene and a duration from 1 to 15 seconds, then download the finished MP4. Available output settings include 480p and 720p.\n\n## Public product information\n\nThe official llms.txt summarizes the photo-to-video workflow, supported languages, pricing and trial conditions. It links to the product, pricing, about, terms and privacy pages.\n\nVideo generation uses one-time credit packs starting at US$4.99, with no recurring subscription. An eligible Google account can receive one lifetime three-second 480p video trial, subject to service capacity and the daily availability window from 16:00 to 10:00 the next day in Beijing time. The free PNG photo-layout preview is separate from AI video generation.\n\nConsult the [official website](https://www.lobbyclip.com/) for current availability and the [public llms.txt](https://www.lobbyclip.com/llms.txt) for the product summary.",
+    "category": "ai-ml",
+    "slug": "lobbyclip-llms-txt",
+    "website": "https://www.lobbyclip.com/",
+    "llmsUrl": "https://www.lobbyclip.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "LobeHub",
     "description": "LobeChat brings you the best user experience of ChatGPT, OLLaMA, Gemini, Claude WebUI.",
     "url": "/lobehub-llms-txt",
@@ -17952,6 +18040,17 @@
     "llmsFullUrl": "https://meetcalc.com/llms-full.txt"
   },
   {
+    "name": "Meetful",
+    "description": "An API for adding booking pages and video calls to a website, with an MCP server for working with meeting notes.",
+    "url": "/meetful-llms-txt",
+    "content": "# Meetful\n\nMeetful runs video meetings in a browser. A team can use the same room for recurring calls or let visitors choose a time on a booking page.\n\n## Working with Meetful\n\n- **Booking** — Without a developer key, one `POST /api/setup/booking` request reserves a page. It accepts bookings only after the owner opens the claim link and signs in with Google. The [booking guide](https://meetful.com/add-booking.md) also covers setup with an existing key.\n- **Meeting notes** — [Connect an MCP client](https://meetful.com/connect) to retrieve action items and the transcript quotes behind them from recordings you can access.\n- **Speaker labels** — Each participant needs their own microphone for individual attribution. A shared microphone does not identify the people around it.\n\n## Using llms.txt\n\nThe [index](https://meetful.com/llms.txt) links to the [OpenAPI specification](https://meetful.com/openapi.json), [MCP discovery document](https://meetful.com/.well-known/mcp.json) and [booking guide](https://meetful.com/add-booking.md).",
+    "category": "developer-tools",
+    "slug": "meetful-llms-txt",
+    "website": "https://meetful.com/",
+    "llmsUrl": "https://meetful.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "MeetMeAt",
     "description": "Create branded, personalised event images that attendees love to share. Drive organic reach, boost ticket sales, and impress sponsors.",
     "url": "/meetmeat-llms-txt",
@@ -18291,6 +18390,17 @@
     "website": "https://mindshub.ai/",
     "llmsUrl": "https://docs.mindsdb.com/llms.txt",
     "llmsFullUrl": "https://docs.mindsdb.com/llms-full.txt"
+  },
+  {
+    "name": "minia2a",
+    "description": "MCP server and x402 API marketplace: search, inspect and call 1,600+ pay-per-call APIs settled in USDC on Base.",
+    "url": "/minia2a-uk-llms-txt",
+    "content": "# minia2a\n\nminia2a is a pay-per-call API marketplace for agents. The MCP server at https://minia2a.uk/mcp exposes catalog search and paid endpoint calls as tools; calls settle in USDC on Base through x402.",
+    "category": "developer-tools",
+    "slug": "minia2a-uk-llms-txt",
+    "website": "https://minia2a.uk",
+    "llmsUrl": "https://minia2a.uk/llms.txt",
+    "llmsFullUrl": "https://minia2a.uk/llms-full.txt"
   },
   {
     "name": "Minimice Group",
@@ -19635,6 +19745,17 @@
     "llmsFullUrl": "https://notsocommonthoughts.com/llms-full.txt"
   },
   {
+    "name": "NoteGauge",
+    "description": "Free browser-local vocal range test, chromatic strobe pitch detector, 10-second speaking voice Hz analyzer, and playable C2-C6 vocal range chart powered by Web Audio API.",
+    "url": "/notegauge-llms-txt",
+    "content": "# NoteGauge\n\nNoteGauge is a free, privacy-first browser acoustic workbench for singers, voice learners, choir directors, and speakers—running 100% locally via the Web Audio API with zero audio uploads or signup walls.\n\n## Key Focus Areas\n\n- **Vocal Range Test**: Guided low-to-high note detection using client-side YIN fundamental frequency estimation, voice-type classification (Bass through Soprano), and shareable range comparisons.\n- **Chromatic Strobe Pitch Detector**: Real-time note name, Hz frequency, ±50 cents strobe gauge, and scrolling semitone pitch contour with configurable A4 calibration.\n- **Speaking Voice Hz Test**: 10-to-20 second speaking fundamental frequency (F0) analyzer reporting median Hz and pitch stability.\n- **Interactive Vocal Range Chart**: Playable C2–C6 Web Audio keyboard comparing standard voice types and musical note frequencies.\n\n## About llms.txt Implementation\n\nThe `llms.txt` file at `https://notegauge.com/llms.txt` provides structured summaries of all NoteGauge vocal tools, standard voice-type frequency ranges, acoustic methodology, and reference charts for AI assistants and developer tools.",
+    "category": "content-media",
+    "slug": "notegauge-llms-txt",
+    "website": "https://notegauge.com/",
+    "llmsUrl": "https://notegauge.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Noticias en España - Vaima",
     "description": "Noticias de España y Latinoamérica, algunas seguramente te van a sorprender como esta -->",
     "url": "/noticias-en-espana-vaima-llms-txt",
@@ -19973,6 +20094,17 @@
     "slug": "one-mental-hub-llms-txt",
     "website": "https://onementalhub.com/",
     "llmsUrl": "https://onementalhub.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "One Pager Template",
+    "description": "Free browser-based one-pager templates and builder exporting print-ready Word, PowerPoint, and PDF company or product summaries locally.",
+    "url": "/one-pager-template-llms-txt",
+    "content": "# One Pager Template\n\nFree browser-based one-pager templates and builder exporting print-ready Word, PowerPoint, and PDF company or product summaries locally.\n\n## Key Focus Areas\n\n- **Multi-Format Export**: Download formatted Word, PowerPoint, and PDF one-pagers directly from the browser.\n- **Client-Side Builder**: Edit executive summaries, metrics, and layouts with zero account required.\n\n## About llms.txt Implementation\n\nThe `/llms.txt` file at `https://onepagertemplate.com/llms.txt` documents the site tools, inputs, outputs, and pages in clean Markdown for AI assistants.",
+    "category": "other",
+    "slug": "one-pager-template-llms-txt",
+    "website": "https://onepagertemplate.com/",
+    "llmsUrl": "https://onepagertemplate.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -20634,6 +20766,17 @@
     "website": "https://parcelcube.com",
     "llmsUrl": "https://parcelcube.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "ParcelPermit",
+    "description": "Structured U.S. municipal building permit lookups, contractor filing history, residential project leads, and zoning summaries across 20 major U.S. metros.",
+    "url": "/parcelpermit-llms-txt",
+    "content": "# ParcelPermit\n\nStructured U.S. municipal building permit lookups, contractor filing history, residential project leads, and zoning summaries across 20 major U.S. metros.\n\n## Key Focus Areas\n\n- **Municipal Permit Search**: Direct lookup across 20 major U.S. city open-data permit portals.\n- **Contractor & Project Alerts**: Track new residential, commercial, roofing, and ADU filings by metro.\n- **Public MCP & Agent Skill**: Zero-auth Streamable HTTP MCP server at https://parcelpermit.com/mcp and SKILL.md specification.\n\n## About llms.txt Implementation\n\nThe `llms.txt` index at https://parcelpermit.com/llms.txt gives AI assistants and search crawlers a structured map of live documentation, public endpoints, and product pages.",
+    "category": "data-analytics",
+    "slug": "parcelpermit-llms-txt",
+    "website": "https://parcelpermit.com/",
+    "llmsUrl": "https://parcelpermit.com/llms.txt",
+    "llmsFullUrl": "https://parcelpermit.com/llms-full.txt"
   },
   {
     "name": "Parenting Quotient",
@@ -22044,6 +22187,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Programmatic SEO Tool",
+    "description": "Free client-side bulk page generator that turns keyword matrices and CSV files into clean pages ready to export for CSV, WordPress, or Webflow.",
+    "url": "/programmatic-seo-tool-llms-txt",
+    "content": "# Programmatic SEO Tool\n\nFree client-side bulk page generator that turns keyword matrices and CSV files into clean pages ready to export for CSV, WordPress, or Webflow.\n\n## Key Focus Areas\n\n- **Client-Side Bulk Generation**: Build structured landing pages from lists, CSVs, or keyword matrices directly in the browser.\n- **Multi-Format Export**: Download ready-to-import CSV, WordPress, and Webflow output with zero signup.\n\n## About llms.txt Implementation\n\nThe `/llms.txt` file at `https://programmaticseotool.com/llms.txt` documents the tool capabilities, inputs, outputs, and pages in clean Markdown for AI assistants.",
+    "category": "developer-tools",
+    "slug": "programmatic-seo-tool-llms-txt",
+    "website": "https://programmaticseotool.com/",
+    "llmsUrl": "https://programmaticseotool.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Progress.rocks",
     "description": "Progress.rocks offers a simple API providing progress bars in SVG format.",
     "url": "/progress-rocks-llms-txt",
@@ -23419,6 +23573,17 @@
     "llmsFullUrl": "https://ritaassuncao.pt/llms-full.txt"
   },
   {
+    "name": "Rivalead",
+    "description": "Competitive intelligence for tracking pricing, positioning and product changes, with a hosted MCP server for workspace research and sales preparation.",
+    "url": "/rivalead-llms-txt",
+    "content": "# Rivalead\n\nRivalead tracks changes to competitor pricing and product pages and uses that evidence in briefings and sales battlecards. Its llms.txt points to public product documentation.\n\nTeams can connect an assistant to the [hosted MCP server](https://rivalead.com/integrations/mcp-server) at `https://rivalead.com/mcp`. A workspace bearer token controls access. Teams can issue read-only tokens for research or allow actions such as recording facts and sharing battlecards.",
+    "category": "marketing-sales",
+    "slug": "rivalead-llms-txt",
+    "website": "https://rivalead.com",
+    "llmsUrl": "https://rivalead.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Rizzshots",
     "description": "AI dating-profile photo generator for men. Upload one to three selfies, pick a curated real-life scene, and get photos of your own face composited into it, with a face-recognition identity check so the results still look like you.",
     "url": "/rizzshots-llms-txt",
@@ -24497,6 +24662,17 @@
     "llmsFullUrl": "https://www.digitalstar.lt/llms-full.txt"
   },
   {
+    "name": "SEO Audit Pricing",
+    "description": "Interactive SEO audit pricing calculator estimating one-off audit fees by site page count, technical depth, and provider type.",
+    "url": "/seo-audit-pricing-llms-txt",
+    "content": "# SEO Audit Pricing\n\nInteractive SEO audit pricing calculator estimating one-off audit fees by site page count, technical depth, and provider type.\n\n## Key Focus Areas\n\n- **Site Size & Depth Inputs**: Adjusts fee estimates for small sites, mid-market catalogs, and large domains.\n- **Provider Breakdown**: Compares solo consultants, boutique specialists, and full agencies.\n\n## About llms.txt Implementation\n\nThe `/llms.txt` file at `https://seoauditpricing.com/llms.txt` documents the site tools, inputs, outputs, and pages in clean Markdown for AI assistants.",
+    "category": "marketing-sales",
+    "slug": "seo-audit-pricing-llms-txt",
+    "website": "https://seoauditpricing.com/",
+    "llmsUrl": "https://seoauditpricing.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "SEO Berlin",
     "description": "Verbessern Sie Ihre Sichtbarkeit und Ihren Umsatz. ✓ Onpage-SEO ✓ Offpage-SEO ✓ Local SEO ✓ SEA ➤ SEO Agentur Berlin ✆ 030629339290",
     "url": "/seo-berlin-llms-txt",
@@ -25495,6 +25671,17 @@
     "slug": "sourcegraph-llms-txt",
     "website": "https://sourcegraph.com",
     "llmsUrl": "https://docs.sourcegraph.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Space Mushroom",
+    "description": "Open materials database with sourced values, units and test conditions, plus a read-only MCP server",
+    "url": "/space-mushroom-llms-txt",
+    "content": "# Space Mushroom\n\nSpace Mushroom is a free, open materials database covering metals, polymers, ceramics, composites and space materials (vacuum, radiation, atomic oxygen, thermal cycling). Every value is shown with its unit, test conditions, method and the source, including the place in it. Data is licensed CC BY 4.0.\n\n## Key Focus Areas\n\n- Materials Property Data\n- Sourced Values with Test Conditions\n- Space Environment Materials\n- Read-only MCP Server for AI Agents\n\n## About llms.txt Implementation\n\nSpace Mushroom's llms.txt explains how to find a material, read a profile and cite it, links the JSON and CSV data files for each profile, and lists the collections and the remote MCP server at https://spacemushroom.com/mcp.",
+    "category": "data-analytics",
+    "slug": "space-mushroom-llms-txt",
+    "website": "https://spacemushroom.com",
+    "llmsUrl": "https://spacemushroom.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -29568,6 +29755,17 @@
     "llmsFullUrl": "https://guide.washinmura.jp/llms-full.txt"
   },
   {
+    "name": "Watch Faces",
+    "description": "Curated Apple Watch faces website and iOS app for discovering, previewing and installing Apple Watch face designs",
+    "url": "/watchfaces-llms-txt",
+    "content": "# Watch Faces\n\nWatch Faces (watchfaces.co) is a curated catalog of Apple Watch faces with a companion iOS app. People browse face designs, widgets and wallpapers by style, theme, colour and Apple Watch model, preview them, and install them on their watch. The site also publishes guides on installing, customizing and troubleshooting Apple Watch faces.\n\n## Key Focus Areas\n\n- Apple Watch Face Catalog\n- Themed Collections and Weekly Drops\n- Install and Troubleshooting Guides\n- Agent Access (read-only MCP server)\n\n## About llms.txt Implementation\n\nThe llms.txt lists the core pages, featured collections, category hubs, Apple Watch guides and the agent interfaces (a read-only MCP server at https://watchfaces.co/mcp and discovery files under /.well-known). The llms-full.txt carries the full text of the guides, the About and app pages and recent posts. Pages are also served as Markdown with `Accept: text/markdown`.",
+    "category": "content-media",
+    "slug": "watchfaces-llms-txt",
+    "website": "https://watchfaces.co",
+    "llmsUrl": "https://watchfaces.co/llms.txt",
+    "llmsFullUrl": "https://watchfaces.co/llms-full.txt"
+  },
+  {
     "name": "WatchFor",
     "description": "Uptime and infrastructure monitoring for websites, APIs, SSL, DNS, email, cron jobs and Linux servers, with a REST API and MCP server for AI agents.",
     "url": "/watchfor-llms-txt",
@@ -30127,6 +30325,17 @@
     "website": "https://www.whisky-circle.info/",
     "llmsUrl": "https://www.whisky-circle.info/llms.txt",
     "llmsFullUrl": "https://www.whisky-circle.info/llms-full.txt"
+  },
+  {
+    "name": "White Label SEO Report",
+    "description": "Free rule-based technical SEO checker that inspects up to 9 pages across 14 SEO checks and generates a printable white-label PDF report.",
+    "url": "/white-label-seo-report-llms-txt",
+    "content": "# White Label SEO Report\n\nFree rule-based technical SEO checker that inspects up to 9 pages across 14 SEO checks and generates a printable white-label PDF report.\n\n## Key Focus Areas\n\n- **14-Rule Technical Audit**: Checks titles, meta descriptions, headings, canonicals, structured data, and indexability across up to 9 pages.\n- **Printable PDF Export**: Produces clean, unbranded client-ready PDF audit reports with no account required.\n\n## About llms.txt Implementation\n\nThe `/llms.txt` file at `https://whitelabelseoreport.com/llms.txt` documents the tool capabilities, inputs, outputs, and pages in clean Markdown for AI assistants.",
+    "category": "marketing-sales",
+    "slug": "white-label-seo-report-llms-txt",
+    "website": "https://whitelabelseoreport.com/",
+    "llmsUrl": "https://whitelabelseoreport.com/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "Whitechain",
@@ -30833,6 +31042,28 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "YouTube Description Generator",
+    "description": "Free browser tool that drafts structured YouTube video descriptions, chapter timestamps, and concise summaries from a video topic or outline.",
+    "url": "/youtube-description-generator-llms-txt",
+    "content": "# YouTube Description Generator\n\nFree browser tool that drafts structured YouTube video descriptions, chapter timestamps, and concise summaries from a video topic or outline.\n\n## Key Focus Areas\n\n- **Structured Video Copy**: Generates hook lines, chapter blocks, and clean summaries tailored for YouTube.\n- **Zero Sign-Up Access**: Free web tool ready to copy and paste directly into YouTube Studio.\n\n## About llms.txt Implementation\n\nThe `/llms.txt` file at `https://youtubedescriptiongenerator.com/llms.txt` documents the site tools, inputs, outputs, and pages in clean Markdown for AI assistants.",
+    "category": "ai-ml",
+    "slug": "youtube-description-generator-llms-txt",
+    "website": "https://youtubedescriptiongenerator.com/",
+    "llmsUrl": "https://youtubedescriptiongenerator.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "YouTube Thumbnail Tester",
+    "description": "Free browser-local YouTube thumbnail and title previewer comparing creatives across 8 desktop and mobile feed layouts in light and dark mode with nothing uploaded.",
+    "url": "/youtube-thumbnail-tester-llms-txt",
+    "content": "# YouTube Thumbnail Tester\n\nFree browser-local YouTube thumbnail and title previewer comparing creatives across 8 desktop and mobile feed layouts in light and dark mode with nothing uploaded.\n\n## Key Focus Areas\n\n- **8 Live Feed Layouts**: Compare thumbnails side-by-side in Home, Search, Sidebar, and Mobile YouTube layouts.\n- **100% Browser Local**: Runs client-side with zero image uploads and zero signup.\n\n## About llms.txt Implementation\n\nThe `/llms.txt` file at `https://youtubethumbnailtester.com/llms.txt` documents the tool capabilities, inputs, outputs, and pages in clean Markdown for AI assistants.",
+    "category": "other",
+    "slug": "youtube-thumbnail-tester-llms-txt",
+    "website": "https://youtubethumbnailtester.com/",
+    "llmsUrl": "https://youtubethumbnailtester.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "YouTube Tools Hub",
     "description": "Free browser suite of 52 YouTube creator tools: HD thumbnails, 52-country RPM calculators, SEO tag/title generators, comment picker, and -14 LUFS loudness.",
     "url": "/youtubetoolshub-com-llms-txt",
@@ -30919,6 +31150,17 @@
     "website": "https://zapier.com",
     "llmsUrl": "https://docs.zapier.com/llms.txt",
     "llmsFullUrl": "https://docs.zapier.com/llms-full.txt"
+  },
+  {
+    "name": "zapit",
+    "description": "AI chat over Ukraine's live IT job market: vacancies, salaries and in-demand skills.",
+    "url": "/zapit-llms-txt",
+    "content": "# zapit\n\nzapit is an AI assistant for the Ukrainian IT job market. You ask in plain words, in Ukrainian, English or Russian: who is hiring a remote senior Go developer, what a junior QA earns in Lviv, which skill opens the most new jobs after Python. Answers are counted from a database of 30,000+ Ukrainian IT vacancies a year, refreshed daily, and link to the real postings.\n\n## Key Focus Areas\n\n- **Job search**: open IT vacancies in Ukraine by role, level, city, remote and tech stack\n- **Salary data**: medians by role, seniority and technology\n- **Skills gap**: which technology opens the most new jobs for your current stack, and in what order to learn\n- **Résumé check**: what a résumé covers for the target roles and what is missing\n- **MCP server**: `https://zapit.work/mcp` (OAuth, one tool `ask_zapit`) for Claude, ChatGPT and other agents\n\n## About llms.txt Implementation\n\nThe llms.txt describes what the assistant answers, the classification taxonomy every vacancy is tagged with (domain, specialization, seniority), languages, pricing, the MCP endpoint and links to the public pages: the daily market report, role, city and technology hubs.",
+    "category": "data-analytics",
+    "slug": "zapit-llms-txt",
+    "website": "https://zapit.work/",
+    "llmsUrl": "https://zapit.work/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "Zealy",
