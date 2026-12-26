@@ -1,0 +1,14 @@
+name: PR Metadata
+
+on:
+  pull_request:
+    branches: ['main']
+    types: [edited, labeled, unlabeled, ready_for_review]
+
+permissions: {}
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "PR metadata changed"

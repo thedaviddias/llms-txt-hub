@@ -1,0 +1,31 @@
+name: Resolve PR from workflow run
+description: Match the triggering workflow to one open PR without trusting artifacts.
+outputs:
+  number:
+    description: Validated PR number
+    value: ${{ steps.resolve.outputs.number }}
+  community:
+    description: Whether to run community intake
+    value: ${{ steps.resolve.outputs.community }}
+runs:
+  using: composite
+  steps:
+    - id: resolve
+      uses: actions/github-script@ed597411d8f924073f98dfc5c65a23a2325f34cd # v8
+      with:
+        script: |
+          const run = context.payload.workflow_run
+          if (run?.event !== 'pull_request' || !run.head_repository?.owner?.login || !run.head_branch) return
+          if (!['.github/workflows/pr-review.yml', '.github/workflows/pr-metadata.yml'].includes(run.path)) return
+          const { data: pulls } = await github.rest.pulls.list({
+            ...context.repo, base: 'main', state: 'open',
+            head: run.head_repository.owner.login + ':' + run.head_branch, per_page: 2
+          })
+          if (pulls.length !== 1) return
+          const [pr] = pulls
+          if (pr.head.repo?.id !== run.head_repository.id || pr.head.sha !== run.head_sha ||
+              pr.head.ref !== run.head_branch || pr.base.ref !== 'main') return
+          if (run.pull_requests?.length &&
+              (run.pull_requests.length !== 1 || run.pull_requests[0].number !== pr.number)) return
+          core.setOutput('number', String(pr.number))
+          core.setOutput('community', String(pr.title.startsWith('feat(community):')))
