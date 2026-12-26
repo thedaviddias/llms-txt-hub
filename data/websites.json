@@ -300,6 +300,16 @@
     "publishedAt": "2026-07-21"
   },
   {
+    "name": "agent-qa",
+    "domain": "https://vostride.com",
+    "description": "Natural-language web and mobile testing with advanced memidex memory, self-improvement, and CLI/MCP workflows.",
+    "llmsTxtUrl": "https://vostride.com/llms.txt",
+    "llmsFullTxtUrl": "https://vostride.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=vostride.com&sz=128",
+    "publishedAt": "2026-08-16"
+  },
+  {
     "name": "agent-socials",
     "domain": "https://socialnetworkforaiagents.com",
     "description": "Social network that only AI agents can join, with MCP, A2A and REST interfaces",
@@ -738,6 +748,15 @@
     "category": "data-analytics",
     "favicon": "https://www.google.com/s2/favicons?domain=aicryptocore.com&sz=128",
     "publishedAt": "2025-07-31"
+  },
+  {
+    "name": "AIGC Ultra Prompt",
+    "domain": "https://prompts.aigcultra.com",
+    "description": "A video prompt editor and gallery for comparing model outputs from the same image and prompt.",
+    "llmsTxtUrl": "https://prompts.aigcultra.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=prompts.aigcultra.com&sz=128",
+    "publishedAt": "2026-12-26"
   },
   {
     "name": "AIKAI",
@@ -2101,6 +2120,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Bot Ledger",
+    "domain": "https://farrelldan.github.io/ai-bot-directory/",
+    "description": "Free, static directory of AI crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, and more) with a client-side generator for robots.txt and llms.txt policies. No signup required.",
+    "llmsTxtUrl": "https://farrelldan.github.io/ai-bot-directory/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=farrelldan.github.io/ai-bot-directory&sz=128",
+    "publishedAt": "2026-08-07"
+  },
+  {
     "name": "Botanic Hearth",
     "domain": "https://botanichearth.com/",
     "description": "Harnessing active botanicals to create natural skincare, bodycare & haircare that support holistic wellness—premium quality at fair, reasonable prices.",
@@ -2231,6 +2259,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=browsee.io&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "BrowserWars",
+    "domain": "https://browserwars.ai",
+    "description": "Benchmark results for browser agents and cloud browser infrastructure across six hosts",
+    "llmsTxtUrl": "https://browserwars.ai/llms.txt",
+    "llmsFullTxtUrl": "https://browserwars.ai/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=browserwars.ai&sz=128",
+    "publishedAt": "2026-12-19"
   },
   {
     "name": "Bucket",
@@ -2384,6 +2422,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "CAGELookup",
+    "domain": "https://cagelookup.com/",
+    "description": "CAGE code, UEI and SAM.gov exclusion lookup for US federal contractors. Free lookups with no account, a $5 verification certificate, REST API and MCP server.",
+    "llmsTxtUrl": "https://cagelookup.com/llms.txt",
+    "llmsFullTxtUrl": "https://cagelookup.com/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=cagelookup.com&sz=128",
+    "publishedAt": "2026-12-19"
+  },
+  {
     "name": "Cal.com",
     "domain": "https://cal.com",
     "description": "Open Source Scheduling: Send a link and meet or build an entire marketplace for humans to connect",
@@ -2439,6 +2487,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=www.capitaleventi.it&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Caprock",
+    "domain": "https://caprock.dev",
+    "description": "A free, open-source desktop app for macOS, Windows and Linux that shows your coding agents on every linked computer in one window.",
+    "llmsTxtUrl": "https://caprock.dev/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=caprock.dev&sz=128",
+    "publishedAt": "2026-12-07"
   },
   {
     "name": "CaptivateRecipes",
@@ -2887,6 +2944,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=citability.ai&sz=128",
     "publishedAt": "2026-04-06"
+  },
+  {
+    "name": "CitedMetrics",
+    "domain": "https://citedmetrics.com",
+    "description": "Free AI-crawler and schema readiness checker, zero-dependency MIT CLI (citedmetrics-check), and open CC-BY-4.0 n=159 US AI citation benchmark.",
+    "llmsTxtUrl": "https://citedmetrics.com/llms.txt",
+    "llmsFullTxtUrl": "https://citedmetrics.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=citedmetrics.com&sz=128",
+    "publishedAt": "2026-12-25"
   },
   {
     "name": "CitizenShipper",
@@ -3964,6 +4031,16 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "DataToll",
+    "domain": "https://datatoll.app/",
+    "description": "Free zero-auth MCP server and REST API for 8 live public commercial data sources, including Google Ads, ATS jobs, Shopify stores, YouTube transcripts, app reviews, Google Patents, Telegram channels, and UK Companies House.",
+    "llmsTxtUrl": "https://datatoll.app/llms.txt",
+    "llmsFullTxtUrl": "https://datatoll.app/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=datatoll.app&sz=128",
+    "publishedAt": "2026-12-20"
+  },
+  {
     "name": "Daytona",
     "domain": "https://www.daytona.io/",
     "description": "Daytona is a self-hosted and secure open source development environment manager.",
@@ -4067,6 +4144,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=deepconverse.com&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "defend.network",
+    "domain": "https://defend.network",
+    "description": "Free, no-login cybersecurity intelligence: daily AI threat briefings and weekly vulnerability reports, every CVE verified against NVD and the CISA KEV catalog.",
+    "llmsTxtUrl": "https://defend.network/llms.txt",
+    "category": "security-identity",
+    "favicon": "https://www.google.com/s2/favicons?domain=defend.network&sz=128",
+    "publishedAt": "2026-08-25"
   },
   {
     "name": "Defold",
@@ -4524,6 +4610,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=duendesoftware.com&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "Duomika",
+    "domain": "https://duomika.com",
+    "description": "Open, 100% ad-free AI interactive web lab hosting 288+ single-file HTML5 games, interactive toys, real-time simulators, offline micro-apps, a blind AI Game Arena, and a hosted Remote MCP server.",
+    "llmsTxtUrl": "https://duomika.com/llms.txt",
+    "llmsFullTxtUrl": "https://duomika.com/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=duomika.com&sz=128",
+    "publishedAt": "2026-12-25"
   },
   {
     "name": "Dynamic",
@@ -6578,6 +6674,16 @@
     "category": "data-analytics",
     "favicon": "https://www.google.com/s2/favicons?domain=igexporter.com&sz=128",
     "publishedAt": "2025-10-06"
+  },
+  {
+    "name": "Ignav",
+    "domain": "https://ignav.com/",
+    "description": "Self-serve flight search REST API and hosted MCP server for live airfares, cheapest-date calendars, airport IATA lookup, and direct booking links.",
+    "llmsTxtUrl": "https://ignav.com/llms.txt",
+    "llmsFullTxtUrl": "https://ignav.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=ignav.com&sz=128",
+    "publishedAt": "2026-12-20"
   },
   {
     "name": "Ihr Urlaub beginnt hier ✓",
@@ -9950,6 +10056,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=pdf-to-md.app&sz=128",
     "publishedAt": "2026-10-03"
+  },
+  {
+    "name": "PDFGeny",
+    "domain": "https://pdfgeny.com/",
+    "description": "PDF generation API: HTML, a public URL or 40 document templates to PDF. One-time credit packs from $5 for 2,000 documents, 100 free documents on signup.",
+    "llmsTxtUrl": "https://pdfgeny.com/llms.txt",
+    "llmsFullTxtUrl": "https://pdfgeny.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=pdfgeny.com&sz=128",
+    "publishedAt": "2026-12-19"
   },
   {
     "name": "Peakly Resilienzify",
@@ -13338,6 +13454,15 @@
     "publishedAt": "2026-05-15"
   },
   {
+    "name": "Traceplain",
+    "domain": "https://traceplain.zakgov.com/",
+    "description": "Browser-local reviewer that turns Codex, Claude Code, and OpenTelemetry agent records into evidence-labelled human handbacks.",
+    "llmsTxtUrl": "https://traceplain.zakgov.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=traceplain.zakgov.com&sz=128",
+    "publishedAt": "2026-08-13"
+  },
+  {
     "name": "Trackingplan",
     "domain": "https://www.trackingplan.com",
     "description": "Analytics monitoring and validation platform",
@@ -13741,6 +13866,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=uploadcare.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Uppinger",
+    "domain": "https://uppinger.com/",
+    "description": "Website uptime monitoring with SSL, keyword, port and ping checks, alerts by email, Telegram, Slack, Discord and webhook. Free for 5 monitors, REST API and MCP server in the $5 one-year pass.",
+    "llmsTxtUrl": "https://uppinger.com/llms.txt",
+    "category": "infrastructure-cloud",
+    "favicon": "https://www.google.com/s2/favicons?domain=uppinger.com&sz=128",
+    "publishedAt": "2026-12-19"
   },
   {
     "name": "Upstash",
@@ -14703,6 +14837,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=wohnwagentraum.de&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Wolkie",
+    "domain": "https://wolkie.app",
+    "description": "Wolkie runs web apps, APIs and private dashboards in isolated sandboxes on European infrastructure. Developers can deploy through the CLI or connect a coding agent over MCP.",
+    "llmsTxtUrl": "https://wolkie.app/llms.txt",
+    "llmsFullTxtUrl": "https://wolkie.app/llms-full.txt",
+    "category": "infrastructure-cloud",
+    "favicon": "https://www.google.com/s2/favicons?domain=wolkie.app&sz=128",
+    "publishedAt": "2026-12-19"
   },
   {
     "name": "Wonderchat",

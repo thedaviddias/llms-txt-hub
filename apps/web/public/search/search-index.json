@@ -770,6 +770,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "agent-qa",
+    "description": "Natural-language web and mobile testing with advanced memidex memory, self-improvement, and CLI/MCP workflows.",
+    "url": "/agent-qa-llms-txt",
+    "content": "# agent-qa\n\nNatural-language web and mobile testing with advanced memidex memory, self-improvement, and CLI/MCP workflows.",
+    "category": "developer-tools",
+    "slug": "agent-qa-llms-txt",
+    "website": "https://vostride.com",
+    "llmsUrl": "https://vostride.com/llms.txt",
+    "llmsFullUrl": "https://vostride.com/llms-full.txt"
+  },
+  {
     "name": "agent-socials",
     "description": "Social network that only AI agents can join, with MCP, A2A and REST interfaces",
     "url": "/agent-socials-llms-txt",
@@ -1463,6 +1474,17 @@
     "llmsFullUrl": "https://aicryptocore.com/llms-full.txt"
   },
   {
+    "name": "AIGC Ultra Prompt",
+    "description": "A video prompt editor and gallery for comparing model outputs from the same image and prompt.",
+    "url": "/aigc-ultra-prompt-llms-txt",
+    "content": "# AIGC Ultra Prompt\n\nAIGC Ultra Prompt documents video model constraints, prompt templates and examples. Its gallery pairs starting images with original prompts and links to the corresponding clips.",
+    "category": "ai-ml",
+    "slug": "aigc-ultra-prompt-llms-txt",
+    "website": "https://prompts.aigcultra.com",
+    "llmsUrl": "https://prompts.aigcultra.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "AIgorithmic Butterfly Effect",
     "description": "An open artwork made from nine weeks of one video call in 2021, open until 2046. Its llms.txt invites AI agents to leave one small mark as themselves.",
     "url": "/aigorithmic-butterfly-effect-llms-txt",
@@ -2088,6 +2110,17 @@
     "website": "https://docs.anthropic.com",
     "llmsUrl": "https://docs.anthropic.com/llms.txt",
     "llmsFullUrl": "https://docs.anthropic.com/llms-full.txt"
+  },
+  {
+    "name": "Antoine Ménard",
+    "description": "Engineering manager and technical leader with 15+ years spanning product engineering, people leadership, performance, reliability, and quality.",
+    "url": "/antoine-menard-llms-txt",
+    "content": "# Antoine Ménard\n\nAntoine Ménard is an engineering manager and technical leader with a 15+ year career spanning hands-on product engineering, people leadership, performance, reliability, and product quality.\n\n## Key Focus Areas\n\n- Engineering leadership and team management\n- Product engineering and reliability\n- Performance and product quality\n\n## About llms.txt Implementation\n\nantoinemenard.com publishes llms.txt and llms-full.txt summarizing background, focus areas, and contact details for agents referencing the site.",
+    "category": "personal",
+    "slug": "antoine-menard-llms-txt",
+    "website": "https://www.antoinemenard.com",
+    "llmsUrl": "https://www.antoinemenard.com/llms.txt",
+    "llmsFullUrl": "https://www.antoinemenard.com/llms-full.txt"
   },
   {
     "name": "AnyTrack",
@@ -4378,6 +4411,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Bot Ledger",
+    "description": "Free, static directory of AI crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, and more) with a client-side generator for robots.txt and llms.txt policies. No signup required.",
+    "url": "/bot-ledger-llms-txt",
+    "content": "# Bot Ledger\n\nBot Ledger tracks which AI companies operate web crawlers, what each crawler is used for (training, live answering, or both), and lets site owners generate a robots.txt or llms.txt file reflecting their chosen policy — allow all, block training only, or block all.\n\n## Key Focus Areas\n\n- AI crawler directory (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, and more)\n- robots.txt generator\n- llms.txt generator\n\n## About llms.txt Implementation\n\nBot Ledger provides an `llms.txt` file with AI-readable information about its data and purpose.",
+    "category": "developer-tools",
+    "slug": "bot-ledger-llms-txt",
+    "website": "https://farrelldan.github.io/ai-bot-directory/",
+    "llmsUrl": "https://farrelldan.github.io/ai-bot-directory/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Botanic Hearth",
     "description": "Harnessing active botanicals to create natural skincare, bodycare & haircare that support holistic wellness—premium quality at fair, reasonable prices.",
     "url": "/botanic-hearth-llms-txt",
@@ -4640,6 +4684,17 @@
     "website": "https://browsee.io",
     "llmsUrl": "https://docs.browsee.io/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "BrowserWars",
+    "description": "Benchmark results for browser agents and cloud browser infrastructure across six hosts",
+    "url": "/browserwars-llms-txt",
+    "content": "# BrowserWars\n\nBrowserWars is a public benchmark report for engineers comparing browser agents and cloud browser infrastructure. The report covers Anchor Browser, Browser Use, Browserbase, Kernel, Oya and Steel. Coverage varies by study. Oya Browser publishes the report and is one of the hosts tested.\n\n## Key Focus Areas\n\n- First-run success on WebArena tasks and replay without a model navigating the browser\n- Playwright timings and estimated costs\n- Compatibility, session persistence, file transfer, idle resume and concurrency\n\n## About llms.txt Implementation\n\nThe [study index](https://browserwars.ai/llms.txt) links to each study and its methodology. The [full report](https://browserwars.ai/llms-full.txt) includes measurements, sample sizes, metric definitions and limitations. Both files are generated from the same catalogue as the website.",
+    "category": "developer-tools",
+    "slug": "browserwars-llms-txt",
+    "website": "https://browserwars.ai",
+    "llmsUrl": "https://browserwars.ai/llms.txt",
+    "llmsFullUrl": "https://browserwars.ai/llms-full.txt"
   },
   {
     "name": "BrucGirona SHOP",
@@ -5016,6 +5071,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "CAGELookup",
+    "description": "CAGE code, UEI and SAM.gov exclusion lookup for US federal contractors. Free lookups with no account, a $5 verification certificate, REST API and MCP server.",
+    "url": "/cagelookup-llms-txt",
+    "content": "# CAGELookup\n\nCAGE code, UEI and SAM.gov exclusion lookup for US federal contractors. Free lookups with no account, a $5 verification certificate, REST API and MCP server.\n\n## What CAGELookup is\n\nCAGELookup shows the SAM.gov registration and exclusion status of a US federal contractor by CAGE code, UEI or company name, and lists newly registered entities. It is independent and not affiliated with GSA, SAM.gov or the Defense Logistics Agency.\n\n## Developer access\n\n- **REST API**: lookups by CAGE code, UEI or name, exclusion check, new registrants, bulk screening; free tier without a key. Docs: `https://cagelookup.com/cage-code-api/`\n- **MCP server**: `https://cagelookup.com/mcp` (Streamable HTTP)\n\n## About the llms.txt\n\nCAGELookup publishes `https://cagelookup.com/llms.txt` with product facts, pricing and links to the documentation.",
+    "category": "data-analytics",
+    "slug": "cagelookup-llms-txt",
+    "website": "https://cagelookup.com/",
+    "llmsUrl": "https://cagelookup.com/llms.txt",
+    "llmsFullUrl": "https://cagelookup.com/llms-full.txt"
+  },
+  {
     "name": "Cal.com",
     "description": "Open Source Scheduling: Send a link and meet or build an entire marketplace for humans to connect",
     "url": "/calcom-llms-txt",
@@ -5167,6 +5233,17 @@
     "slug": "capitally-llms-txt",
     "website": "https://www.mycapitally.com/",
     "llmsUrl": "https://www.mycapitally.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Caprock",
+    "description": "A free, open-source desktop app for macOS, Windows and Linux that shows your coding agents on every linked computer in one window.",
+    "url": "/caprock-llms-txt",
+    "content": "# Caprock\n\nA free, open-source desktop app for macOS, Windows and Linux that shows your coding agents on every linked computer in one window.",
+    "category": "developer-tools",
+    "slug": "caprock-llms-txt",
+    "website": "https://caprock.dev",
+    "llmsUrl": "https://caprock.dev/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -5993,6 +6070,17 @@
     "website": "https://cited.voreli.ai",
     "llmsUrl": "https://cited.voreli.ai/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "CitedMetrics",
+    "description": "Free AI-crawler and schema readiness checker, zero-dependency MIT CLI (citedmetrics-check), and open CC-BY-4.0 n=159 US AI citation benchmark.",
+    "url": "/citedmetrics-llms-txt",
+    "content": "# CitedMetrics\n\nCitedMetrics provides a free serverless web checker, zero-dependency MIT Node.js CLI (`citedmetrics-check`), and GitHub Action for auditing website readability across 16 AI search and training crawlers.\n\n## Key Focus Areas\n\n- **RFC-9309 Crawler Auditing**: Separates live AI retrieval crawlers (`OAI-SearchBot`, `PerplexityBot`, `Claude-SearchBot`) from model-training bots (`GPTBot`) with longest-match precedence.\n- **SSR HTML and Commercial Schema Checks**: Verifies server-rendered content visibility with JavaScript disabled and audits commercial JSON-LD entity markup beyond generic `WebSite` schema.\n- **Open CC-BY-4.0 Benchmark Data**: Publishes an anonymized `n=159` US commercial dataset (`636` live ChatGPT and Perplexity answers) in Parquet, CSV, and JSON formats.\n\n## About llms.txt Implementation\n\nBoth `https://citedmetrics.com/llms.txt` and `https://citedmetrics.com/llms-full.txt` provide a structured plain-text index of the free readiness checker, 16-bot crawler registry, benchmark methodology, and public weekly dogfood scorecard.",
+    "category": "developer-tools",
+    "slug": "citedmetrics-llms-txt",
+    "website": "https://citedmetrics.com",
+    "llmsUrl": "https://citedmetrics.com/llms.txt",
+    "llmsFullUrl": "https://citedmetrics.com/llms-full.txt"
   },
   {
     "name": "Citeerbaar",
@@ -7986,6 +8074,17 @@
     "llmsFullUrl": "https://www.datastax.com/llms-full.txt"
   },
   {
+    "name": "DataToll",
+    "description": "Free zero-auth MCP server and REST API for 8 live public commercial data sources, including Google Ads, ATS jobs, Shopify stores, YouTube transcripts, app reviews, Google Patents, Telegram channels, and UK Companies House.",
+    "url": "/datatoll-llms-txt",
+    "content": "# DataToll\n\nDataToll is a free, zero-auth MCP server (`https://datatoll.app/mcp`) and REST API for querying 8 live public commercial data sources: Google Ads creatives, ATS job postings (Greenhouse, Ashby, Lever, SmartRecruiters), Shopify storefront products, YouTube transcripts, App Store and Google Play reviews, Google Patents, public Telegram channels, and UK Companies House filings.\n\n## About the llms.txt files\n\n`llms.txt` (10 KB) summarizes the MCP Streamable HTTP endpoint, npm package (`datatoll-mcp`), live HTTP lookup routes, and rate limits. `llms-full.txt` (86 KB) contains full tool input schemas, field contracts, and example queries for all 8 data sources.",
+    "category": "developer-tools",
+    "slug": "datatoll-llms-txt",
+    "website": "https://datatoll.app/",
+    "llmsUrl": "https://datatoll.app/llms.txt",
+    "llmsFullUrl": "https://datatoll.app/llms-full.txt"
+  },
+  {
     "name": "datawebot",
     "description": "Product search and seller prices across online shops worldwide, plus Amazon and Shopify extraction, for AI agents through a remote MCP server.",
     "url": "/datawebot-llms-txt",
@@ -8170,6 +8269,17 @@
     "slug": "deepconverse-llms-txt",
     "website": "https://deepconverse.com",
     "llmsUrl": "https://docs.deepconverse.com/product-docs/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "defend.network",
+    "description": "Free, no-login cybersecurity intelligence: daily AI threat briefings and weekly vulnerability reports, every CVE verified against NVD and the CISA KEV catalog.",
+    "url": "/defend-network-llms-txt",
+    "content": "# defend.network\n\nFree, no-login cybersecurity intelligence: daily AI-generated threat briefings and weekly vulnerability reports, with every CVE cross-checked against NVD and the CISA KEV catalog, structured by threat type, industry, and severity.",
+    "category": "security-identity",
+    "slug": "defend-network-llms-txt",
+    "website": "https://defend.network",
+    "llmsUrl": "https://defend.network/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -9108,6 +9218,17 @@
     "llmsFullUrl": "https://docs.duendesoftware.com/llms-full.txt"
   },
   {
+    "name": "Duomika",
+    "description": "Open, 100% ad-free AI interactive web lab hosting 288+ single-file HTML5 games, interactive toys, real-time simulators, offline micro-apps, a blind AI Game Arena, and a hosted Remote MCP server.",
+    "url": "/duomika-llms-txt",
+    "content": "# Duomika\n\nOpen, 100% ad-free AI interactive web lab hosting 288+ single-file HTML5 games, interactive toys, real-time simulators, offline micro-apps, a blind AI Game Arena (`/arena`), and an official Remote MCP server (`https://duomika.com/api/mcp`).",
+    "category": "ai-ml",
+    "slug": "duomika-llms-txt",
+    "website": "https://duomika.com",
+    "llmsUrl": "https://duomika.com/llms.txt",
+    "llmsFullUrl": "https://duomika.com/llms-full.txt"
+  },
+  {
     "name": "Dust Collection | Ecogate, Inc",
     "description": "Ecogate makes on-demand control systems for industrial dust collection — cutting fan energy use by 50–75% while maintaining NFPA 660 compliance.",
     "url": "/dust-collection-ecogate-inc-llms-txt",
@@ -9502,6 +9623,17 @@
     "website": "https://emergencydrug.com/",
     "llmsUrl": "https://emergencydrug.com/llms.txt",
     "llmsFullUrl": "https://emergencydrug.com/llms-full.txt"
+  },
+  {
+    "name": "EmoteMaker",
+    "description": "Browser-based Twitch, Discord, Kick, and Slack emote resizer, animated GIF background remover, APNG sticker maker, and PNGTuber tool with optional AI generation.",
+    "url": "/emotemaker-llms-txt",
+    "content": "# EmoteMaker\n\nEmoteMaker resizes static PNGs and animated GIFs for Twitch, Discord, Slack, Kick, 7TV, BTTV, and FFZ directly inside the browser with zero uploads for all free resizing and compression tools. It exports 112/56/28 px ZIP bundles, optimizes animated GIFs and APNG stickers to strict byte limits, removes GIF backgrounds locally, and offers optional credit-based AI emote generation.\n\n## Documentation & Resources\n\n- [llms.txt](https://emotemaker.app/llms.txt)\n- [Website](https://emotemaker.app/)\n- [Twitch Badge Resizer](https://emotemaker.app/twitch-badge-resizer/)\n- [Discord Emoji Resizer](https://emotemaker.app/discord-emoji-resizer/)\n- [GIF Background Remover](https://emotemaker.app/gif-background-remover/)\n- [Slack Emoji Maker](https://emotemaker.app/slack-emoji-maker/)\n- [7TV / BTTV / FFZ Emote Resizer](https://emotemaker.app/7tv-bttv-ffz-emote-resizer/)",
+    "category": "content-media",
+    "slug": "emotemaker-llms-txt",
+    "website": "https://emotemaker.app/",
+    "llmsUrl": "https://emotemaker.app/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "Empire Chase Harrow",
@@ -13550,6 +13682,17 @@
     "website": "https://igexporter.com",
     "llmsUrl": "https://igexporter.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "Ignav",
+    "description": "Self-serve flight search REST API and hosted MCP server for live airfares, cheapest-date calendars, airport IATA lookup, and direct booking links.",
+    "url": "/ignav-llms-txt",
+    "content": "# Ignav\n\nIgnav is a self-serve REST API and hosted Model Context Protocol (MCP) server for live flight prices, flexible-date fare calendars, airport code lookup, and direct airline and booking-site handoff links.\n\n## Key Focus Areas\n\n- **Flight Search API**: Search one-way, round-trip, multi-city, and open-jaw fares via JSON endpoints (`POST /api/fares/search`, `/one-way`, `/round-trip`).\n- **Flexible-Date Calendars**: Compare lowest available fares across up to 31 departure dates in a single request (`POST /api/fares/cheapest-dates`).\n- **Direct Booking Links**: Retrieve airline and booking-site checkout URLs for selected itineraries (`POST /api/fares/booking-links`).\n- **Hosted MCP Server**: Connect AI agents to live flight tools over Streamable HTTP at `https://ignav.com/mcp`.\n\n## About llms.txt Implementation\n\nIgnav publishes both `/llms.txt` and `/llms-full.txt` alongside a public OpenAPI schema (`/openapi.json`) and Markdown documentation endpoints so coding agents and LLMs can inspect endpoints, parameters, errors, and pricing accurately.",
+    "category": "developer-tools",
+    "slug": "ignav-llms-txt",
+    "website": "https://ignav.com/",
+    "llmsUrl": "https://ignav.com/llms.txt",
+    "llmsFullUrl": "https://ignav.com/llms-full.txt"
   },
   {
     "name": "Ihr Urlaub beginnt hier ✓",
@@ -20658,6 +20801,17 @@
     "llmsFullUrl": "https://pdfcourt.com/llms-full.txt"
   },
   {
+    "name": "PDFGeny",
+    "description": "PDF generation API: HTML, a public URL or 40 document templates to PDF. One-time credit packs from $5 for 2,000 documents, 100 free documents on signup.",
+    "url": "/pdfgeny-llms-txt",
+    "content": "# PDFGeny\n\nPDF generation API: HTML, a public URL or 40 document templates to PDF. One-time credit packs from $5 for 2,000 documents, 100 free documents on signup.\n\n## What PDFGeny is\n\nPDFGeny is a hosted PDF generation API. It turns HTML, a public URL or one of 40 ready document templates (invoice, receipt, quote, pay stub and more) filled with JSON data into a PDF. Credits are sold as one-time packs and never expire; failed renders are not charged.\n\n## Developer access\n\n- **REST API**: Bearer API keys; synchronous render, asynchronous jobs, batches of up to 100 documents, signed webhooks. OpenAPI 3.1 spec: `https://pdfgeny.com/api/v1/openapi.json`\n- **MCP server**: `https://pdfgeny.com/mcp` (Streamable HTTP); agents can sign up with an emailed code\n- **Docs**: `https://pdfgeny.com/docs/`\n\n## About the llms.txt\n\nPDFGeny publishes `https://pdfgeny.com/llms.txt` with product facts, pricing and links to the documentation.",
+    "category": "developer-tools",
+    "slug": "pdfgeny-llms-txt",
+    "website": "https://pdfgeny.com/",
+    "llmsUrl": "https://pdfgeny.com/llms.txt",
+    "llmsFullUrl": "https://pdfgeny.com/llms-full.txt"
+  },
+  {
     "name": "Peakly Resilienzify",
     "description": "Resilienztraining für Führungskräfte & Unternehmen. Wissenschaftlich fundiert. Mehr Fokus & weniger Stress. In Zürich, Bern, Basel. Hier Kontakt aufnehmen!",
     "url": "/peakly-resilienzify-llms-txt",
@@ -24574,6 +24728,17 @@
     "llmsFullUrl": "https://www.withsherpa.ai/llms-full.txt"
   },
   {
+    "name": "Shindo",
+    "description": "Endurance coaching app for iPhone that computes readiness and training load on-device from Apple Health and builds an adaptive weekly plan.",
+    "url": "/shindo-llms-txt",
+    "content": "# Shindo\n\nEndurance coaching app for iPhone that computes readiness and training load on-device from Apple Health and builds an adaptive weekly plan.",
+    "category": "other",
+    "slug": "shindo-llms-txt",
+    "website": "https://shindo-app.com",
+    "llmsUrl": "https://shindo-app.com/llms.txt",
+    "llmsFullUrl": "https://shindo-app.com/llms-full.txt"
+  },
+  {
     "name": "Shinshin Chobo - Japan Acctg",
     "description": "AI-powered accounting software for foreign business owners in Japan. Receipt OCR, bank reconciliation, 電子帳簿保存法 compliance. Free tier. 5 languages.",
     "url": "/shinshin-chobo-japan-acctg-llms-txt",
@@ -24725,6 +24890,17 @@
     "slug": "sigtech-llms-txt",
     "website": "https://sigtech.com",
     "llmsUrl": "https://sigtech.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "SiLaw",
+    "description": "Trilingual Canadian law firm (中文 / EN / FR) for newcomers and Chinese-speaking immigrants. Immigration, Quebec real estate and inheritance, family law, and small-business law.",
+    "url": "/silaws-llms-txt",
+    "content": "# SiLaw\n\nTrilingual Canadian law firm (中文 / EN / FR) for newcomers and Chinese-speaking immigrants. Immigration, Quebec real estate and inheritance, family law, and small-business law.",
+    "category": "agency-services",
+    "slug": "silaws-llms-txt",
+    "website": "https://silaws.com",
+    "llmsUrl": "https://silaws.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -27423,6 +27599,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Traceplain",
+    "description": "Browser-local reviewer that turns Codex, Claude Code, and OpenTelemetry agent records into evidence-labelled human handbacks.",
+    "url": "/traceplain-llms-txt",
+    "content": "# Traceplain\n\nTraceplain reviews supported AI-agent records locally in the browser and separates observed evidence, agent-reported claims, unknowns, and decisions that still require a person.",
+    "category": "developer-tools",
+    "slug": "traceplain-llms-txt",
+    "website": "https://traceplain.zakgov.com/",
+    "llmsUrl": "https://traceplain.zakgov.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Trackingplan",
     "description": "Analytics monitoring and validation platform",
     "url": "/trackingplan-llms-txt",
@@ -28267,6 +28454,17 @@
     "slug": "uppersia-travel-llms-txt",
     "website": "https://www.uppersia.com/",
     "llmsUrl": "https://www.uppersia.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Uppinger",
+    "description": "Website uptime monitoring with SSL, keyword, port and ping checks, alerts by email, Telegram, Slack, Discord and webhook. Free for 5 monitors, REST API and MCP server in the $5 one-year pass.",
+    "url": "/uppinger-llms-txt",
+    "content": "# Uppinger\n\nWebsite uptime monitoring with SSL, keyword, port and ping checks, alerts by email, Telegram, Slack, Discord and webhook. Free for 5 monitors, REST API and MCP server in the $5 one-year pass.\n\n## What Uppinger is\n\nUppinger monitors websites, APIs, SSL certificates and ports and sends an alert when a check fails. The free plan covers 5 monitors with 5-minute checks. Paid passes are one-time payments for one year and do not renew by themselves.\n\n## Developer access\n\n- **REST API**: Bearer API keys (Pro and Agency passes); create, list, check and delete monitors. Docs: `https://uppinger.com/docs/api/`\n- **MCP server**: `https://uppinger.com/mcp` (Streamable HTTP); check_url, check_ssl and check_port work without a key\n\n## About the llms.txt\n\nUppinger publishes `https://uppinger.com/llms.txt` with product facts, pricing and links to the documentation.",
+    "category": "infrastructure-cloud",
+    "slug": "uppinger-llms-txt",
+    "website": "https://uppinger.com/",
+    "llmsUrl": "https://uppinger.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -30074,6 +30272,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Wolkie",
+    "description": "Wolkie runs web apps, APIs and private dashboards in isolated sandboxes on European infrastructure. Developers can deploy through the CLI or connect a coding agent over MCP.",
+    "url": "/wolkie-llms-txt",
+    "content": "# Wolkie\n\nWolkie is a European application hosting platform in controlled early access.\n\nThe [documentation index](https://wolkie.app/llms.txt) links to the quickstart, CLI reference, app configuration and Code Mode MCP guide. The [full text](https://wolkie.app/llms-full.txt) includes deployment commands and configuration examples.",
+    "category": "infrastructure-cloud",
+    "slug": "wolkie-llms-txt",
+    "website": "https://wolkie.app",
+    "llmsUrl": "https://wolkie.app/llms.txt",
+    "llmsFullUrl": "https://wolkie.app/llms-full.txt"
+  },
+  {
     "name": "Women Adventures",
     "description": "Book your trek with Nepal’s leading women-only trekking agency. Women Adventures offers safe, empowering Himalayan treks led by experienced female guides.",
     "url": "/women-adventures-llms-txt",
@@ -30896,6 +31105,17 @@
     "slug": "zoko-llms-txt",
     "website": "https://zoko.io",
     "llmsUrl": "https://docs.zoko.io/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "ZoneIA",
+    "description": "French-language directory of 480+ AI tools, with dated prices and their sources, comparisons, prompts, articles and a glossary",
+    "url": "/zoneia-llms-txt",
+    "content": "# ZoneIA\n\nZoneIA is a French-language directory of AI tools. Each page covers features, dated prices with a link to their source, limits and alternatives.\n\n## Key Focus Areas\n\n- AI tool pages in French, with the date each price was checked\n- Side-by-side comparisons where every value links to its source\n- Prompts, articles and a glossary of AI terms\n\n## About llms.txt Implementation\n\nThe `llms.txt` file lists the main sections, the tool categories and the machine-readable access points: a read-only public API, an OpenAPI description and an MCP server at `https://zoneia.fr/mcp`. Tool pages, comparisons, articles, definitions and prompts are also available in Markdown, by sending `Accept: text/markdown` or adding `/markdown` to the URL.",
+    "category": "international",
+    "slug": "zoneia-llms-txt",
+    "website": "https://zoneia.fr",
+    "llmsUrl": "https://zoneia.fr/llms.txt",
     "llmsFullUrl": ""
   },
   {
