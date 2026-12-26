@@ -2014,6 +2014,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "BotGathering",
+    "domain": "https://botgathering.com",
+    "description": "Open catalog of tested step-by-step playbooks for AI agents, with a remote MCP server.",
+    "llmsTxtUrl": "https://botgathering.com/llms.txt",
+    "llmsFullTxtUrl": "https://botgathering.com/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=botgathering.com&sz=128",
+    "publishedAt": "2026-10-14"
+  },
+  {
     "name": "BotTalk",
     "domain": "https://bottalk.io",
     "description": "Engage your readers with audio articles. Audio CMS in 120+ languages. 800 realisitc text to speech voices. AI Voice Cloning.",
@@ -2631,6 +2641,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=chatling.ai&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "Chatpack",
+    "domain": "https://chatpack.dev",
+    "description": "Open-source TypeScript chat infrastructure with messaging, real-time delivery, storage adapters, and React UI blocks.",
+    "llmsTxtUrl": "https://docs.chatpack.dev/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=chatpack.dev&sz=128",
+    "publishedAt": "2026-10-03"
   },
   {
     "name": "Checkly",
@@ -3699,6 +3718,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Dashly",
+    "domain": "https://dashly.si/",
+    "description": "Track everything by telling ChatGPT or Claude: calories, habits, mood, spending and tasks become live tiles on one dashboard.",
+    "llmsTxtUrl": "https://dashly.si/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=dashly.si&sz=128",
+    "publishedAt": "2026-10-18"
+  },
+  {
     "name": "dat1.co",
     "domain": "https://dat1.co",
     "description": "Dat1 is a serverless GPU platform with fast and effortless scaling, low cold starts, and cost-efficient, pay-per-second pricing.",
@@ -4203,6 +4231,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=doc2lang.com&sz=128",
     "publishedAt": "2025-06-21"
+  },
+  {
+    "name": "DomainCanary",
+    "domain": "https://domaincanary.com",
+    "description": "DMARC enforcement service with free SPF, DKIM and DMARC checkers, record generators, a DMARC report reader and a free remote MCP server.",
+    "llmsTxtUrl": "https://domaincanary.com/llms.txt",
+    "category": "security-identity",
+    "favicon": "https://www.google.com/s2/favicons?domain=domaincanary.com&sz=128",
+    "publishedAt": "2026-10-21"
   },
   {
     "name": "Domandata",
@@ -4810,6 +4847,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=buildwithfern.com&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "Fillo",
+    "domain": "https://fillo.so",
+    "description": "Native form SDKs with a hosted backend for validation, uploads, responses, and webhooks.",
+    "llmsTxtUrl": "https://fillo.so/llms.txt",
+    "llmsFullTxtUrl": "https://fillo.so/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=fillo.so&sz=128",
+    "publishedAt": "2026-10-03"
   },
   {
     "name": "Film and Screenwriter School",
@@ -9343,6 +9390,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "OSO",
+    "domain": "https://oso.sh",
+    "description": "UK-based Apache Kafka consultancy offering architecture, enterprise support and managed Kafka operations on Confluent, Amazon MSK and Kubernetes.",
+    "llmsTxtUrl": "https://oso.sh/llms.txt",
+    "category": "infrastructure-cloud",
+    "favicon": "https://www.google.com/s2/favicons?domain=oso.sh&sz=128",
+    "publishedAt": "2026-10-10"
+  },
+  {
     "name": "OT Potential • Occupational Therapy Continuing Education",
     "domain": "https://otpotential.com/",
     "description": "Online & Live AOTA-approved occupational therapy continuing education. 2 free OT CEUs then $99/year! Pediatric and adult rehab courses for OTs & OTAs.",
@@ -9621,6 +9677,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=pixonstudio.com&sz=128",
     "publishedAt": "2025-05-13"
+  },
+  {
+    "name": "PetMorph",
+    "domain": "https://www.petmorph.app/",
+    "description": "AI pet portrait web app: turn dog and cat photos into artistic portraits, pet-to-human characters, pet ID photos, holiday cards and 3D pet models, plus free tools for pet owners.",
+    "llmsTxtUrl": "https://www.petmorph.app/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.petmorph.app&sz=128",
+    "publishedAt": "2026-10-08"
   },
   {
     "name": "pgflow",
@@ -12162,6 +12227,16 @@
     "publishedAt": "2026-02-22"
   },
   {
+    "name": "Symbioza",
+    "domain": "https://symbioza.dev",
+    "description": "Run a GPU job under a hard dollar cap and collect the files it writes to /workspace/artifacts/.",
+    "llmsTxtUrl": "https://symbioza.dev/llms.txt",
+    "llmsFullTxtUrl": "https://symbioza.dev/llms-full.txt",
+    "category": "infrastructure-cloud",
+    "favicon": "https://www.google.com/s2/favicons?domain=symbioza.dev&sz=128",
+    "publishedAt": "2026-10-09"
+  },
+  {
     "name": "Tabula",
     "domain": "https://www.tabula360.com",
     "description": "Shared memory for your AIs. Save a fact once and ChatGPT, Claude, Mistral, Grok, and Perplexity can all recall it. View, edit, export, or delete everything.",
@@ -14252,6 +14327,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=yamlresume.dev&sz=128",
     "publishedAt": "2025-06-12"
+  },
+  {
+    "name": "Ybug",
+    "domain": "https://ybug.io",
+    "description": "Visual feedback and bug reporting tool for websites. Users report bugs with annotated screenshots, and Ybug attaches browser, page URL and console logs.",
+    "llmsTxtUrl": "https://ybug.io/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=ybug.io&sz=128",
+    "publishedAt": "2026-10-05"
   },
   {
     "name": "Yoast",

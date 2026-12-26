@@ -3212,6 +3212,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Ball Ranks",
+    "description": "AI fantasy football and basketball rankings and projections for every NFL and NBA player, with a public REST API and read-only MCP server.",
+    "url": "/ball-ranks-llms-txt",
+    "content": "# Ball Ranks\n\nAI fantasy football and basketball rankings and projections for every NFL and NBA player, with a public REST API and read-only MCP server.",
+    "category": "content-media",
+    "slug": "ball-ranks-llms-txt",
+    "website": "https://ballranks.com/",
+    "llmsUrl": "https://ballranks.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Banan AI - AI Image Generator",
     "description": "Create AI images by chatting — no prompt engineering needed. Built for e-commerce, creators, and marketers. Start free today.",
     "url": "/banan-ai-ai-image-generator-llms-txt",
@@ -4211,6 +4222,17 @@
     "website": "https://botanichearth.com/",
     "llmsUrl": "https://botanichearth.com/llms.txt",
     "llmsFullUrl": "https://botanichearth.com/llms-full.txt"
+  },
+  {
+    "name": "BotGathering",
+    "description": "Open catalog of tested step-by-step playbooks for AI agents, with a remote MCP server.",
+    "url": "/botgathering-llms-txt",
+    "content": "# BotGathering\n\nOpen catalog of tested step-by-step playbooks for AI agents, with a remote MCP server.",
+    "category": "ai-ml",
+    "slug": "botgathering-llms-txt",
+    "website": "https://botgathering.com",
+    "llmsUrl": "https://botgathering.com/llms.txt",
+    "llmsFullUrl": "https://botgathering.com/llms-full.txt"
   },
   {
     "name": "BotTalk",
@@ -5498,6 +5520,17 @@
     "website": "https://chatling.ai",
     "llmsUrl": "https://docs.chatling.ai/llms.txt",
     "llmsFullUrl": "https://docs.chatling.ai/llms-full.txt"
+  },
+  {
+    "name": "Chatpack",
+    "description": "Open-source TypeScript chat infrastructure with messaging, real-time delivery, storage adapters, and React UI blocks.",
+    "url": "/chatpack-llms-txt",
+    "content": "# Chatpack\n\nChatpack adds chat to applications using the developer's own database and authentication. It includes direct and group conversations, messages, permissions, read state, and real-time delivery, with a typed browser client and React UI blocks.\n\nThe documentation's llms.txt index links to setup instructions, storage adapter guides, framework integrations, and the REST API reference.",
+    "category": "developer-tools",
+    "slug": "chatpack-llms-txt",
+    "website": "https://chatpack.dev",
+    "llmsUrl": "https://docs.chatpack.dev/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "CheckFitment",
@@ -6996,6 +7029,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "crawlgraph",
+    "description": "Backlink research and competitor gap analysis using Common Crawl data, with API and MCP access.",
+    "url": "/crawlgraph-llms-txt",
+    "content": "# crawlgraph\n\nBacklink research and competitor gap analysis using Common Crawl data, with API and MCP access.",
+    "category": "marketing-sales",
+    "slug": "crawlgraph-llms-txt",
+    "website": "https://crawlgraph.com",
+    "llmsUrl": "https://crawlgraph.com/llms.txt",
+    "llmsFullUrl": "https://crawlgraph.com/llms-full.txt"
+  },
+  {
     "name": "Crawloria",
     "description": "Free AI visibility checker that shows how ChatGPT, Claude, Perplexity, and Google AI Overviews crawl, read, and cite your website, with prioritized fixes.",
     "url": "/crawloria-llms-txt",
@@ -7521,6 +7565,17 @@
     "slug": "dartsnerd-llms-txt",
     "website": "https://www.darts-nerd.com",
     "llmsUrl": "https://www.darts-nerd.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Dashly",
+    "description": "Track everything by telling ChatGPT or Claude: calories, habits, mood, spending and tasks become live tiles on one dashboard.",
+    "url": "/dashly-llms-txt",
+    "content": "# Dashly\n\nTrack everything\\. Give structure to your AI conversations\\. Tell ChatGPT or Claude your calories, habits, mood, spending or tasks, and Dashly shows each one as a live tile against your goal\\.",
+    "category": "data-analytics",
+    "slug": "dashly-llms-txt",
+    "website": "https://dashly.si/",
+    "llmsUrl": "https://dashly.si/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -8514,6 +8569,17 @@
     "llmsFullUrl": "https://namegulf.com/llms-full.txt"
   },
   {
+    "name": "DomainCanary",
+    "description": "DMARC enforcement service with free SPF, DKIM and DMARC checkers, record generators, a DMARC report reader and a free remote MCP server.",
+    "url": "/domaincanary-llms-txt",
+    "content": "# DomainCanary\n\nDMARC enforcement service with free SPF, DKIM and DMARC checkers, record generators, a DMARC report reader and a free remote MCP server.",
+    "category": "security-identity",
+    "slug": "domaincanary-llms-txt",
+    "website": "https://domaincanary.com",
+    "llmsUrl": "https://domaincanary.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Domandata",
     "description": "Survey platform for academic and social-science research, with randomized experiments, flow logic, and SPSS/Stata exports.",
     "url": "/domandata-llms-txt",
@@ -8886,6 +8952,17 @@
     "website": "https://ecogenamerica.com/",
     "llmsUrl": "https://ecogenamerica.com/llms.txt",
     "llmsFullUrl": "https://ecogenamerica.com/llms-full.txt"
+  },
+  {
+    "name": "Edgepedia",
+    "description": "Search and read Edgepedia, a free and growing encyclopedia with citations. No key.",
+    "url": "/edgepedia-llms-txt",
+    "content": "# Edgepedia\n\nSearch and read Edgepedia, a free and growing encyclopedia with citations. No key.",
+    "category": "content-media",
+    "slug": "edgepedia-llms-txt",
+    "website": "https://www.edgepedia.org/",
+    "llmsUrl": "https://www.edgepedia.org/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "EduBase",
@@ -9876,6 +9953,17 @@
     "website": "https://fibery.io",
     "llmsUrl": "https://fibery.io/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "Fillo",
+    "description": "Native form SDKs with a hosted backend for validation, uploads, responses, and webhooks.",
+    "url": "/fillo-llms-txt",
+    "content": "# Fillo\n\nFillo provides native form SDKs for React, Vue, Svelte, Astro, and browser apps.\nCreate forms in the editor or define them in code. Fillo handles validation,\nuploads, responses, and webhooks while the app controls its UI.\n\nThe public documentation covers SDK setup, schemas, the management API, file\nuploads, integrations, and the CLI and MCP server.",
+    "category": "developer-tools",
+    "slug": "fillo-llms-txt",
+    "website": "https://fillo.so",
+    "llmsUrl": "https://fillo.so/llms.txt",
+    "llmsFullUrl": "https://fillo.so/llms-full.txt"
   },
   {
     "name": "Film and Screenwriter School",
@@ -16511,6 +16599,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Magic Envelope",
+    "description": "Free invitations and letters that arrive in a sealed envelope, one personal link per guest. AI agents can create and send them through a REST API and an MCP server.",
+    "url": "/magic-envelope-llms-txt",
+    "content": "# Magic Envelope\n\nFree invitations and letters that arrive in a sealed envelope, one personal link per guest. AI agents can create and send them through a REST API and an MCP server.",
+    "category": "personal",
+    "slug": "magic-envelope-llms-txt",
+    "website": "https://magic-envelope.com",
+    "llmsUrl": "https://magic-envelope.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Magis5 Hub",
     "description": "Descubra como um hub de integração da Magis5 pode conectar seus sistemas e automatizar processos, aumentando a eficiência e reduzindo custos operacionais.",
     "url": "/magis5-hub-llms-txt",
@@ -16816,6 +16915,17 @@
     "slug": "marketing-with-bella-llms-txt",
     "website": "https://marketingwithbella.com/",
     "llmsUrl": "https://marketingwithbella.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Marketive Hub",
+    "description": "Software, marketing and business-systems consultancy in Bucharest. Publishes an llms.txt file describing its services.",
+    "url": "/marketive-hub-llms-txt",
+    "content": "# Marketive Hub\n\nSoftware, marketing and business-systems consultancy in Bucharest. Publishes an llms.txt file describing its services.",
+    "category": "agency-services",
+    "slug": "marketive-hub-llms-txt",
+    "website": "https://marketivehub.com",
+    "llmsUrl": "https://marketivehub.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -19448,6 +19558,17 @@
     "llmsFullUrl": "https://everetts.place/llms-full.txt"
   },
   {
+    "name": "OSO",
+    "description": "UK-based Apache Kafka consultancy offering architecture, enterprise support and managed Kafka operations on Confluent, Amazon MSK and Kubernetes.",
+    "url": "/oso-llms-txt",
+    "content": "# OSO\n\nUK-based Apache Kafka consultancy offering architecture, enterprise support and managed Kafka operations on Confluent, Amazon MSK and Kubernetes.",
+    "category": "infrastructure-cloud",
+    "slug": "oso-llms-txt",
+    "website": "https://oso.sh",
+    "llmsUrl": "https://oso.sh/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "OT Potential • Occupational Therapy Continuing Education",
     "description": "Online & Live AOTA-approved occupational therapy continuing education. 2 free OT CEUs then $99/year! Pediatric and adult rehab courses for OTs & OTAs.",
     "url": "/ot-potential-occupational-therapy-continuing-education-llms-txt",
@@ -19995,6 +20116,17 @@
     "slug": "petite-box-llms-txt",
     "website": "https://www.petitebox.it",
     "llmsUrl": "https://www.petitebox.it/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "PetMorph",
+    "description": "AI pet portrait web app: turn dog and cat photos into artistic portraits, pet-to-human characters, pet ID photos, holiday cards and 3D pet models, plus free tools for pet owners.",
+    "url": "/petmorph-llms-txt",
+    "content": "# PetMorph\n\nAI pet portrait web app: turn dog and cat photos into artistic portraits, pet-to-human characters, pet ID photos, holiday cards and 3D pet models, plus free tools for pet owners.",
+    "category": "ai-ml",
+    "slug": "petmorph-llms-txt",
+    "website": "https://www.petmorph.app/",
+    "llmsUrl": "https://www.petmorph.app/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -22396,6 +22528,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Roof Cost Data",
+    "description": "Independent U.S. roofing cost research, regional replacement estimates, material comparisons, and a free homeowner planning calculator.",
+    "url": "/roof-cost-data-llms-txt",
+    "content": "# Roof Cost Data\n\nIndependent U.S. roofing cost research, regional replacement estimates, material comparisons, and a free homeowner planning calculator.",
+    "category": "other",
+    "slug": "roof-cost-data-llms-txt",
+    "website": "https://roofcostdata.com/",
+    "llmsUrl": "https://roofcostdata.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "roster.so",
     "description": "Curated directory of 300+ top designers from Stripe, Figma, Vercel, OpenAI. Public API + llms.txt for AI agents to find and recommend talent.",
     "url": "/roster-so-llms-txt",
@@ -23515,6 +23658,17 @@
     "slug": "sharetree-llms-txt",
     "website": "https://sharetree.co.uk/",
     "llmsUrl": "https://sharetree.co.uk/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "SheetRender",
+    "description": "Turns a spreadsheet plus one example document into a separate, print-ready PDF for every row: mail merge that ends in individual files.",
+    "url": "/sheetrender-llms-txt",
+    "content": "# SheetRender\n\nTurns a spreadsheet plus one example document into a separate, print-ready PDF for every row: mail merge that ends in individual files.",
+    "category": "automation-workflow",
+    "slug": "sheetrender-llms-txt",
+    "website": "https://sheetrender.com",
+    "llmsUrl": "https://sheetrender.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -25034,6 +25188,17 @@
     "website": "https://www.sylvaindelaporte.com",
     "llmsUrl": "https://www.sylvaindelaporte.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "Symbioza",
+    "description": "Run a GPU job under a hard dollar cap and collect the files it writes to /workspace/artifacts/.",
+    "url": "/symbioza-llms-txt",
+    "content": "# Symbioza\n\nSymbioza runs your containerized GPU job on a rented cloud machine and hands back the files it writes to /workspace/artifacts/, under a spending limit you set.",
+    "category": "infrastructure-cloud",
+    "slug": "symbioza-llms-txt",
+    "website": "https://symbioza.dev",
+    "llmsUrl": "https://symbioza.dev/llms.txt",
+    "llmsFullUrl": "https://symbioza.dev/llms-full.txt"
   },
   {
     "name": "Symmetric IT Group",
@@ -29312,6 +29477,17 @@
     "slug": "yassir-yahya-llms-txt",
     "website": "https://yassiryahya.com/",
     "llmsUrl": "https://yassiryahya.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Ybug",
+    "description": "Visual feedback and bug reporting tool for websites. Users report bugs with annotated screenshots, and Ybug attaches browser, page URL and console logs.",
+    "url": "/ybug-llms-txt",
+    "content": "# Ybug\n\nVisual feedback and bug reporting tool for websites. Users report bugs with annotated screenshots, and Ybug attaches browser, page URL and console logs.",
+    "category": "developer-tools",
+    "slug": "ybug-llms-txt",
+    "website": "https://ybug.io",
+    "llmsUrl": "https://ybug.io/llms.txt",
     "llmsFullUrl": ""
   },
   {
