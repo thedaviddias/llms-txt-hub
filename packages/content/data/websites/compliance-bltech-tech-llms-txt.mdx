@@ -1,0 +1,24 @@
+---
+name: 'EU B2B Compliance & Factur-X API (BLTECH)'
+description: 'Stateless zero-LLM REST OpenAPI 3.1 & Remote MCP API (26 read-only tools, 27 endpoints) for 6 EU e-invoice formats (Factur-X PDF/A-3, Peppol UBL, XRechnung, FatturaPA, KSeF, Facturae), live VIES/INSEE/OpenPeppol & ISO 20022 SEPA XML.'
+website: 'https://compliance.bltech.tech'
+llmsUrl: 'https://compliance.bltech.tech/llms.txt'
+llmsFullUrl: 'https://compliance.bltech.tech/llms-full.txt'
+category: 'developer-tools'
+publishedAt: '2026-12-11'
+---
+
+# EU B2B Compliance & Factur-X API (BLTECH)
+
+Stateless, deterministic (zero-LLM at runtime, zero server persistence) Edge API & Remote Streamable HTTP MCP server for 2026 European B2B e-invoicing, live registry verification, and ISO 20022 SEPA payments.
+
+## Key Focus Areas
+
+- 6-Format Pan-EU E-Invoice Parsing & Conversion (Factur-X / ZUGFeRD PDF/A-3, Peppol BIS 3.0 UBL, German XRechnung 3.0, Italian FatturaPA v1.2, Polish KSeF FA(3), Spanish Facturae 3.2.2)
+- Live Registry Verification (French INSEE SIRENE, EU Commission VIES Art. 138 consultation proofs, OpenPeppol Directory)
+- Full ISO 20022 SEPA Payment Loop (`pain.001`, `pain.008` Direct Debit + Creditor ID Mod-97, `camt.053` / `camt.054` bank reconciliation, EPC069-12 QR)
+- Remote MCP (`https://compliance.bltech.tech/mcp`), A2A v0.3 (`/.well-known/agent.json`), OpenAPI 3.1 (`/openapi.json`), and APIs.json v0.18
+
+## About llms.txt Implementation
+
+`https://compliance.bltech.tech/llms.txt` indexes all 27 REST endpoints, 26 read-only MCP tools, and 131 interactive multilingual tools across 7 European languages (`EN/FR/DE/NL/PL/IT/ES`). `https://compliance.bltech.tech/llms-full.txt` provides complete copy-paste cURL, MCP, and A2A examples plus exact pricing tiers and cryptographic receipt verification details.
