@@ -4,41 +4,62 @@ import type { LockfileEntry, RegistryEntry } from '../types/index.js'
  * Registry slugs that changed when a listing was renamed, keyed by the old slug.
  *
  * Lockfiles keep the slug and source URL from install time, so `update` uses this
- * list to move an existing install to the renamed registry entry.
+ * list to find the renamed registry entry for an existing install.
  */
 export const RENAMED_REGISTRY_SLUGS: ReadonlyMap<string, string> = new Map([
   ['lambdatest', 'testmu-ai-formerly-lambdatest']
 ])
 
-export interface MigrateRenamedEntryInput {
+/**
+ * Input for {@link resolveRenamedEntry}.
+ */
+export interface ResolveRenamedEntryInput {
   entry: LockfileEntry
   getRegistryEntry: (slug: string) => RegistryEntry | undefined
 }
 
 /**
- * Returns the lockfile entry moved to its renamed registry entry, or null when the
- * slug was not renamed or the loaded registry does not have the new entry yet.
+ * An install matched to the registry entry of its renamed listing.
  */
-export function migrateRenamedEntry({
+export interface ResolvedRenamedEntry {
+  /** The install under its original slug, pointed at the renamed listing's current URL */
+  entry: LockfileEntry
+  /** The renamed listing's registry entry */
+  registryEntry: RegistryEntry
+}
+
+/**
+ * Finds the renamed registry entry for an install saved under an old slug.
+ *
+ * The install keeps its slug, so its files, agent links and CLAUDE.md reference stay
+ * where they are; only its name, format and source URL follow the renamed entry.
+ * Returns null when the slug was not renamed, the old slug is still in the registry,
+ * or the loaded registry does not have the new entry yet.
+ */
+export function resolveRenamedEntry({
   entry,
   getRegistryEntry
-}: MigrateRenamedEntryInput): LockfileEntry | null {
+}: ResolveRenamedEntryInput): ResolvedRenamedEntry | null {
   const newSlug = RENAMED_REGISTRY_SLUGS.get(entry.slug)
-  if (!newSlug) return null
+  if (!newSlug || getRegistryEntry(entry.slug)) return null
 
   const registryEntry = getRegistryEntry(newSlug)
   if (!registryEntry) return null
 
   const fullUrl = entry.format === 'llms-full.txt' ? registryEntry.llmsFullTxtUrl : undefined
-  const moved = {
-    ...entry,
-    slug: newSlug,
-    name: registryEntry.name,
-    etag: null,
-    lastModified: null
-  }
+  const sourceUrl = fullUrl ?? registryEntry.llmsTxtUrl
+  // A cached ETag only applies to the URL it came from
+  const sameUrl = sourceUrl === entry.sourceUrl
 
-  return fullUrl
-    ? { ...moved, format: 'llms-full.txt', sourceUrl: fullUrl }
-    : { ...moved, format: 'llms.txt', sourceUrl: registryEntry.llmsTxtUrl }
+  return {
+    registryEntry,
+    entry: {
+      ...entry,
+      name: registryEntry.name,
+      format: fullUrl ? 'llms-full.txt' : 'llms.txt',
+      sourceUrl,
+      etag: sameUrl ? entry.etag : null,
+      lastModified: sameUrl ? entry.lastModified : null
+    }
+  }
 }

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { LockfileEntry, RegistryEntry } from '../../types/index.js'
-import { migrateRenamedEntry } from '../renamed-slugs.js'
+import { resolveRenamedEntry } from '../renamed-slugs.js'
 
 const oldInstall: LockfileEntry = {
   slug: 'lambdatest',
@@ -25,6 +25,14 @@ const renamedEntry: RegistryEntry = {
   category: 'developer-tools'
 }
 
+const oldEntry: RegistryEntry = {
+  ...renamedEntry,
+  slug: 'lambdatest',
+  webSlug: 'lambdatest-llms-txt',
+  name: 'LambdaTest',
+  llmsTxtUrl: 'https://www.lambdatest.com/llms.txt'
+}
+
 /**
  * Registry lookup that only knows the renamed TestMu AI entry.
  */
@@ -32,19 +40,33 @@ function registryWithRenamedEntry(slug: string): RegistryEntry | undefined {
   return slug === renamedEntry.slug ? renamedEntry : undefined
 }
 
-describe('migrateRenamedEntry', () => {
-  it('moves the old lambdatest slug to the TestMu AI entry and its new URL', () => {
+describe('resolveRenamedEntry', () => {
+  it('points the old lambdatest install at the TestMu AI entry and keeps its slug', () => {
     expect(
-      migrateRenamedEntry({ entry: oldInstall, getRegistryEntry: registryWithRenamedEntry })
+      resolveRenamedEntry({ entry: oldInstall, getRegistryEntry: registryWithRenamedEntry })
     ).toEqual({
-      ...oldInstall,
-      slug: 'testmu-ai-formerly-lambdatest',
-      name: 'TestMu AI (Formerly LambdaTest)',
-      format: 'llms.txt',
-      sourceUrl: 'https://www.testmuai.com/llms.txt',
-      etag: null,
-      lastModified: null
+      registryEntry: renamedEntry,
+      entry: {
+        ...oldInstall,
+        name: 'TestMu AI (Formerly LambdaTest)',
+        format: 'llms.txt',
+        sourceUrl: 'https://www.testmuai.com/llms.txt',
+        etag: null,
+        lastModified: null
+      }
     })
+  })
+
+  it('keeps the cached ETag once the install already uses the new URL', () => {
+    const followed: LockfileEntry = {
+      ...oldInstall,
+      name: renamedEntry.name,
+      sourceUrl: renamedEntry.llmsTxtUrl
+    }
+
+    expect(
+      resolveRenamedEntry({ entry: followed, getRegistryEntry: registryWithRenamedEntry })?.entry
+    ).toEqual(followed)
   })
 
   it('falls back to llms.txt when the renamed entry has no llms-full.txt', () => {
@@ -55,17 +77,31 @@ describe('migrateRenamedEntry', () => {
     }
 
     expect(
-      migrateRenamedEntry({ entry: fullInstall, getRegistryEntry: registryWithRenamedEntry })
-    ).toMatchObject({ format: 'llms.txt', sourceUrl: 'https://www.testmuai.com/llms.txt' })
+      resolveRenamedEntry({ entry: fullInstall, getRegistryEntry: registryWithRenamedEntry })?.entry
+    ).toMatchObject({
+      slug: 'lambdatest',
+      format: 'llms.txt',
+      sourceUrl: 'https://www.testmuai.com/llms.txt'
+    })
+  })
+
+  it('leaves the install alone while the old slug is still in the registry', () => {
+    expect(
+      resolveRenamedEntry({
+        entry: oldInstall,
+        getRegistryEntry: slug =>
+          slug === oldEntry.slug ? oldEntry : registryWithRenamedEntry(slug)
+      })
+    ).toBeNull()
   })
 
   it('leaves the install alone until the registry has the renamed entry', () => {
-    expect(migrateRenamedEntry({ entry: oldInstall, getRegistryEntry: () => undefined })).toBeNull()
+    expect(resolveRenamedEntry({ entry: oldInstall, getRegistryEntry: () => undefined })).toBeNull()
   })
 
   it('ignores slugs that were not renamed', () => {
     expect(
-      migrateRenamedEntry({
+      resolveRenamedEntry({
         entry: { ...oldInstall, slug: 'stripe' },
         getRegistryEntry: registryWithRenamedEntry
       })

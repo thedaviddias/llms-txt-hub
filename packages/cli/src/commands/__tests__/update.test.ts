@@ -7,9 +7,7 @@ const mocks = vi.hoisted(() => ({
   fetchLlmsTxt: vi.fn(),
   getEntry: vi.fn(),
   installToAgents: vi.fn(),
-  readLockfile: vi.fn(),
-  removeEntry: vi.fn(),
-  removeFromAgents: vi.fn()
+  readLockfile: vi.fn()
 }))
 
 vi.mock('@clack/prompts', () => ({
@@ -21,8 +19,7 @@ vi.mock('../../lib/fetcher.js', () => ({ fetchLlmsTxt: mocks.fetchLlmsTxt }))
 
 vi.mock('../../lib/lockfile.js', () => ({
   addEntry: mocks.addEntry,
-  readLockfile: mocks.readLockfile,
-  removeEntry: mocks.removeEntry
+  readLockfile: mocks.readLockfile
 }))
 
 vi.mock('../../lib/logger.js', () => ({
@@ -43,10 +40,7 @@ vi.mock('../../lib/registry.js', () => ({
   loadRegistry: vi.fn(async () => [])
 }))
 
-vi.mock('../../lib/storage.js', () => ({
-  installToAgents: mocks.installToAgents,
-  removeFromAgents: mocks.removeFromAgents
-}))
+vi.mock('../../lib/storage.js', () => ({ installToAgents: mocks.installToAgents }))
 
 vi.mock('../../lib/telemetry.js', () => ({ track: vi.fn() }))
 
@@ -97,7 +91,7 @@ describe('update with a renamed listing', () => {
     })
   })
 
-  it('moves an install saved under the old lambdatest slug to the TestMu AI entry', async () => {
+  it('updates an install saved under the old lambdatest slug from the TestMu AI entry', async () => {
     await update(undefined, {})
 
     expect(mocks.fetchLlmsTxt).toHaveBeenCalledWith({
@@ -105,25 +99,22 @@ describe('update with a renamed listing', () => {
       existingEtag: null
     })
     expect(mocks.installToAgents).toHaveBeenCalledWith(
-      expect.objectContaining({ slug: 'testmu-ai-formerly-lambdatest', entry: renamedEntry })
+      expect.objectContaining({ slug: 'lambdatest', entry: renamedEntry })
     )
     expect(mocks.addEntry).toHaveBeenCalledWith(
       expect.objectContaining({
         entry: expect.objectContaining({
-          slug: 'testmu-ai-formerly-lambdatest',
+          slug: 'lambdatest',
           name: 'TestMu AI (Formerly LambdaTest)',
           sourceUrl: 'https://www.testmuai.com/llms.txt',
+          etag: '"new"',
           checksum: 'new-checksum'
         })
       })
     )
-    expect(mocks.removeFromAgents).toHaveBeenCalledWith(
-      expect.objectContaining({ slug: 'lambdatest' })
-    )
-    expect(mocks.removeEntry).toHaveBeenCalledWith(expect.objectContaining({ slug: 'lambdatest' }))
   })
 
-  it('keeps the old install when the renamed entry is not in the registry yet', async () => {
+  it('keeps using the old entry while it is still in the registry', async () => {
     const oldEntry: RegistryEntry = {
       ...renamedEntry,
       slug: 'lambdatest',
@@ -141,17 +132,17 @@ describe('update with a renamed listing', () => {
       url: 'https://www.lambdatest.com/llms.txt',
       existingEtag: '"old"'
     })
-    expect(mocks.removeFromAgents).not.toHaveBeenCalled()
-    expect(mocks.removeEntry).not.toHaveBeenCalled()
+    expect(mocks.installToAgents).toHaveBeenCalledWith(
+      expect.objectContaining({ slug: 'lambdatest', entry: oldEntry })
+    )
   })
 
-  it('keeps the old install when fetching the new URL fails', async () => {
+  it('leaves the install untouched when fetching the new URL fails', async () => {
     mocks.fetchLlmsTxt.mockRejectedValue(new Error('network down'))
 
     await update(undefined, {})
 
+    expect(mocks.installToAgents).not.toHaveBeenCalled()
     expect(mocks.addEntry).not.toHaveBeenCalled()
-    expect(mocks.removeFromAgents).not.toHaveBeenCalled()
-    expect(mocks.removeEntry).not.toHaveBeenCalled()
   })
 })

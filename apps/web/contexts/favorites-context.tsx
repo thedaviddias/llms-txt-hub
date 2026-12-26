@@ -85,14 +85,15 @@ export function FavoritesProvider({ children }: FavoritesProviderProps) {
               setFavorites(mergedFavorites)
               // Update localStorage with merged favorites
               localStorage.setItem(STORAGE_KEY, JSON.stringify(mergedFavorites))
+            }
 
-              // If there were local changes or renamed slugs, sync back to server
-              if (
-                mergedFavorites.length !== userFavorites.length ||
-                !mergedFavorites.every(fav => userFavorites.includes(fav))
-              ) {
-                await updateUserFavorites(mergedFavorites)
-              }
+            // Compare with the server list on its own, so an account that still holds an
+            // old slug is updated even when local storage was migrated before sign-in
+            if (
+              mergedFavorites.length !== userFavorites.length ||
+              !mergedFavorites.every(fav => userFavorites.includes(fav))
+            ) {
+              await updateUserFavorites(mergedFavorites)
             }
           }
         }

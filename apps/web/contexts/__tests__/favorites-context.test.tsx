@@ -78,4 +78,42 @@ describe('FavoritesProvider with renamed listings', () => {
     )
     expect(screen.getByTestId('favorites')).toHaveTextContent('testmu-ai-llms-txt')
   })
+
+  it('saves the new slug to the account when local storage was migrated before sign-in', async () => {
+    mockUseAuth.mockReturnValue({ user: null, isSignedIn: false })
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(['lambdatest-llms-txt']))
+
+    const { rerender } = render(
+      <FavoritesProvider>
+        <FavoritesProbe />
+      </FavoritesProvider>
+    )
+    await waitFor(() =>
+      expect(screen.getByTestId('favorites')).toHaveTextContent('testmu-ai-llms-txt')
+    )
+
+    mockUseAuth.mockReturnValue({ user: { id: 'user_1' }, isSignedIn: true })
+    mockFetch
+      .mockResolvedValueOnce({
+        ok: true,
+        json: async () => ({ favorites: ['lambdatest-llms-txt'] })
+      })
+      .mockResolvedValue({ ok: true, json: async () => ({}) })
+
+    rerender(
+      <FavoritesProvider>
+        <FavoritesProbe />
+      </FavoritesProvider>
+    )
+
+    await waitFor(() =>
+      expect(mockFetch).toHaveBeenCalledWith(
+        '/api/user/favorites',
+        expect.objectContaining({ method: 'POST' })
+      )
+    )
+    const posts = mockFetch.mock.calls.filter(([, init]) => init?.method === 'POST')
+    expect(posts).toHaveLength(1)
+    expect(posts[0][1].body).toBe(JSON.stringify({ favorites: ['testmu-ai-llms-txt'] }))
+  })
 })
