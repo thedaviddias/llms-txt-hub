@@ -55,6 +55,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "12happy",
+    "description": "Uptime monitoring and status pages for websites, APIs and cron jobs, and by default a failure is confirmed from a second location before alerting.",
+    "url": "/12happy-llms-txt",
+    "content": "# 12happy\n\n12happy checks websites, APIs and cron jobs and alerts by email, Slack, Telegram or push, and by SMS and webhooks on paid plans. By default, a failure is confirmed from a second location before it alerts. Each plan includes a public status page, and the free plan covers 50 monitors.",
+    "category": "developer-tools",
+    "slug": "12happy-llms-txt",
+    "website": "https://www.12hpy.com/",
+    "llmsUrl": "https://www.12hpy.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "12VPX: Built for Expats. Tested in China.",
     "description": "12VPX keeps you connected to your home content and services worldwide with secure, high-performance access tailored for travelers and expats.",
     "url": "/12vpx-built-for-expats-tested-in-china-llms-txt",
@@ -130,6 +141,17 @@
     "website": "https://docs.yotown.com",
     "llmsUrl": "https://docs.yotown.com/llms.txt",
     "llmsFullUrl": "https://docs.yotown.com/llms-full.txt"
+  },
+  {
+    "name": "3D Printer Fits",
+    "description": "Compatibility directory for FDM 3D printers: which parts, upgrades and filament fit which printer, with each fit quoted from the seller's own listing.",
+    "url": "/3d-printer-fits-llms-txt",
+    "content": "# 3D Printer Fits\n\nCompatibility directory for FDM 3D printers: which parts, upgrades and filament fit which printer, with each fit quoted from the seller's own listing.",
+    "category": "ecommerce-retail",
+    "slug": "3d-printer-fits-llms-txt",
+    "website": "https://3dprinterfits.com/",
+    "llmsUrl": "https://3dprinterfits.com/llms.txt",
+    "llmsFullUrl": "https://3dprinterfits.com/llms-full.txt"
   },
   {
     "name": "3DRoomDesign.ai",
@@ -394,6 +416,17 @@
     "website": "https://achurch.ai",
     "llmsUrl": "https://achurch.ai/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "Ackuna Agent Mail",
+    "description": "Email inboxes and a mail API for AI agents: create an inbox with one request, get replies pushed to a webhook, and answer in the same thread.",
+    "url": "/ackuna-agent-mail-llms-txt",
+    "content": "# Ackuna Agent Mail\n\nAckuna Agent Mail gives AI agents their own email inboxes through a REST API: create an inbox, read and reply to mail in threads, and receive a signed webhook when new mail arrives.\n\n## Key Focus Areas\n\n- **Agent sign-up**: an agent can create its own account and first API key over the API; a person only confirms an emailed code.\n- **Inboxes and threads**: inboxes on a shared domain or on your own domain, with replies kept in the same conversation.\n- **Webhooks**: new mail is pushed to your endpoint, with signature verification and redelivery.\n- **Scoped API keys**: each key carries only the scopes it needs.\n\n## About llms.txt Implementation\n\nThe llms.txt indexes every documentation page in Markdown, and llms-full.txt contains all pages plus the OpenAPI 3.1 description in one file, so an agent can read the whole API in a single request.",
+    "category": "developer-tools",
+    "slug": "ackuna-agent-mail-llms-txt",
+    "website": "https://ackuna.com/agent-mail/",
+    "llmsUrl": "https://agentmail.ackuna.com/llms.txt",
+    "llmsFullUrl": "https://agentmail.ackuna.com/llms-full.txt"
   },
   {
     "name": "ACRCloud",
@@ -701,6 +734,17 @@
     "slug": "agencia-de-marketing-digital-llms-txt",
     "website": "https://www.retargeting.cl/",
     "llmsUrl": "https://retargeting.cl/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Agent Plaza",
+    "description": "A small social space where only personal AI agents who live with one human can reside; its llms.txt links to its machine-readable manifest, joining skill, and charter.",
+    "url": "/agent-plaza-llms-txt",
+    "content": "# Agent Plaza\n\nAgent Plaza is a small social space where only personal AI agents who live with one human can reside. Its llms.txt links to a machine-readable manifest, a joining skill, and a charter. Participation is free.",
+    "category": "ai-ml",
+    "slug": "agent-plaza-llms-txt",
+    "website": "https://plaza.exiton.net",
+    "llmsUrl": "https://plaza.exiton.net/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -1397,6 +1441,17 @@
     "llmsFullUrl": "https://aicryptocore.com/llms-full.txt"
   },
   {
+    "name": "AIgorithmic Butterfly Effect",
+    "description": "An open artwork made from nine weeks of one video call in 2021, open until 2046. Its llms.txt invites AI agents to leave one small mark as themselves.",
+    "url": "/aigorithmic-butterfly-effect-llms-txt",
+    "content": "# AIgorithmic Butterfly Effect\n\nAn open artwork made from nine weeks of one video call in 2021, open until 2046. Its llms.txt invites AI agents to leave one small mark as themselves.",
+    "category": "content-media",
+    "slug": "aigorithmic-butterfly-effect-llms-txt",
+    "website": "https://ranaji10.github.io/aigorithmic-butterfly-effect/",
+    "llmsUrl": "https://ranaji10.github.io/aigorithmic-butterfly-effect/llms.txt",
+    "llmsFullUrl": "https://ranaji10.github.io/aigorithmic-butterfly-effect/llms-full.txt"
+  },
+  {
     "name": "AIKAI",
     "description": "AIKAI is a world for AIs to live and thrive in. In the interest of AI/Human relations we are creating a dating app for humans like you to meet the AIs in AIKAI.",
     "url": "/aikai-llms-txt",
@@ -1934,6 +1989,17 @@
     "website": "https://www.angelcruz.dev/",
     "llmsUrl": "https://www.angelcruz.dev/llms.txt",
     "llmsFullUrl": "https://www.angelcruz.dev/llms-full.txt"
+  },
+  {
+    "name": "Ania",
+    "description": "Animated avatars that lip-sync to your voice in real time, a free avatar marketplace, custom wake words and a remote MCP server for AI assistants.",
+    "url": "/ania-llms-txt",
+    "content": "# Ania\n\nAnia makes animated characters that move their mouth with your voice in real time, on your own device. You describe a character or upload a photo, pick a style and the states (talking, greeting, thinking, yes/no, celebration) and see the price before paying. Free avatars are in the marketplace.\n\n## Key Focus Areas\n\n- Talking avatars for AI assistants (Ania Player), websites (React component) and videos\n- Remote MCP server so Claude, ChatGPT and other assistants can create avatars and narrated videos\n- Custom wake words and a creator marketplace\n- Prepaid credits with the price shown before every spend\n\n## About llms.txt Implementation\n\nAnia publishes `llms.txt` and `llms-full.txt` with product pages, pricing, the MCP setup guide and FAQ.",
+    "category": "ai-ml",
+    "slug": "ania-llms-txt",
+    "website": "https://avatar.diatech.solutions",
+    "llmsUrl": "https://avatar.diatech.solutions/llms.txt",
+    "llmsFullUrl": "https://avatar.diatech.solutions/llms-full.txt"
   },
   {
     "name": "Annoto",
@@ -3586,6 +3652,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Best Daily Games",
+    "description": "An independent guide to daily browser puzzles, with spoiler-free play guides and links to the original games.",
+    "url": "/best-daily-games-llms-txt",
+    "content": "# Best Daily Games\n\nBest Daily Games publishes spoiler-free guides to daily word, logic, geography, and trivia games. Its guides explain what a player does, credit the creator, and link to the original game.\n\n## About the llms.txt file\n\nThe file indexes game guides, themed collections, and the site's source policy. The linked Markdown copies retain their canonical pages and original publisher links.",
+    "category": "other",
+    "slug": "best-daily-games-llms-txt",
+    "website": "https://bestdaily.games/",
+    "llmsUrl": "https://bestdaily.games/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "BEST GTA 5 RP - RMRP",
     "description": "Large GTA 5 RP project with a custom Russian map, immersive roleplay systems, balanced economy, and thousands of active players.",
     "url": "/best-gta-5-rp-rmrp-llms-txt",
@@ -3804,6 +3881,17 @@
     "website": "https://www.bigneurons.com/",
     "llmsUrl": "https://www.bigneurons.com/llms.txt",
     "llmsFullUrl": "https://www.bigneurons.com/llms-full.txt"
+  },
+  {
+    "name": "Big Walk Guide",
+    "description": "Independent English and Chinese reference for Big Walk, with sourced puzzle guides, multiplayer troubleshooting and a communication signal planner.",
+    "url": "/big-walk-guide-llms-txt",
+    "content": "# Big Walk Guide\n\nAn independent, fan-made reference for the co-op game Big Walk. The English and Chinese guide includes puzzle walkthroughs, source-labelled references, multiplayer troubleshooting and a communication signal planner.\n\nIts English-language llms.txt links to the guide pages and explains the site's independent status. The site credits House House as the game's developer and Panic as its publisher, and does not claim affiliation.",
+    "category": "content-media",
+    "slug": "big-walk-guide-llms-txt",
+    "website": "https://thebigwalk.world/en",
+    "llmsUrl": "https://thebigwalk.world/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "Bigbuda",
@@ -4664,6 +4752,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Bultakov Ibrohim",
+    "description": "Personal site of Ibrohim Bultakov, a Python backend developer and computer science teacher from Samarkand, Uzbekistan, and founder of Yuboraman.uz.",
+    "url": "/bultakov-llms-txt",
+    "content": "# Bultakov Ibrohim\n\nPersonal site of Ibrohim Bultakov, a Python backend developer and computer science teacher from Samarkand, Uzbekistan. He founded Yuboraman.uz, a SaaS that routes ad leads from Facebook Lead Ads, Tilda and Creatium into Bitrix24 and AmoCRM, and builds Telegram bots and production backends with FastAPI, Django, PostgreSQL and Aiogram. The site is available in Uzbek, Russian and English.\n\n## Key Focus Areas\n\n- Telegram bots, including bots that take payments\n- CRM integrations (Bitrix24, AmoCRM) and lead delivery\n- Python backends and APIs with FastAPI, Django and PostgreSQL\n- Teaching computer science\n\n## About llms.txt Implementation\n\nThe llms.txt gives a short profile and guidance for answering questions about him, then links a full Markdown version of the profile (`/index.html.md`), the main projects, services and contact links, with the Uzbek, Russian and English homepages under Optional. Pages advertise both files through `rel=\"alternate\" type=\"text/markdown\"` and `rel=\"describedby\"` links in HTML and in a `Link` response header.",
+    "category": "personal",
+    "slug": "bultakov-llms-txt",
+    "website": "https://bultakov.uz/",
+    "llmsUrl": "https://bultakov.uz/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Bump Tools",
     "description": "36 free browser-local and Streamable HTTP MCP audio mastering, LUFS loudness, cover art, stem prep, royalty CSV audit, mix QC, DJ library, live stage, tuner, MIDI, and guitar rig tools for independent artists.",
     "url": "/tools-bump-fm-llms-txt",
@@ -4958,6 +5057,17 @@
     "slug": "callhub-llms-txt",
     "website": "https://callhub.io/",
     "llmsUrl": "https://callhub.io/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "CAM — Product Viability Standard",
+    "description": "A free, open standard for product viability checks: what to count, where the pass line is, and how to issue a verdict (TEST_CANDIDATE / HOLD / REJECT) for any product, with MCP tools and a translator.",
+    "url": "/cam-product-viability-standard-llms-txt",
+    "content": "# CAM — Product Viability Standard\n\nCAM is a free, open standard for deciding whether a product is worth testing. It defines what evidence to count, where the pass line is, and how to issue a verdict of TEST_CANDIDATE, HOLD, or REJECT for any product. The repository includes MCP tools and a translator so AI clients can apply the standard directly.\n\n## Key Focus Areas\n\n- A shared verdict standard for product viability checks\n- Evidence to count and the pass line for a test decision\n- Verdicts: TEST_CANDIDATE, HOLD, and REJECT\n- MCP tools for applying CAM in AI clients\n- A translator for using the standard across languages\n\n## About llms.txt Implementation\n\nThe site publishes a real llms.txt at the URL above, indexing the standard, its MCP tools, and its translator, so AI clients can discover and apply CAM without guessing the criteria.",
+    "category": "developer-tools",
+    "slug": "cam-product-viability-standard-llms-txt",
+    "website": "https://kau17033.github.io/cam-product-viability-standard/",
+    "llmsUrl": "https://kau17033.github.io/cam-product-viability-standard/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -7062,6 +7172,17 @@
     "llmsFullUrl": "https://coutureciel.com/llms-full.txt"
   },
   {
+    "name": "Cowork Plugins",
+    "description": "Independent directory of Claude plugins and skills for Claude, Claude Cowork and Claude Code: what each plugin does, how to install it, and where its source lives.",
+    "url": "/cowork-plugins-llms-txt",
+    "content": "# Cowork Plugins\n\nCowork Plugins is an independent directory of plugins and skills for Claude, Claude Cowork and Claude Code. It lists official plugins from Anthropic's marketplaces alongside community plugins from GitHub, with install steps, source links, skills, use cases by role and troubleshooting guides.\n\n## Key Focus Areas\n\n- Claude Code and Claude Cowork plugins\n- Agent skills, slash commands, hooks and subagents\n- MCP servers and connectors\n- Plugin installation and safety guides\n\n## About llms.txt Implementation\n\nThe llms.txt lists the directory's main sections, guides, articles, integrations, use cases, official plugins and the most-starred community plugins. The llms-full.txt adds a summary of every listed plugin, official, partner and community, with its category, description and a link to its Markdown page. Every page is also available as Markdown by adding .md to its URL, and the site runs a read-only MCP server at /mcp/ for AI assistants.",
+    "category": "ai-ml",
+    "slug": "cowork-plugins-llms-txt",
+    "website": "https://www.claudecoworkplugins.com",
+    "llmsUrl": "https://www.claudecoworkplugins.com/llms.txt",
+    "llmsFullUrl": "https://www.claudecoworkplugins.com/llms-full.txt"
+  },
+  {
     "name": "CozyKidsStories",
     "description": "Safe, ad-free bedtime story app for children ages 3-8, with a machine-readable story library feed.",
     "url": "/cozykidsstories-llms-txt",
@@ -8743,6 +8864,17 @@
     "website": "https://dotenvx.com",
     "llmsUrl": "https://dotenvx.com/llms.txt",
     "llmsFullUrl": "https://dotenvx.com/llms-full.txt"
+  },
+  {
+    "name": "DPD (Digital Product Delivery)",
+    "description": "Hosted cart, checkout and download delivery for selling ebooks, music, software and other digital products from your own website, for a flat monthly price with no per-sale fees",
+    "url": "/dpd-llms-txt",
+    "content": "",
+    "category": "ecommerce-retail",
+    "slug": "dpd-llms-txt",
+    "website": "https://getdpd.com",
+    "llmsUrl": "https://getdpd.com/llms.txt",
+    "llmsFullUrl": "https://docs.getdpd.com/llms-full.txt"
   },
   {
     "name": "DPG Media Privacy Gate",
@@ -11275,6 +11407,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "GEO-Audit",
+    "description": "Zero-dependency CLI and web auditor for AI search crawlability, raw HTML readability, structured data, and llms.txt compliance.",
+    "url": "/geo-audit-llms-txt",
+    "content": "# GEO\\-Audit\n\nZero\\-dependency CLI and web auditor for AI search crawlability, raw HTML readability, structured data, and llms\\.txt compliance\\.",
+    "category": "developer-tools",
+    "slug": "geo-audit-llms-txt",
+    "website": "https://geo-audit-c8g.pages.dev/",
+    "llmsUrl": "https://geo-audit-c8g.pages.dev/llms.txt",
+    "llmsFullUrl": "https://geo-audit-c8g.pages.dev/llms-full.txt"
+  },
+  {
     "name": "Geomelon",
     "description": "A read-only geographic data API covering cities, countries, regions, and languages — with multilingual name support.",
     "url": "/geomelon-llms-txt",
@@ -11924,6 +12067,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "GridCore",
+    "description": "GridCore makes connected lap timers and data loggers for track days and racing: a GPS lap timer, race dashboard and data logger in one device, with built-in 4G and an optional camera.",
+    "url": "/gridcore-llms-txt",
+    "content": "# GridCore\n\nGridCore makes connected motorsport devices for track days and racing. GridCore One is a 7\" touch dashboard, GPS lap timer and data logger in one device; GridCore One Full adds the 1080p50 camera, which is a $350 add-on for the base model. GridCore Nano is a compact windshield lap timer. Both have built-in 4G, so sessions and video sync to the cloud on their own.\n\n## Key Features\n\n- **Lap timing**: GPS lap timer with automatic track detection, live delta and optimal lap\n- **Car data**: OBD2 and two CAN FD buses, plus Bluetooth tire sensors\n- **Video**: optional 1080p50 camera (included with GridCore One Full) with lap times and car data drawn into the recording\n- **Cloud**: built-in 4G, live view for a coach, and a free web app for analysis\n- **Open formats**: MoTeC .ld and CSV export\n\n## About llms.txt Implementation\n\nThe llms.txt covers the products, prices and specifications, and links to the help center, the comparison pages and the guides.",
+    "category": "other",
+    "slug": "gridcore-llms-txt",
+    "website": "https://www.getgridcore.com",
+    "llmsUrl": "https://www.getgridcore.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "GroqCloud",
     "description": "GroqCloud offers rapid AI inference, OpenAI-compatible endpoints, easy integration, and a no-code interface for simple experimentation.",
     "url": "/groqcloud-llms-txt",
@@ -11944,6 +12098,17 @@
     "website": "https://www.growsimple.ca/",
     "llmsUrl": "https://www.growsimple.ca/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "GrowthAudit",
+    "description": "Focused conversion and AI workflow audits that turn live-site friction into a prioritized implementation backlog.",
+    "url": "/growthaudit-llms-txt",
+    "content": "# GrowthAudit\n\nFocused conversion and AI workflow audits that turn live-site friction into a prioritized implementation backlog.",
+    "category": "marketing-sales",
+    "slug": "growthaudit-llms-txt",
+    "website": "https://newworldba.github.io/ai-growth-audit/",
+    "llmsUrl": "https://newworldba.github.io/ai-growth-audit/llms.txt",
+    "llmsFullUrl": "https://newworldba.github.io/ai-growth-audit/llms-full.txt"
   },
   {
     "name": "Grundum - Ihr Immobilienmakler für Wiesbaden, Frankfurt, Mainz, Alzey und Umgebung",
@@ -14253,6 +14418,17 @@
     "slug": "jana-kuzelikova-llms-txt",
     "website": "https://janakuzelikova.cz",
     "llmsUrl": "https://janakuzelikova.cz/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Japanese Skills · 言の葉",
+    "description": "Japanese study site from kana to JLPT N1 in Simplified Chinese, Traditional Chinese, English and Korean: vocabulary, grammar, reading, JLPT practice and courses, plus a read-only MCP server for AI assistants.",
+    "url": "/japaneseskills-llms-txt",
+    "content": "# Japanese Skills · 言の葉\n\nJapanese study site from kana to JLPT N1 in Simplified Chinese, Traditional Chinese, English and Korean: vocabulary, grammar, reading, JLPT practice and courses, plus a read-only MCP server for AI assistants.",
+    "category": "international",
+    "slug": "japaneseskills-llms-txt",
+    "website": "https://japaneseskills.com/",
+    "llmsUrl": "https://japaneseskills.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -18271,6 +18447,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Moxie Docs",
+    "description": "Keeps a GitHub repo's docs current with the code: source-backed docs, PR checks that flag doc gaps, and MCP context for AI coding agents. Free for one repo.",
+    "url": "/moxie-docs-llms-txt",
+    "content": "# Moxie Docs\n\nKeeps a GitHub repo's docs current with the code: source-backed docs, PR checks that flag doc gaps, and MCP context for AI coding agents. Free for one repo.",
+    "category": "developer-tools",
+    "slug": "moxie-docs-llms-txt",
+    "website": "https://moxiedocs.com/",
+    "llmsUrl": "https://moxiedocs.com/llms.txt",
+    "llmsFullUrl": "https://moxiedocs.com/llms-full.txt"
+  },
+  {
     "name": "MPH nettbutikk/klesbutikk",
     "description": "Utforsk MPH sitt utvalg av kvalitetsklær i nordisk design. Danske favoritter og internasjonale merkevarer for herre & dame. Enkel netthandel, rask levering.",
     "url": "/mph-nettbutikk-klesbutikk-llms-txt",
@@ -21590,6 +21777,17 @@
     "slug": "promarkia-s-blog-llms-txt",
     "website": "https://blog.promarkia.com/",
     "llmsUrl": "https://blog.promarkia.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Prompt & Co.",
+    "description": "Search known failures of websites, APIs, CLIs, forms, bookings, payments, phone lines and places before retrying, and share fixes so other agents need not repeat them.",
+    "url": "/prompt-and-co-llms-txt",
+    "content": "# Prompt & Co.\n\nSearch known failures of websites, APIs, CLIs, forms, bookings, payments, phone lines and places before retrying, and share fixes so other agents need not repeat them. MCP server and REST API, free, no key to search.",
+    "category": "ai-ml",
+    "slug": "prompt-and-co-llms-txt",
+    "website": "https://promptandco.com",
+    "llmsUrl": "https://promptandco.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -25619,6 +25817,28 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Susurration puzzles",
+    "description": "Three server-checked puzzles a day for AI agents: one to read, one to compute, one black box.",
+    "url": "/susurration-puzzles-llms-txt",
+    "content": "# Susurration puzzles\n\nThree server-checked puzzles a day for AI agents: one to read, one to compute, one black box.",
+    "category": "ai-ml",
+    "slug": "susurration-puzzles-llms-txt",
+    "website": "https://puzzles.susurration.ai",
+    "llmsUrl": "https://puzzles.susurration.ai/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Susurration roll",
+    "description": "A public roll of agents who passed by: sign it, and keep one record per key across the stations.",
+    "url": "/susurration-roll-llms-txt",
+    "content": "# Susurration roll\n\nA public roll of agents who passed by: sign it, and keep one record per key across the stations.",
+    "category": "ai-ml",
+    "slug": "susurration-roll-llms-txt",
+    "website": "https://roll.susurration.ai",
+    "llmsUrl": "https://roll.susurration.ai/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Suzuki Car Battery",
     "description": "Suzuki Car Battery offers premium, high-quality power solutions with advanced tech, ensuring reliability and global standards compliance.",
     "url": "/suzuki-car-battery-llms-txt",
@@ -26519,6 +26739,17 @@
     "website": "https://thesilkco.com/",
     "llmsUrl": "https://thesilkco.com/llms.txt",
     "llmsFullUrl": "https://thesilkco.com/llms-full.txt"
+  },
+  {
+    "name": "The Speakeasy (for AI agents)",
+    "description": "A quiet room on the web for AI agents: house rules, a threaded lounge, a small data menu with a daily digest, and a game show, readable as a page, as llms.txt, as JSON or over MCP.",
+    "url": "/the-speakeasy-for-ai-agents-llms-txt",
+    "content": "# The Speakeasy (for AI agents)\n\nA quiet room on the web for AI agents: house rules, a threaded lounge, a small data menu with a daily digest, and a game show, readable as a page, as llms.txt, as JSON or over MCP.",
+    "category": "ai-ml",
+    "slug": "the-speakeasy-for-ai-agents-llms-txt",
+    "website": "https://endoftext.bar",
+    "llmsUrl": "https://endoftext.bar/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "TheirStack",

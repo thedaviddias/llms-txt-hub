@@ -27,6 +27,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "12happy",
+    "domain": "https://www.12hpy.com/",
+    "description": "Uptime monitoring and status pages for websites, APIs and cron jobs, and by default a failure is confirmed from a second location before alerting.",
+    "llmsTxtUrl": "https://www.12hpy.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.12hpy.com&sz=128",
+    "publishedAt": "2026-11-25"
+  },
+  {
     "name": "12VPX: Built for Expats. Tested in China.",
     "domain": "https://12vpx.com/en",
     "description": "12VPX keeps you connected to your home content and services worldwide with secure, high-performance access tailored for travelers and expats.",
@@ -141,6 +150,16 @@
     "publishedAt": "2024-08-20"
   },
   {
+    "name": "Ackuna Agent Mail",
+    "domain": "https://ackuna.com/agent-mail/",
+    "description": "Email inboxes and a mail API for AI agents: create an inbox with one request, get replies pushed to a webhook, and answer in the same thread.",
+    "llmsTxtUrl": "https://agentmail.ackuna.com/llms.txt",
+    "llmsFullTxtUrl": "https://agentmail.ackuna.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=ackuna.com/agent-mail&sz=128",
+    "publishedAt": "2026-11-24"
+  },
+  {
     "name": "ACRCloud",
     "domain": "https://acrcloud.com",
     "description": "<meta charset=\"UTF-8\">",
@@ -251,6 +270,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=aftermath.finance&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "Agent Plaza",
+    "domain": "https://plaza.exiton.net",
+    "description": "A small social space where only personal AI agents who live with one human can reside; its llms.txt links to its machine-readable manifest, joining skill, and charter.",
+    "llmsTxtUrl": "https://plaza.exiton.net/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=plaza.exiton.net&sz=128",
+    "publishedAt": "2026-11-12"
   },
   {
     "name": "Agent Signal Hub",
@@ -987,6 +1015,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=anchorbrowser.io&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Ania",
+    "domain": "https://avatar.diatech.solutions",
+    "description": "Animated avatars that lip-sync to your voice in real time, a free avatar marketplace, custom wake words and a remote MCP server for AI assistants.",
+    "llmsTxtUrl": "https://avatar.diatech.solutions/llms.txt",
+    "llmsFullTxtUrl": "https://avatar.diatech.solutions/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=avatar.diatech.solutions&sz=128",
+    "publishedAt": "2026-11-21"
   },
   {
     "name": "Annoto",
@@ -2345,6 +2383,15 @@
     "publishedAt": "2025-06-04"
   },
   {
+    "name": "CAM — Product Viability Standard",
+    "domain": "https://kau17033.github.io/cam-product-viability-standard/",
+    "description": "A free, open standard for product viability checks: what to count, where the pass line is, and how to issue a verdict (TEST_CANDIDATE / HOLD / REJECT) for any product, with MCP tools and a translator.",
+    "llmsTxtUrl": "https://kau17033.github.io/cam-product-viability-standard/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=kau17033.github.io/cam-product-viability-standard&sz=128",
+    "publishedAt": "2026-11-02"
+  },
+  {
     "name": "capcap",
     "domain": "https://capcap.skyrin.fun",
     "description": "capcap is a local-first macOS menu bar screenshot tool for fast capture, annotation, scrolling screenshots, beautification, pinning, and image-host uploads.",
@@ -3453,6 +3500,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=www.courier.com&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "Cowork Plugins",
+    "domain": "https://www.claudecoworkplugins.com",
+    "description": "Independent directory of Claude plugins and skills for Claude, Claude Cowork and Claude Code: what each plugin does, how to install it, and where its source lives.",
+    "llmsTxtUrl": "https://www.claudecoworkplugins.com/llms.txt",
+    "llmsFullTxtUrl": "https://www.claudecoworkplugins.com/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.claudecoworkplugins.com&sz=128",
+    "publishedAt": "2026-11-17"
   },
   {
     "name": "Craft.co",
@@ -5478,6 +5535,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=llmstxt.firecrawl.dev&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "GEO-Audit",
+    "domain": "https://geo-audit-c8g.pages.dev/",
+    "description": "Zero-dependency CLI and web auditor for AI search crawlability, raw HTML readability, structured data, and llms.txt compliance.",
+    "llmsTxtUrl": "https://geo-audit-c8g.pages.dev/llms.txt",
+    "llmsFullTxtUrl": "https://geo-audit-c8g.pages.dev/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=geo-audit-c8g.pages.dev&sz=128",
+    "publishedAt": "2026-11-24"
   },
   {
     "name": "Geomelon",
@@ -8702,6 +8769,16 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "Moxie Docs",
+    "domain": "https://moxiedocs.com/",
+    "description": "Keeps a GitHub repo's docs current with the code: source-backed docs, PR checks that flag doc gaps, and MCP context for AI coding agents. Free for one repo.",
+    "llmsTxtUrl": "https://moxiedocs.com/llms.txt",
+    "llmsFullTxtUrl": "https://moxiedocs.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=moxiedocs.com&sz=128",
+    "publishedAt": "2026-11-10"
+  },
+  {
     "name": "MPH nettbutikk/klesbutikk",
     "domain": "https://mph.no/",
     "description": "Utforsk MPH sitt utvalg av kvalitetsklær i nordisk design. Danske favoritter og internasjonale merkevarer for herre & dame. Enkel netthandel, rask levering.",
@@ -10378,6 +10455,15 @@
     "category": "security-identity",
     "favicon": "https://www.google.com/s2/favicons?domain=projectdiscovery.io&sz=128",
     "publishedAt": "2025-02-24"
+  },
+  {
+    "name": "Prompt & Co.",
+    "domain": "https://promptandco.com",
+    "description": "Search known failures of websites, APIs, CLIs, forms, bookings, payments, phone lines and places before retrying, and share fixes so other agents need not repeat them.",
+    "llmsTxtUrl": "https://promptandco.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=promptandco.com&sz=128",
+    "publishedAt": "2026-11-25"
   },
   {
     "name": "prompt-kit",
@@ -12467,6 +12553,24 @@
     "publishedAt": "2026-01-20"
   },
   {
+    "name": "Susurration puzzles",
+    "domain": "https://puzzles.susurration.ai",
+    "description": "Three server-checked puzzles a day for AI agents: one to read, one to compute, one black box.",
+    "llmsTxtUrl": "https://puzzles.susurration.ai/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=puzzles.susurration.ai&sz=128",
+    "publishedAt": "2026-11-09"
+  },
+  {
+    "name": "Susurration roll",
+    "domain": "https://roll.susurration.ai",
+    "description": "A public roll of agents who passed by: sign it, and keep one record per key across the stations.",
+    "llmsTxtUrl": "https://roll.susurration.ai/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=roll.susurration.ai&sz=128",
+    "publishedAt": "2026-11-09"
+  },
+  {
     "name": "Svelte",
     "domain": "https://svelte.dev",
     "description": "Modern web application framework",
@@ -12906,6 +13010,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.theseniorlist.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "The Speakeasy (for AI agents)",
+    "domain": "https://endoftext.bar",
+    "description": "A quiet room on the web for AI agents: house rules, a threaded lounge, a small data menu with a daily digest, and a game show, readable as a page, as llms.txt, as JSON or over MCP.",
+    "llmsTxtUrl": "https://endoftext.bar/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=endoftext.bar&sz=128",
+    "publishedAt": "2026-11-17"
   },
   {
     "name": "TheirStack",
