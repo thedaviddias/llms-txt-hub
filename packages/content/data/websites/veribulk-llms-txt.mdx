@@ -1,0 +1,29 @@
+---
+name: 'VeriBulk'
+description: 'Bulk email verification with a REST API and MCP server. Checks syntax, domain, MX, disposable and role addresses and the mailbox without sending email. 200 free credits, packs from $5 for 20,000 checks.'
+website: 'https://veribulk.com/'
+llmsUrl: 'https://veribulk.com/llms.txt'
+llmsFullUrl: 'https://veribulk.com/llms-full.txt'
+category: 'marketing-sales'
+publishedAt: '2026-12-26'
+---
+
+# VeriBulk
+
+Bulk email verification with a REST API and MCP server. Checks syntax, domain, MX, disposable and role addresses and the mailbox without sending email. 200 free credits, packs from $5 for 20,000 checks.
+
+## What VeriBulk is
+
+VeriBulk verifies email lists before sending. Each address gets a status (valid, invalid, catch_all, disposable, unknown), role and free provider flags and a 0 to 100 score. Corporate Microsoft 365 and Yahoo addresses get extended checks, and catch-all domains are reported as their own segment. Lists can be uploaded as CSV, TSV, TXT or XLSX with up to 3,000,000 unique addresses.
+
+Free: 200 credits on signup, no card. Paid: one-time credit packs from $5 for 20,000 checks, no subscription, credits do not expire. Unknown results are refunded as credits. Uploaded lists are deleted after 30 days.
+
+## Developer access
+
+- **REST API**: `POST /v1/verify`, `POST /v1/bulk`, `GET /v1/bulk/{id}` with Bearer keys, 10 requests per second per key, signed `bulk.completed` webhook
+- **MCP server**: `https://veribulk.com/mcp` (Streamable HTTP) with tools for single and list verification, results and account; agents can sign up with an emailed code
+- **Benchmark**: accuracy results by category at `https://veribulk.com/benchmark/email-verification-accuracy-2026/`
+
+## About the llms.txt
+
+VeriBulk publishes `https://veribulk.com/llms.txt` with pricing, result statuses, API limits and data handling, and `https://veribulk.com/llms-full.txt` with the full text.
