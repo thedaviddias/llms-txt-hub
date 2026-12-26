@@ -1234,6 +1234,16 @@
     "publishedAt": "2025-02-24"
   },
   {
+    "name": "Answergrove by KSJ",
+    "domain": "https://ksj.lv/en/answergrove/",
+    "description": "Private AI assistant for Microsoft 365 that answers from your own SharePoint documents and lists. Every answer names the document, page and SharePoint version, and SharePoint permissions are checked first.",
+    "llmsTxtUrl": "https://ksj.lv/llms.txt",
+    "llmsFullTxtUrl": "https://ksj.lv/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=ksj.lv/en/answergrove&sz=128",
+    "publishedAt": "2026-11-02"
+  },
+  {
     "name": "AnswerLens",
     "domain": "https://app.sfdj.net/",
     "description": "AnswerLens audits the public evidence layer of B2B SaaS websites across pricing, docs, proof, comparison pages, buyer questions, freshness, and llms.txt.",
@@ -1464,6 +1474,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=arcade.software&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "Arcaeon",
+    "domain": "https://arcaeon.io",
+    "description": "A desktop app that watches the folder where an AI keeps its memory and says when something changed that you did not OK, with an optional witness service that keeps a receipt outside your computer.",
+    "llmsTxtUrl": "https://arcaeon.io/llms.txt",
+    "llmsFullTxtUrl": "https://arcaeon.io/llms-full.txt",
+    "category": "security-identity",
+    "favicon": "https://www.google.com/s2/favicons?domain=arcaeon.io&sz=128",
+    "publishedAt": "2026-08-14"
   },
   {
     "name": "Argil AI",
@@ -2551,6 +2571,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=browsee.io&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "BrowserPod",
+    "domain": "https://browserpod.io/",
+    "description": "BrowserPod is a microVM that runs a lightweight Linux sandbox in browser via WebAssembly.",
+    "llmsTxtUrl": "https://browserpod.io/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=browserpod.io&sz=128",
+    "publishedAt": "2026-12-04"
   },
   {
     "name": "BrowserWars",
@@ -5475,6 +5504,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "FabulAnna",
+    "domain": "https://fabulanna.com",
+    "description": "Families invent an illustrated story together: the child tells it aloud, a grown-up writes it down",
+    "llmsTxtUrl": "https://fabulanna.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=fabulanna.com&sz=128",
+    "publishedAt": "2026-11-24"
+  },
+  {
     "name": "Facets",
     "domain": "https://www.facets.cloud",
     "description": "Streamline your entire Software Development Life Cycle (SDLC) with a single, auto-generated IaC configuration for consistent, fast, and error-free deployments.",
@@ -5917,6 +5955,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=freetranscriptgenerator.pages.dev&sz=128",
     "publishedAt": "2026-12-19"
+  },
+  {
+    "name": "FreeNormalMapGenerator",
+    "domain": "https://freenormalmapgenerator.com/",
+    "description": "Free normal map generator online: create OpenGL and DirectX normal maps, height, AO, roughness, and seamless 4K PBR textures in WebGL with zero uploads.",
+    "llmsTxtUrl": "https://freenormalmapgenerator.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=freenormalmapgenerator.com&sz=128",
+    "publishedAt": "2026-12-22"
   },
   {
     "name": "French Rêve",
@@ -9315,6 +9362,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=md2pdf.studio&sz=128",
     "publishedAt": "2026-04-17"
+  },
+  {
+    "name": "MartLLM",
+    "domain": "https://martllm.com/docs",
+    "description": "One API key for video, image, music, speech, 3D and text models, with an MCP server for AI assistants and agents.",
+    "llmsTxtUrl": "https://martllm.com/llms.txt",
+    "llmsFullTxtUrl": "https://martllm.com/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=martllm.com/docs&sz=128",
+    "publishedAt": "2026-12-26"
   },
   {
     "name": "MASI Longevity Science",
@@ -14604,6 +14661,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=www.tidio.com&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "TierLedge",
+    "domain": "https://tierledge.com/",
+    "description": "Compare the monthly cost of hosting, databases, auth, email and LLM APIs, see where free tiers end, and check startup credits. Free, no account.",
+    "llmsTxtUrl": "https://tierledge.com/llms.txt",
+    "llmsFullTxtUrl": "https://tierledge.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=tierledge.com&sz=128",
+    "publishedAt": "2026-12-25"
   },
   {
     "name": "Timepilot",

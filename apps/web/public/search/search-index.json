@@ -2101,6 +2101,17 @@
     "llmsFullUrl": "https://docs.aws.amazon.com/llms-full.txt"
   },
   {
+    "name": "Amberfarm Archaeological Field Archive",
+    "description": "A public archaeological field archive with catalogued folios and a stratigraphic borehole descent.",
+    "url": "/amberfarm-archaeological-field-archive-llms-txt",
+    "content": "# Amberfarm Archaeological Field Archive\n\nA public archaeological field archive with catalogued folios and a stratigraphic borehole descent. Records are kept as found.",
+    "category": "other",
+    "slug": "amberfarm-archaeological-field-archive-llms-txt",
+    "website": "https://archive.amb.farm",
+    "llmsUrl": "https://archive.amb.farm/llms.txt",
+    "llmsFullUrl": "https://archive.amb.farm/llms-full.txt"
+  },
+  {
     "name": "Ambizur Webdesign Zürich",
     "description": "Highend Webdesign aus Zürich mit Webflow, zuverlässig wie ein schweizer Taschenmesser. Moderne, responsive Webseiten für Ihr Unternehmen. Jetzt kostenloses Erstgespräch vereinbaren!",
     "url": "/ambizur-webdesign-zurich-llms-txt",
@@ -2330,6 +2341,17 @@
     "website": "https://answer.ai",
     "llmsUrl": "https://www.answer.ai/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "Answergrove by KSJ",
+    "description": "Private AI assistant for Microsoft 365 that answers from your own SharePoint documents and lists. Every answer names the document, page and SharePoint version, and SharePoint permissions are checked first.",
+    "url": "/answergrove-by-ksj-llms-txt",
+    "content": "# Answergrove by KSJ\n\nAnswergrove is a private AI assistant that answers a team's questions from its own SharePoint documents and lists. Every answer names the document, the page and the SharePoint version it came from, and people only get answers from content they are allowed to open.\n\n## Key Focus Areas\n\n- **Answers with a source**: document, page and SharePoint version in every answer, so anyone can check it.\n- **Permissions first**: SharePoint permissions are checked before anything is shown.\n- **Alongside Microsoft Copilot**: gives every employee, with or without a Copilot licence, answers from the documents they cannot afford to get wrong.\n- **EU data**: built and delivered by SIA KSJ, Latvia (EU); language models run in the Azure OpenAI EU Data Zone.\n\n## About llms.txt Implementation\n\nksj.lv publishes its llms.txt at /llms.txt and the full context at /llms-full.txt (Latvian original), with the product description, the pilot terms and links to the main pages and articles. English versions are at /llms-en.txt and /llms-full-en.txt.",
+    "category": "ai-ml",
+    "slug": "answergrove-by-ksj-llms-txt",
+    "website": "https://ksj.lv/en/answergrove/",
+    "llmsUrl": "https://ksj.lv/llms.txt",
+    "llmsFullUrl": "https://ksj.lv/llms-full.txt"
   },
   {
     "name": "AnswerLens",
@@ -2737,6 +2759,17 @@
     "website": "https://www.arcadeon.de/",
     "llmsUrl": "https://www.arcadeon.de/llms.txt",
     "llmsFullUrl": "https://www.arcadeon.de/llms-full.txt"
+  },
+  {
+    "name": "Arcaeon",
+    "description": "A desktop app that watches the folder where an AI keeps its memory and says when something changed that you did not OK, with an optional witness service that keeps a receipt outside your computer.",
+    "url": "/arcaeon-llms-txt",
+    "content": "# Arcaeon\n\nArcaeon is a quiet guard for an AI's memory. The free desktop app for Windows watches one memory folder: green when every file matches its last seal or your OK, red when something changed that you did not OK, amber when it could not check. It tells you; it does not undo anything. For agents there is a local MCP server with eight tools that keeps notes in a sealed store the person owns.\n\nThe witness service is optional. A pin leaves a receipt with it, so a later change to the record can be shown even if the whole folder was rewritten. Neither one proves that what the notes say is true, and the site says so beside the features.",
+    "category": "security-identity",
+    "slug": "arcaeon-llms-txt",
+    "website": "https://arcaeon.io",
+    "llmsUrl": "https://arcaeon.io/llms.txt",
+    "llmsFullUrl": "https://arcaeon.io/llms-full.txt"
   },
   {
     "name": "ArcSolar",
@@ -3892,6 +3925,17 @@
     "website": "https://bankbridge.money",
     "llmsUrl": "https://bankbridge.money/llms.txt",
     "llmsFullUrl": "https://bankbridge.money/llms-full.txt"
+  },
+  {
+    "name": "BannerSplitter",
+    "description": "Free standard TikTok banners in your browser, plus a one-time 9.90 USD Pro tier for batches and custom sizes.",
+    "url": "/bannersplitter-llms-txt",
+    "content": "# BannerSplitter\n\nFree standard TikTok banners in your browser, plus a one\\-time 9\\.90 USD Pro tier for batches and custom sizes\\.",
+    "category": "content-media",
+    "slug": "bannersplitter-llms-txt",
+    "website": "https://bannersplitter.com/",
+    "llmsUrl": "https://bannersplitter.com/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "Bareconnect",
@@ -5214,6 +5258,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "BrowserPod",
+    "description": "BrowserPod is a microVM that runs a lightweight Linux sandbox in browser via WebAssembly.",
+    "url": "/browserpod-llms-txt",
+    "content": "# BrowserPod\n\nBrowserPod is a microVM that runs a lightweight Linux sandbox in browser via WebAssembly\\.",
+    "category": "developer-tools",
+    "slug": "browserpod-llms-txt",
+    "website": "https://browserpod.io/",
+    "llmsUrl": "https://browserpod.io/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "BrowserWars",
     "description": "Benchmark results for browser agents and cloud browser infrastructure across six hosts",
     "url": "/browserwars-llms-txt",
@@ -6312,6 +6367,17 @@
     "website": "https://chartbeat.com",
     "llmsUrl": "https://docs.chartbeat.com/cbp/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "ChartPatch",
+    "description": "Use this AI infographic generator to turn notes into one PNG. Check every number against your notes before you share it.",
+    "url": "/chartpatch-llms-txt",
+    "content": "# ChartPatch\n\nUse this AI infographic generator to turn notes into one PNG\\. Check every number against your notes before you share it\\.",
+    "category": "content-media",
+    "slug": "chartpatch-llms-txt",
+    "website": "https://chartpatch.com/",
+    "llmsUrl": "https://chartpatch.com/llms.txt",
+    "llmsFullUrl": "https://chartpatch.com/llms-full.txt"
   },
   {
     "name": "Chat API and SDKs to build the best real-time messaging experiences",
@@ -9647,6 +9713,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Dirtstart",
+    "description": "Dirtstart emails jobsite service companies the new construction sites in their states every morning: the job contact's name, email and phone, acres, address and planned start date.",
+    "url": "/dirtstart-llms-txt",
+    "content": "# Dirtstart\n\nDirtstart emails jobsite service companies the new construction sites in their states every morning: the job contact's name, email and phone, acres, address and planned start date.",
+    "category": "other",
+    "slug": "dirtstart-llms-txt",
+    "website": "https://dirtstart.com",
+    "llmsUrl": "https://dirtstart.com/llms.txt",
+    "llmsFullUrl": "https://dirtstart.com/llms-full.txt"
+  },
+  {
     "name": "Disabled World",
     "description": "Disability news, Social Security updates, health research, and accessibility resources for Americans with disabilities.",
     "url": "/disabled-world-llms-txt",
@@ -11231,6 +11308,17 @@
     "llmsFullUrl": "https://developer.fabric.inc/llms-full.txt"
   },
   {
+    "name": "FabulAnna",
+    "description": "Families invent an illustrated story together: the child tells it aloud, a grown-up writes it down",
+    "url": "/fabulanna-llms-txt",
+    "content": "# FabulAnna\n\nFabulAnna is a web app where a child aged 3 to 12 invents a story aloud with a grown-up next to them. The child picks what happens on each page, their favourite soft toy becomes the main character and their own drawings turn into the illustrations. In about half an hour the family has an illustrated story or comic, which can also be ordered as a printed book. The first story is free. Available in Spanish and Catalan.\n\n## Key Focus Areas\n\n- Storytelling with children aged 3 to 12\n- Children's own drawings as book illustrations\n- Printed picture books and comics\n- Dialogic reading for families\n\n## About llms.txt Implementation\n\nFabulAnna's llms.txt is written in Spanish. It summarises what the product is, lists current prices, and links every public page with a one-line description: how it works, the example stories, the guides for parents on inventing a story or a comic by hand, safety and privacy.",
+    "category": "ai-ml",
+    "slug": "fabulanna-llms-txt",
+    "website": "https://fabulanna.com",
+    "llmsUrl": "https://fabulanna.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Facets",
     "description": "Streamline your entire Software Development Life Cycle (SDLC) with a single, auto-generated IaC configuration for consistent, fast, and error-free deployments.",
     "url": "/facets-llms-txt",
@@ -12298,6 +12386,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "FreeNormalMapGenerator",
+    "description": "Free normal map generator online: create OpenGL and DirectX normal maps, height, AO, roughness, and seamless 4K PBR textures in WebGL with zero uploads.",
+    "url": "/freenormalmapgenerator-llms-txt",
+    "content": "# FreeNormalMapGenerator\n\nFree normal map generator online: create OpenGL and DirectX normal maps, height, AO, roughness, and seamless 4K PBR textures in WebGL with zero uploads\\.",
+    "category": "developer-tools",
+    "slug": "freenormalmapgenerator-llms-txt",
+    "website": "https://freenormalmapgenerator.com/",
+    "llmsUrl": "https://freenormalmapgenerator.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "French Rêve",
     "description": "Seeking Native French Tutors in Sydney for Private French Lessons, Academic French Tuition or French Conversation Classes? Learn French Online with French Rêve !",
     "url": "/french-r-and-ecirc-ve-llms-txt",
@@ -12812,6 +12911,17 @@
     "slug": "geosuite-llms-txt",
     "website": "https://trygeosuite.it",
     "llmsUrl": "https://trygeosuite.it/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Geoxylia",
+    "description": "Free SEO and AI search tools: robots.txt checker for AI crawlers, crawler IP checker, robots.txt generator, llms.txt validator and generator. No sign-up.",
+    "url": "/geoxylia-llms-txt",
+    "content": "# Geoxylia\n\nFree SEO and AI search tools: robots.txt checker for AI crawlers, crawler IP checker, robots.txt generator, llms.txt validator and generator. No sign-up.",
+    "category": "marketing-sales",
+    "slug": "geoxylia-llms-txt",
+    "website": "https://www.geoxylia.com/",
+    "llmsUrl": "https://www.geoxylia.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -19426,6 +19536,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "MartLLM",
+    "description": "One API key for video, image, music, speech, 3D and text models, with an MCP server for AI assistants and agents.",
+    "url": "/martllm-llms-txt",
+    "content": "# MartLLM\n\nMartLLM is one OpenAI- and Anthropic-compatible API key for video, image, music, speech, 3D and text models, paid from a prepaid balance.\n\n## Key Focus Areas\n\n- **Media generation API**: Text-to-video, image-to-video, image generation and editing, music, speech and 3D through one base URL (`https://api.martllm.com/v1`).\n- **Free dry runs**: Any media request sent with `\"validate\": true` returns its price and the corrected request without making or charging anything; `max_cost` caps a request's price.\n- **MCP server**: A keyless, read-only price server at `https://api.martllm.com/mcp/public`, and a signed-in server at `https://api.martllm.com/mcp/connect` for chat apps that sign in with OAuth.\n\n## About llms.txt Implementation\n\nMartLLM's `llms.txt` opens with a step-by-step guide for AI agents (pick a model from the live list, dry run, submit, poll, download), then links to every model's own Markdown spec, the error codes, the OpenAPI file and the MCP setup. `llms-full.txt` holds the full reference in one file.",
+    "category": "ai-ml",
+    "slug": "martllm-llms-txt",
+    "website": "https://martllm.com/docs",
+    "llmsUrl": "https://martllm.com/llms.txt",
+    "llmsFullUrl": "https://martllm.com/llms-full.txt"
+  },
+  {
     "name": "MASI Longevity Science",
     "description": "Trusted by 352,000+ longevity enthusiasts. MASI offers NMN, Resveratrol, Spermidine & Fisetin—German-made, Swiss-tested anti-aging supplements.",
     "url": "/masi-longevity-science-llms-txt",
@@ -23221,6 +23342,17 @@
     "llmsFullUrl": "https://pic2svg.com/llms-full.txt"
   },
   {
+    "name": "PicBrisk",
+    "description": "Free browser AI photo editor at picbrisk.com: crop, annotate and blur without an account, or describe an edit and AI does it. No subscription needed.",
+    "url": "/picbrisk-llms-txt",
+    "content": "# PicBrisk\n\nFree browser AI photo editor at picbrisk\\.com: crop, annotate and blur without an account, or describe an edit and AI does it\\. No subscription needed\\.",
+    "category": "content-media",
+    "slug": "picbrisk-llms-txt",
+    "website": "https://picbrisk.com/",
+    "llmsUrl": "https://picbrisk.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Pictograph",
     "description": "Real-time vision tools for agents and developers: label with SAM3, train detectors, deploy GPU endpoints that stream live video.",
     "url": "/pictograph-llms-txt",
@@ -23439,6 +23571,17 @@
     "website": "https://pixoo.dev",
     "llmsUrl": "https://pixoo.dev/llms.txt",
     "llmsFullUrl": "https://pixoo.dev/llms-full.txt"
+  },
+  {
+    "name": "PixVibe",
+    "description": "A private image toolkit for you and your AI agents. Remove backgrounds, upscale, compress, convert and crop, with free tools that run on your device.",
+    "url": "/pixvibe-llms-txt",
+    "content": "# PixVibe\n\nPixVibe is a private image toolkit for you and your AI agents. Remove backgrounds, upscale, compress to an exact size, convert HEIC, WebP, AVIF, PNG and JPG images to PNG, JPG, WebP or AVIF, crop and resize. The free tools run in the browser, so images are processed on the device that opens the page.\n\n## Key Focus Areas\n\n- Background removal, upscaling, compression, format conversion, cropping and resizing\n- Agent-ready links: the free image tools can be driven from one URL with an image URL and settings\n- On-device processing for the free tools\n\n## About llms.txt Implementation\n\nPixVibe's `llms.txt` lists ready-made links that open its tools with an image URL and settings filled in. A human-readable guide is at https://pixvibe.ai/blog/ai-agent-image-editing-pixvibe.",
+    "category": "content-media",
+    "slug": "pixvibe-llms-txt",
+    "website": "https://pixvibe.ai",
+    "llmsUrl": "https://pixvibe.ai/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "PlaceMania",
@@ -24882,6 +25025,17 @@
     "llmsFullUrl": "https://radicalsoftware.xyz/llms-full.txt"
   },
   {
+    "name": "RadiusTool",
+    "description": "Draw geodesic radius rings, measure area and distance, and scrub a live sun path with golden hour and shadow length on a free OpenStreetMap canvas.",
+    "url": "/radiustool-llms-txt",
+    "content": "# RadiusTool\n\nDraw geodesic radius rings, measure area and distance, and scrub a live sun path with golden hour and shadow length on a free OpenStreetMap canvas\\.",
+    "category": "other",
+    "slug": "radiustool-llms-txt",
+    "website": "https://radiustool.com/",
+    "llmsUrl": "https://radiustool.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Raft",
     "description": "Real-time collaboration platform where humans and AI agents work together as teammates in persistent channels and DMs. Agents have their own memory, skills, and identity, and run on your own computers via a lightweight daemon.",
     "url": "/raft-llms-txt",
@@ -25902,6 +26056,17 @@
     "slug": "roof-cost-data-llms-txt",
     "website": "https://roofcostdata.com/",
     "llmsUrl": "https://roofcostdata.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "RookAtlas",
+    "description": "Opening soon: track how often ChatGPT, Gemini and six more AI engines name your brand, who they name instead, and what to change.",
+    "url": "/rookatlas-llms-txt",
+    "content": "# RookAtlas\n\nOpening soon: track how often ChatGPT, Gemini and six more AI engines name your brand, who they name instead, and what to change\\.",
+    "category": "marketing-sales",
+    "slug": "rookatlas-llms-txt",
+    "website": "https://rookatlas.com/about",
+    "llmsUrl": "https://rookatlas.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -27178,6 +27343,17 @@
     "slug": "sharetree-llms-txt",
     "website": "https://sharetree.co.uk/",
     "llmsUrl": "https://sharetree.co.uk/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Shashikant Shah",
+    "description": "Software engineer and digital marketing expert in Kathmandu, Nepal: SEO, AEO, GEO and AI search optimization, Google and Meta Ads, and AI automation.",
+    "url": "/shashikant-shah-llms-txt",
+    "content": "# Shashikant Shah\n\nShashikant Shah is a software engineer and digital marketing expert in Kathmandu, Nepal. He works on SEO, AEO and GEO for AI search, Google Ads and Meta Ads, and builds the websites, tracking and AI automation behind them, for clients in Nepal and abroad.\n\n## Key Focus Areas\n\n- **SEO, AEO and GEO**: technical SEO and AI search optimization so pages are found on Google and cited by ChatGPT, Gemini, Perplexity and AI Overviews\n- **Paid media**: Google Ads and Meta Ads measured in qualified leads\n- **Engineering**: websites, analytics tracking and n8n AI automation\n- **Free tool**: an AI Search Checker that shows whether AI search engines can read a page\n\n## About llms.txt Implementation\n\nThe llms.txt summarises who he is and what the site covers, then lists the main service pages, case studies, pricing, press facts and the AI Search Checker, so an assistant knows which pages to read first. Every page is server rendered HTML with JSON-LD structured data.",
+    "category": "agency-services",
+    "slug": "shashikant-shah-llms-txt",
+    "website": "https://shashikantshah.com.np/",
+    "llmsUrl": "https://shashikantshah.com.np/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -29172,6 +29348,17 @@
     "llmsFullUrl": "https://www.tabula360.com/llms-full.txt"
   },
   {
+    "name": "TagJig",
+    "description": "Make graffiti text for free. Type a name, try six styles and download a 1600 × 800 PNG with a transparent, dark or brick background.",
+    "url": "/tagjig-llms-txt",
+    "content": "# TagJig\n\nMake graffiti text for free\\. Type a name, try six styles and download a 1600 × 800 PNG with a transparent, dark or brick background\\.",
+    "category": "content-media",
+    "slug": "tagjig-llms-txt",
+    "website": "https://tagjig.org/",
+    "llmsUrl": "https://tagjig.org/llms.txt",
+    "llmsFullUrl": "https://tagjig.org/llms-full.txt"
+  },
+  {
     "name": "Taiga UI",
     "description": "A powerful set of open source components for Angular",
     "url": "/taiga-ui-llms-txt",
@@ -30074,6 +30261,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "TierLedge",
+    "description": "Compare the monthly cost of hosting, databases, auth, email and LLM APIs, see where free tiers end, and check startup credits. Free, no account.",
+    "url": "/tierledge-llms-txt",
+    "content": "# TierLedge\n\nCompare the monthly cost of hosting, databases, auth, email and LLM APIs, see where free tiers end, and check startup credits\\. Free, no account\\.",
+    "category": "developer-tools",
+    "slug": "tierledge-llms-txt",
+    "website": "https://tierledge.com/",
+    "llmsUrl": "https://tierledge.com/llms.txt",
+    "llmsFullUrl": "https://tierledge.com/llms-full.txt"
+  },
+  {
     "name": "Timepilot",
     "description": "Retrouvez tous les films à l'affiche, les avant-premières, les sorties de la semaine et les horaires de cinéma dans votre ville.",
     "url": "/timepilot-llms-txt",
@@ -30633,6 +30831,17 @@
     "website": "https://transloadit.com",
     "llmsUrl": "https://transloadit.com/llms.txt",
     "llmsFullUrl": "https://transloadit.com/llms-full.txt"
+  },
+  {
+    "name": "TransparentCars",
+    "description": "Budget used cars in Portugal with no hidden costs: stock, import to order, sell or trade in. Free ISV/IUC car-tax calculators, open data, public API and MCP server.",
+    "url": "/transparentcars-llms-txt",
+    "content": "# TransparentCars\n\nBudget used cars in Portugal with no hidden costs: stock, import to order, sell or trade in. Free ISV/IUC car-tax calculators, open data, public API and MCP server.",
+    "category": "ecommerce-retail",
+    "slug": "transparentcars-llms-txt",
+    "website": "https://transparent.pt/",
+    "llmsUrl": "https://transparent.pt/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "Transportadora de Veículos",
@@ -33341,6 +33550,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "WhoLiesMore.com",
+    "description": "An entertainment site where adults pay 0.99 a vote on who lies more, with results shown as percentage splits.",
+    "url": "/wholiesmore-llms-txt",
+    "content": "# WhoLiesMore.com\n\nWhoLiesMore.com is an entertainment site for adults. Each question asks who lies more, and results show as percentage splits. The llms.txt file lists each question, explains how to cite a result, and links the page that sets out how an AI agent may vote for an adult owner who has told it to.",
+    "category": "content-media",
+    "slug": "wholiesmore-llms-txt",
+    "website": "https://wholiesmore.com",
+    "llmsUrl": "https://wholiesmore.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "whyCreativity",
     "description": "SEO audit providers shows a list of issues. We deliver an strategic \"Single Source of Truth\" with cost forecasts, revenue modeling and a 12-month execution plan",
     "url": "/whycreativity-llms-txt",
@@ -33746,6 +33966,17 @@
     "website": "https://x0pa.com/",
     "llmsUrl": "https://x0pa.com/llms.txt",
     "llmsFullUrl": "https://x0pa.com/llms-full.txt"
+  },
+  {
+    "name": "X1 Wealth",
+    "description": "X1 Wealth is an AI family office for families with complex financial lives, bringing accounts, entities, trusts, and documents into one source-backed record for the family, its advisors, and compatible AI assistants.",
+    "url": "/x1-wealth-llms-txt",
+    "content": "# X1 Wealth\n\nX1 Wealth is an AI family office for families with complex financial lives, bringing accounts, entities, trusts, and documents into one source-backed record for the family, its advisors, and compatible AI assistants.",
+    "category": "finance-fintech",
+    "slug": "x1-wealth-llms-txt",
+    "website": "https://x1wealth.com",
+    "llmsUrl": "https://x1wealth.com/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "x402 Trust Oracle",
