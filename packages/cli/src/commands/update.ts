@@ -4,7 +4,7 @@ import { fetchLlmsTxt } from '../lib/fetcher.js'
 import { addEntry, readLockfile } from '../lib/lockfile.js'
 import * as logger from '../lib/logger.js'
 import { getEntry as getRegistryEntry, loadRegistry } from '../lib/registry.js'
-import { matchesInstalledEntry, resolveRenamedEntry } from '../lib/renamed-slugs.js'
+import { findInstalledEntries, resolveRenamedEntry } from '../lib/renamed-slugs.js'
 import { installToAgents } from '../lib/storage.js'
 import { track } from '../lib/telemetry.js'
 
@@ -31,9 +31,7 @@ export async function update(name: string | undefined, options: UpdateOptions): 
   spin.stop()
 
   // Filter to specific entry if name provided
-  const entries = name
-    ? allEntries.filter(entry => matchesInstalledEntry({ entry, name }))
-    : allEntries
+  const entries = name ? findInstalledEntries({ entries: allEntries, name }) : allEntries
 
   if (entries.length === 0) {
     logger.error(`"${name}" not found in installed files`)

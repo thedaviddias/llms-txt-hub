@@ -4,6 +4,7 @@ import { join } from 'node:path'
 import * as p from '@clack/prompts'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { CANONICAL_DIR } from '../../lib/agents.js'
+import { fetchLlmsTxt } from '../../lib/fetcher.js'
 import { addEntry, readLockfile } from '../../lib/lockfile.js'
 import { installToAgents } from '../../lib/storage.js'
 import type { RegistryEntry } from '../../types/index.js'
@@ -154,6 +155,51 @@ describe('a listing renamed from LambdaTest to TestMu AI', () => {
 
     expect(existsSync(join(projectDir, CANONICAL_DIR, 'lambdatest'))).toBe(false)
     expect(readLockfile(projectDir).entries).toEqual({})
+  })
+
+  describe('when both slugs are installed', () => {
+    beforeEach(() => {
+      // A separate copy under the new slug, for example from an older CLI
+      const { checksum, size } = installToAgents({
+        projectDir,
+        slug: renamedEntry.slug,
+        entry: renamedEntry,
+        content: '# TestMu AI\n',
+        format: 'llms.txt',
+        targetAgents: []
+      })
+      addEntry({
+        projectDir,
+        entry: {
+          slug: renamedEntry.slug,
+          format: 'llms.txt',
+          sourceUrl: renamedEntry.llmsTxtUrl,
+          etag: '"new"',
+          lastModified: null,
+          fetchedAt: '2026-12-01T00:00:00.000Z',
+          checksum,
+          size,
+          name: renamedEntry.name
+        }
+      })
+    })
+
+    it('removes only the install stored under the new slug', async () => {
+      await remove(renamedEntry.slug)
+
+      expect(readdirSync(join(projectDir, CANONICAL_DIR))).toEqual(['lambdatest'])
+      expect(Object.keys(readLockfile(projectDir).entries)).toEqual(['lambdatest'])
+    })
+
+    it('updates only the install stored under the new slug', async () => {
+      await update(renamedEntry.slug, {})
+
+      expect(vi.mocked(fetchLlmsTxt)).toHaveBeenCalledTimes(1)
+      expect(readLockfile(projectDir).entries.lambdatest).toMatchObject({
+        name: 'LambdaTest',
+        sourceUrl: 'https://www.lambdatest.com/llms.txt'
+      })
+    })
   })
 
   it('shows the old install as installed in info', async () => {

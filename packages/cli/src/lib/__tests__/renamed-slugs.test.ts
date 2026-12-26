@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { LockfileEntry, RegistryEntry } from '../../types/index.js'
-import { findInstalledSlug, matchesInstalledEntry, resolveRenamedEntry } from '../renamed-slugs.js'
+import { findInstalledEntries, findInstalledSlug, resolveRenamedEntry } from '../renamed-slugs.js'
 
 const oldInstall: LockfileEntry = {
   slug: 'lambdatest',
@@ -109,26 +109,40 @@ describe('resolveRenamedEntry', () => {
   })
 })
 
-describe('matchesInstalledEntry', () => {
-  it('matches the old install by its new slug', () => {
+describe('findInstalledEntries', () => {
+  const newInstall: LockfileEntry = {
+    ...oldInstall,
+    slug: 'testmu-ai-formerly-lambdatest',
+    name: 'TestMu AI (Formerly LambdaTest)',
+    sourceUrl: 'https://www.testmuai.com/llms.txt'
+  }
+
+  it('finds the old install by its new slug', () => {
     expect(
-      matchesInstalledEntry({ entry: oldInstall, name: 'testmu-ai-formerly-lambdatest' })
-    ).toBe(true)
+      findInstalledEntries({ entries: [oldInstall], name: 'testmu-ai-formerly-lambdatest' })
+    ).toEqual([oldInstall])
   })
 
-  it('still matches by the installed slug and display name', () => {
-    expect(matchesInstalledEntry({ entry: oldInstall, name: 'lambdatest' })).toBe(true)
-    expect(matchesInstalledEntry({ entry: oldInstall, name: 'LambdaTest' })).toBe(true)
-  })
-
-  it('does not match a different slug', () => {
-    expect(matchesInstalledEntry({ entry: oldInstall, name: 'stripe' })).toBe(false)
+  it('prefers the exact slug when both slugs are installed', () => {
     expect(
-      matchesInstalledEntry({
-        entry: { ...oldInstall, slug: 'stripe', name: 'Stripe' },
+      findInstalledEntries({
+        entries: [oldInstall, newInstall],
         name: 'testmu-ai-formerly-lambdatest'
       })
-    ).toBe(false)
+    ).toEqual([newInstall])
+  })
+
+  it('still finds an install by its slug or display name', () => {
+    expect(findInstalledEntries({ entries: [oldInstall], name: 'lambdatest' })).toEqual([
+      oldInstall
+    ])
+    expect(findInstalledEntries({ entries: [oldInstall], name: 'LambdaTest' })).toEqual([
+      oldInstall
+    ])
+  })
+
+  it('returns nothing for other names', () => {
+    expect(findInstalledEntries({ entries: [oldInstall], name: 'stripe' })).toEqual([])
   })
 })
 

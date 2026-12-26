@@ -12,24 +12,30 @@ export const RENAMED_REGISTRY_SLUGS: ReadonlyMap<string, string> = new Map([
 ])
 
 /**
- * Input for {@link matchesInstalledEntry}.
+ * Input for {@link findInstalledEntries}.
  */
-export interface MatchesInstalledEntryInput {
-  entry: LockfileEntry
+export interface FindInstalledEntriesInput {
+  entries: LockfileEntry[]
   name: string
 }
 
 /**
- * Whether a lockfile entry is the install a command was asked for: by its slug, its
- * display name, or the new slug of a renamed listing still installed under its old
- * slug. The entry keeps its original slug, so its files and links stay where they are.
+ * Returns the installs a command was asked for by name. An exact slug wins, then the
+ * display name, and only then the new slug of a renamed listing still installed under
+ * its old slug. Matched entries keep their original slug, so their files and links stay
+ * where they are.
  */
-export function matchesInstalledEntry({ entry, name }: MatchesInstalledEntryInput): boolean {
-  return (
-    entry.slug === name ||
-    entry.name.toLowerCase() === name.toLowerCase() ||
-    RENAMED_REGISTRY_SLUGS.get(entry.slug) === name
-  )
+export function findInstalledEntries({
+  entries,
+  name
+}: FindInstalledEntriesInput): LockfileEntry[] {
+  const bySlug = entries.filter(entry => entry.slug === name)
+  if (bySlug.length > 0) return bySlug
+
+  const byName = entries.filter(entry => entry.name.toLowerCase() === name.toLowerCase())
+  if (byName.length > 0) return byName
+
+  return entries.filter(entry => RENAMED_REGISTRY_SLUGS.get(entry.slug) === name)
 }
 
 /**

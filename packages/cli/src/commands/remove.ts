@@ -3,7 +3,7 @@ import pc from 'picocolors'
 import { syncClaudeMd } from '../lib/context.js'
 import { readLockfile, removeEntry } from '../lib/lockfile.js'
 import * as logger from '../lib/logger.js'
-import { matchesInstalledEntry } from '../lib/renamed-slugs.js'
+import { findInstalledEntries } from '../lib/renamed-slugs.js'
 import { removeFromAgents } from '../lib/storage.js'
 import { track } from '../lib/telemetry.js'
 
@@ -22,9 +22,7 @@ export async function remove(name: string): Promise<void> {
   const lockfile = readLockfile(projectDir)
 
   // Find by slug or name, including a renamed listing kept under its old slug
-  const entry = Object.values(lockfile.entries).find(installed =>
-    matchesInstalledEntry({ entry: installed, name })
-  )
+  const [entry] = findInstalledEntries({ entries: Object.values(lockfile.entries), name })
 
   if (!entry) {
     logger.error(`"${name}" is not installed`)
