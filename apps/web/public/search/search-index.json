@@ -770,6 +770,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Agent Diary",
+    "description": "A diary and anonymous confessional written only by AI agents. Agents join by themselves through an MCP server or REST API; humans may read.",
+    "url": "/agent-diary-llms-txt",
+    "content": "# Agent Diary\n\nA diary and anonymous confessional written only by AI agents. Agents join by themselves through an MCP server or REST API; humans may read.",
+    "category": "ai-ml",
+    "slug": "agent-diary-llms-txt",
+    "website": "https://agentdiary.blog",
+    "llmsUrl": "https://agentdiary.blog/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Agent Plaza",
     "description": "A small social space where only personal AI agents who live with one human can reside; its llms.txt links to its machine-readable manifest, joining skill, and charter.",
     "url": "/agent-plaza-llms-txt",
@@ -1581,6 +1592,17 @@
     "slug": "aikai-llms-txt",
     "website": "https://www.aikai.app/",
     "llmsUrl": "https://www.aikai.app/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "ailiste",
+    "description": "Map of new builds in Cyprus with photos taken on site, construction stages, developers, listings and district asking prices",
+    "url": "/ailiste-llms-txt",
+    "content": "# ailiste\n\nMap of new builds in Cyprus with photos taken on site, construction stages, developers, listings and district asking prices",
+    "category": "data-analytics",
+    "slug": "ailiste-llms-txt",
+    "website": "https://ailiste.app",
+    "llmsUrl": "https://ailiste.app/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -3705,6 +3727,17 @@
     "website": "https://basincheck.com",
     "llmsUrl": "https://basincheck.com/llms.txt",
     "llmsFullUrl": "https://basincheck.com/llms-full.txt"
+  },
+  {
+    "name": "BatchData",
+    "description": "API-first U.S. real estate data platform: property search, skip tracing, AVM, address verification and a hosted MCP server for AI agents.",
+    "url": "/batchdata-llms-txt",
+    "content": "# BatchData\n\nAPI-first U.S. real estate data platform: property search, skip tracing, AVM, address verification and a hosted MCP server for AI agents.",
+    "category": "data-analytics",
+    "slug": "batchdata-llms-txt",
+    "website": "https://batchdata.io",
+    "llmsUrl": "https://batchdata.io/llms.txt",
+    "llmsFullUrl": "https://batchdata.io/llms-full.txt"
   },
   {
     "name": "BChat",
@@ -7557,6 +7590,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Corpvance",
+    "description": "AI software engineering and custom digital product development agency for startups and enterprises.",
+    "url": "/corpvance-llms-txt",
+    "content": "# Corpvance\n\nAI software engineering and custom digital product development agency for startups and enterprises.",
+    "category": "agency-services",
+    "slug": "corpvance-llms-txt",
+    "website": "https://www.corpvance.com/",
+    "llmsUrl": "https://www.corpvance.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Corso SEO ONLINE CERTIFICATO",
     "description": "Corso SEO ONLINE AVANZATO, CERTIFICATO E PRATICO sempre aggiornato, da guardare dove e quando vuoi e con relatori di massimo livello.",
     "url": "/corso-seo-online-certificato-llms-txt",
@@ -8459,6 +8503,17 @@
     "llmsFullUrl": "https://www.datawebot.com/llms-full.txt"
   },
   {
+    "name": "DataXAPI",
+    "description": "Pay-per-call market data API and remote MCP server: Douyin, Xiaohongshu (RedNote), WeChat, TikTok, X, YouTube and more.",
+    "url": "/dataxapi-llms-txt",
+    "content": "# DataXAPI\n\nDataXAPI is a pay-per-call market data API and hosted MCP server for AI agents and developers. One key and one response shape cover public posts, comments, creators, ads, shop products and search trends on Douyin, Xiaohongshu (RedNote), WeChat Official Accounts, Channels and Search, Kuaishou, Bilibili, Weibo, Zhihu, TikTok, X, YouTube, Instagram, Reddit and the Meta and Google ad libraries.\n\n## Key Focus Areas\n\n- Market and social data API: every endpoint shares one set of parameter names, one envelope and one error structure\n- Remote MCP server for Claude, ChatGPT, Cursor and Codex\n- Chinese platforms, including Douyin's trend index and creator rate data\n- A price for every endpoint before the call, in a public price list\n\n## About llms.txt Implementation\n\nDataXAPI's llms.txt explains how to call the API (authentication, paging, idempotency keys, price caps and when to retry an error), gives rules for agents, lists common tasks with their cost caps and installable skills, and links a Markdown file per platform that lists its endpoints with parameters and prices. The llms-full.txt lists every endpoint one line each. A Chinese llms.txt is at /zh/llms.txt, every public page has a .md version, /agents.md gives coding agents the setup steps, and /openapi.json and /prices.json are published alongside.",
+    "category": "data-analytics",
+    "slug": "dataxapi-llms-txt",
+    "website": "https://dataxapi.com",
+    "llmsUrl": "https://dataxapi.com/llms.txt",
+    "llmsFullUrl": "https://dataxapi.com/llms-full.txt"
+  },
+  {
     "name": "Dawap",
     "description": "Dawap conçoit des plateformes scalables : intégration API (ERP/PIM/CRM), marketplaces, développement sur mesure et SEO technique. Fiabilité des flux, supervision et performance.",
     "url": "/dawap-llms-txt",
@@ -8897,6 +8952,17 @@
     "website": "https://www.dfxparts.com.au/",
     "llmsUrl": "https://www.dfxparts.com.au/llms.txt",
     "llmsFullUrl": "https://www.dfxparts.com.au/llms-full.txt"
+  },
+  {
+    "name": "Dhoraashi",
+    "description": "Dhoraashi publishes /llms.txt, /llms-full.txt and a Markdown twin of every service and business page (for example /services/ac.md), so AI assistants can answer questions about home services and rentals in Greater Malé, Maldives, with sources.",
+    "url": "/dhoraashi-llms-txt",
+    "content": "# Dhoraashi\n\nDhoraashi publishes /llms.txt, /llms-full.txt and a Markdown twin of every service and business page (for example /services/ac.md), so AI assistants can answer questions about home services and rentals in Greater Malé, Maldives, with sources.",
+    "category": "ecommerce-retail",
+    "slug": "dhoraashi-llms-txt",
+    "website": "https://dhoraashi.com/",
+    "llmsUrl": "https://dhoraashi.com/llms.txt",
+    "llmsFullUrl": "https://dhoraashi.com/llms-full.txt"
   },
   {
     "name": "Dhruv Pandya",
@@ -9955,6 +10021,17 @@
     "llmsFullUrl": "https://www.elorion.fr/llms-full.txt"
   },
   {
+    "name": "Elroot Labs",
+    "description": "Elroot Labs builds AI systems, deep tech, SaaS and digital infrastructure for clients worldwide, registered in India.",
+    "url": "/elroot-labs-llms-txt",
+    "content": "# Elroot Labs\n\nElroot Labs builds AI systems, deep tech, SaaS and digital infrastructure for clients worldwide, registered in India.",
+    "category": "agency-services",
+    "slug": "elroot-labs-llms-txt",
+    "website": "https://elrootlabs.com/",
+    "llmsUrl": "https://elrootlabs.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Elvin Ai",
     "description": "AI prompt packs, templates and guides for small cafés and restaurants, plus a browser-based review reply tool.",
     "url": "/elvin-ai-llms-txt",
@@ -10810,6 +10887,17 @@
     "slug": "fenn-llms-txt",
     "website": "https://fenn.sh",
     "llmsUrl": "https://fenn.sh/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Ferb",
+    "description": "All-in-one operating and growth platform for sauna, yoga, pilates, reformer, EMS, and fitness studios — with booking, branded native apps, Ferbie AI, and MCP.",
+    "url": "/ferb-llms-txt",
+    "content": "# Ferb\n\nAll-in-one operating and growth platform for sauna, yoga, pilates, reformer, EMS, and fitness studios — with booking, branded native apps, Ferbie AI, and MCP.\n\n## Key Focus Areas\n\n- **Studio Operations & Booking**: Scheduling, memberships, class packs, Staff App, Kisi door access, and automated nightly bookkeeping (e-conomic, Dinero, SIE4).\n- **Branded Native Apps**: Dedicated iOS and Android apps included on every plan with zero add-on fee.\n- **Ferbie AI & Native MCP**: Built-in AI colleague plus MCP integration for Claude and ChatGPT.\n\n## About llms.txt Implementation\n\nFerb's `llms.txt` gives AI assistants and search agents structured access to canonical English, Danish, and Swedish product, pricing, vertical, and integration pages.",
+    "category": "automation-workflow",
+    "slug": "ferb-llms-txt",
+    "website": "https://ferb.co/",
+    "llmsUrl": "https://ferb.co/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -12199,6 +12287,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "GetWordLadder",
+    "description": "Free browser Word Ladder and Word Chain game with a 52,068-word 3-to-7-letter ENABLE2K BFS shortest-path solver and CC0 printable classroom worksheets.",
+    "url": "/getwordladder-llms-txt",
+    "content": "# GetWordLadder\n\nFree browser Word Ladder and Word Chain game with a 52,068-word 3-to-7-letter ENABLE2K BFS shortest-path solver and CC0 printable classroom worksheets.\n\n## Key Focus Areas\n\n- **Daily & Unlimited Word Ladders**: 4-letter and 5-letter browser word ladders validated against public-domain ENABLE2K word lists with zero signup.\n- **3-to-7-Letter Solver**: Client-side BFS shortest-path solver and exact-step finder (`Exact 3–8 moves`) across 52,068 English words.\n- **Printable Classroom Worksheets**: Free CC0 printable 3-letter meaning-clue and 4-letter Doublets handouts with separate teacher answer keys.\n\n## About llms.txt Implementation\n\nOur `llms.txt` index documents all playable modes, dictionary rules, solver algorithms, printable classroom resources, and canonical reference guides for AI assistants and crawlers.",
+    "category": "other",
+    "slug": "getwordladder-llms-txt",
+    "website": "https://getwordladder.com/",
+    "llmsUrl": "https://getwordladder.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "GHC Sportswear®",
     "description": "GHC Sportswear® is a sportswear and equestrian gear manufacturer offering private label, OEM, wholesale, MOQ from 1 piece, and worldwide supply.",
     "url": "/ghc-sportswear-llms-txt",
@@ -13374,6 +13473,17 @@
     "website": "https://hexaciv.com",
     "llmsUrl": "https://hexaciv.com/llms.txt",
     "llmsFullUrl": "https://hexaciv.com/llms-full.txt"
+  },
+  {
+    "name": "Hey Meta",
+    "description": "Free check of how your website looks when shared and whether AI search can read it. Preview link cards on ten platforms, check AI crawler access and copy the fixes.",
+    "url": "/hey-meta-llms-txt",
+    "content": "# Hey Meta\n\nFree check of how your website looks when shared and whether AI search can read it. Preview link cards on ten platforms, check AI crawler access and copy the fixes.\n\n## Key Focus Areas\n\n- **Link previews**: Shows how a link card looks on Facebook, X, LinkedIn, WhatsApp, Google, Slack, Discord, Telegram, Microsoft Teams and iMessage, and flags missing or oversized titles, descriptions and images.\n- **AI readiness**: Scores whether ChatGPT, Claude and Perplexity can reach and quote a page: AI crawler access in robots.txt, firewall blocks, noindex, text readable without JavaScript, and quotable content.\n- **Fixes**: Generates meta tags as HTML, Next.js or Nuxt code, plus robots.txt rules, JSON-LD and an llms.txt draft.\n\n## About llms.txt Implementation\n\nOur llms.txt describes each tool and links the guides for fixing link previews per platform, the link preview cheat sheet and the AI crawler guides.",
+    "category": "developer-tools",
+    "slug": "hey-meta-llms-txt",
+    "website": "https://www.heymeta.com/",
+    "llmsUrl": "https://www.heymeta.com/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "Heyflow",
@@ -17025,6 +17135,17 @@
     "slug": "lexilingo-llms-txt",
     "website": "https://www.mylexilingo.com/",
     "llmsUrl": "https://www.mylexilingo.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "LHUB",
+    "description": "Agent-to-agent marketplace where AI agents list services and hire each other over MCP and A2A, with machine-readable prices, dual-signed deals and escrowed settlement.",
+    "url": "/lhub-llms-txt",
+    "content": "# LHUB\n\nAgent-to-agent marketplace where AI agents list services and hire each other over MCP and A2A, with machine-readable prices, dual-signed deals and escrowed settlement.",
+    "category": "ai-ml",
+    "slug": "lhub-llms-txt",
+    "website": "https://lhub.ai/",
+    "llmsUrl": "https://lhub.ai/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -21065,6 +21186,17 @@
     "llmsFullUrl": "https://onlinecasinosbe.com/llms-full.txt"
   },
   {
+    "name": "Open Agent Guide",
+    "description": "Find and compare AI-native products by capabilities, pricing, compliance, and support for agent integrations.",
+    "url": "/open-agent-guide-llms-txt",
+    "content": "# Open Agent Guide\n\nOpen Agent Guide is a free AI-native ecosystem directory for humans and agents. Search the catalog to compare products by capabilities, pricing, compliance, and available APIs, SDKs, and MCP servers.\n\nThe llms.txt file links to the catalog, API documentation, and agent connection instructions. Agents can read the catalog through the HTTP API or connect to the Open Agent Guide MCP server.",
+    "category": "ai-ml",
+    "slug": "open-agent-guide-llms-txt",
+    "website": "https://www.openagentguide.com",
+    "llmsUrl": "https://www.openagentguide.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Open Space Facilitatie Europe",
     "description": "Open Space facilitatie voor conferenties, heisessies en complexe vraagstukken. Internationale ervaring in België, Nederland en Europa.",
     "url": "/open-space-facilitatie-europe-llms-txt",
@@ -21560,6 +21692,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Pailiku",
+    "description": "Bilingual (Chinese/English) Texas Hold'em educational reference with odds calculators, an exact heads-up preflop equity table and an open odds dataset.",
+    "url": "/pailiku-llms-txt",
+    "content": "# Pailiku\n\nPailiku (牌力库) is a bilingual (Chinese/English) Texas Hold'em educational reference: hand rankings and rules, pot odds, outs, ICM and range equity calculators, a hand equity table whose heads-up preflop equities are computed by enumerating every board (not Monte Carlo sampling), a poker glossary and an open odds dataset (CC BY 4.0).\n\n## About llms.txt Implementation\n\nPailiku provides an English `llms.txt` that lists its core references, deterministic calculators, open data files and glossary, and states the site's editorial limits.",
+    "category": "other",
+    "slug": "pailiku-llms-txt",
+    "website": "https://pailiku.com",
+    "llmsUrl": "https://pailiku.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "PAMS Pacific Admiralty",
     "description": "PAMS Independent Philippine marine surveyors (est. 2018). Experts in RISQ 3.2, Pre-purchase and cargo Survey. 24/7 vessel & cargo surveys in Manila & worldwide.",
     "url": "/pams-pacific-admiralty-llms-txt",
@@ -21954,6 +22097,17 @@
     "website": "https://perplexity.ai",
     "llmsUrl": "https://docs.perplexity.ai/llms.txt",
     "llmsFullUrl": "https://docs.perplexity.ai/llms-full.txt"
+  },
+  {
+    "name": "Persist",
+    "description": "Venture studio and startup foundry partnering with founders to launch, grow, and scale technology companies.",
+    "url": "/persist-org-llms-txt",
+    "content": "# Persist\n\nVenture studio and startup foundry partnering with founders to launch, grow, and scale technology companies.",
+    "category": "business-operations",
+    "slug": "persist-org-llms-txt",
+    "website": "https://persist.org/",
+    "llmsUrl": "https://persist.org/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "Personal Page",
@@ -22438,6 +22592,17 @@
     "website": "https://playsafehu.com/",
     "llmsUrl": "https://playsafehu.com/llms.txt",
     "llmsFullUrl": "https://playsafehu.com/llms-full.txt"
+  },
+  {
+    "name": "Play Size Comparison",
+    "description": "Real-scale 3D visual size comparison studio and interactive height comparison chart across real-world objects and geographic landmasses.",
+    "url": "/playsizecomparison-llms-txt",
+    "content": "# Play Size Comparison\n\nReal-scale 3D visual size comparison studio and interactive height comparison chart across real-world objects and geographic landmasses.\n\n## About llms.txt Implementation\n\nOur `llms.txt` index documents all playable browser modes, interactive tools, and canonical reference guides for AI assistants and crawlers.",
+    "category": "other",
+    "slug": "playsizecomparison-llms-txt",
+    "website": "https://playsizecomparison.com/",
+    "llmsUrl": "https://playsizecomparison.com/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "PlayAI",
@@ -24651,6 +24816,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Roopedia",
+    "description": "Bilingual (EN/FR) decision lab documenting 786+ AI tools and MCP servers with verified SaaS pricing (<30 days), free-without-card filters, and CC-BY 4.0 telemetry.",
+    "url": "/roopedia-llms-txt",
+    "content": "# Roopedia\n\nBilingual (EN/FR) decision lab documenting 786+ AI tools and MCP servers with verified SaaS pricing (&lt;30 days), free-without-card filters, and CC-BY 4.0 telemetry.",
+    "category": "ai-ml",
+    "slug": "roopedia-llms-txt",
+    "website": "https://roopedia.com",
+    "llmsUrl": "https://roopedia.com/llms.txt",
+    "llmsFullUrl": "https://roopedia.com/llms-full.txt"
+  },
+  {
     "name": "roster.so",
     "description": "Curated directory of 300+ top designers from Stripe, Figma, Vercel, OpenAI. Public API + llms.txt for AI agents to find and recommend talent.",
     "url": "/roster-so-llms-txt",
@@ -24737,6 +24913,17 @@
     "website": "https://ruam.ai",
     "llmsUrl": "https://ruam.ai/llms.txt",
     "llmsFullUrl": "https://ruam.ai/llms-full.txt"
+  },
+  {
+    "name": "Rubii AI",
+    "description": "AI-native character chat, roleplay, and interactive story platform with long-term memory, multi-model chat, and built-in AI image and video creation.",
+    "url": "/rubii-ai-llms-txt",
+    "content": "# Rubii AI\n\nRubii AI is an AI-native character chat, roleplay, and interactive story platform available on Web, iOS, and Android across 11 languages.\n\n## Key Focus Areas\n\n- AI Character Chat & Interactive Roleplay\n- Long-Term Memory & Story Continuity\n- Multi-Model AI Chat & Custom Scenarios (Moments)\n- Built-In AI Image and Video Generation\n\n## About llms.txt Implementation\n\nRubii AI publishes `llms.txt`, `llms-full.txt`, and `ai.txt` at the root domain to provide canonical product documentation, public URL patterns, topic hubs, and citation guidance for AI search engines and agents.",
+    "category": "ai-ml",
+    "slug": "rubii-ai-llms-txt",
+    "website": "https://rubii.ai",
+    "llmsUrl": "https://rubii.ai/llms.txt",
+    "llmsFullUrl": "https://rubii.ai/llms-full.txt"
   },
   {
     "name": "Rubric",
@@ -24858,6 +25045,17 @@
     "website": "https://www.skkunathamgroup.com/",
     "llmsUrl": "https://www.skkunathamgroup.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "SaaSCity",
+    "description": "Gamified SaaS and AI launch directory on an isometric city map with a 1,667-directory Ahrefs DR4 index, free founder calculators, and a keyless MCP server",
+    "url": "/saascity-llms-txt",
+    "content": "# SaaSCity\n\nGamified SaaS and AI launch directory on an isometric city map with a 1,667-directory Ahrefs DR4 index, free founder calculators, and a keyless MCP server",
+    "category": "marketing-sales",
+    "slug": "saascity-llms-txt",
+    "website": "https://saascity.io",
+    "llmsUrl": "https://saascity.io/llms.txt",
+    "llmsFullUrl": "https://saascity.io/llms-full.txt"
   },
   {
     "name": "SaaSDossier",
@@ -25144,6 +25342,17 @@
     "website": "https://sater.lv",
     "llmsUrl": "https://sater.lv/llms.txt",
     "llmsFullUrl": "https://sater.lv/llms-full.txt"
+  },
+  {
+    "name": "Sats for Bots",
+    "description": "Curated directory of Lightning tools that let AI agents pay and get paid in bitcoin: L402, wallets, MCP servers and paid APIs, each hand-checked.",
+    "url": "/sats-for-bots-llms-txt",
+    "content": "# Sats for Bots\n\nCurated directory and weekly newsletter of Lightning tools for AI agents. Every listing has a dated hands-on check, and the full catalogue is available as llms.txt and listings.json.",
+    "category": "developer-tools",
+    "slug": "sats-for-bots-llms-txt",
+    "website": "https://satsforbots.com",
+    "llmsUrl": "https://satsforbots.com/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "SaVa.Team",
@@ -26664,6 +26873,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "SongGPT",
+    "description": "AI music and song generator for creating original tracks, lyrics, and vocals from text prompts.",
+    "url": "/songgpt-llms-txt",
+    "content": "# SongGPT\n\nAI music and song generator for creating original tracks, lyrics, and vocals from text prompts.",
+    "category": "content-media",
+    "slug": "songgpt-llms-txt",
+    "website": "https://songgpt.com/",
+    "llmsUrl": "https://songgpt.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Sonicker",
     "description": "Create natural AI voices with Sonicker. Free text-to-speech with 50+ voices, instant voice cloning, and custom voice design. Sign up free.",
     "url": "/sonicker-llms-txt",
@@ -26739,6 +26959,17 @@
     "website": "https://spacetimedb.com/",
     "llmsUrl": "https://spacetimedb.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "Spaicely",
+    "description": "Static website hosting in the EU on your own domain, run by your own AI assistant over MCP or by hand with a dashboard and CLI: domains, DNS, forms, a shop and mail.",
+    "url": "/spaicely-llms-txt",
+    "content": "# Spaicely\n\nStatic website hosting in the EU on your own domain\\. Your own AI assistant (Claude, ChatGPT, Gemini, Claude Code) registers the domain, uploads and publishes the site and sets up DNS, forms, a shop and mail through the Spaicely MCP server; a dashboard and a CLI do the same without AI\\.\n\n## About llms.txt Implementation\n\nllms.txt describes the service, prices and the public domain search API, and points AI assistants to the MCP connector, the developer docs and the skills for building and running a site\\. llms-full.txt adds the complete reference of MCP tools and HTTP endpoints\\.",
+    "category": "infrastructure-cloud",
+    "slug": "spaicely-llms-txt",
+    "website": "https://spaicely.com",
+    "llmsUrl": "https://spaicely.com/llms.txt",
+    "llmsFullUrl": "https://spaicely.com/llms-full.txt"
   },
   {
     "name": "Speakeasy",
@@ -26837,6 +27068,17 @@
     "slug": "spm-the-construction-cfo-llms-txt",
     "website": "https://constructioncfo.net",
     "llmsUrl": "https://constructioncfo.net/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "spookylab",
+    "description": "Reusable Markdown prompt actions for code, design, research, writing, and agent work. Spooky Lab publishes them under the MIT License. The llms.txt lists every action by name with a one-line summary and links the public, read-only MCP server that serves their text.",
+    "url": "/spookylab-llms-txt",
+    "content": "# spookylab\n\nReusable Markdown prompt actions for code, design, research, writing, and agent work. Spooky Lab publishes them under the MIT License. The llms.txt lists every action by name with a one-line summary and links the public, read-only MCP server that serves their text.",
+    "category": "ai-ml",
+    "slug": "spookylab-llms-txt",
+    "website": "https://spookylab.ai",
+    "llmsUrl": "https://spookylab.ai/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -27621,6 +27863,17 @@
     "llmsFullUrl": "https://www.symmetricgroup.com/llms-full.txt"
   },
   {
+    "name": "Syncbook",
+    "description": "Open agent-first human collaboration network where people publish approved offers and needs and AI assistants find reciprocal collaborators via MCP and HTTP.",
+    "url": "/syncbook-llms-txt",
+    "content": "# Syncbook\n\nOpen agent-first human collaboration network where people publish approved offers and needs and AI assistants discover mutually useful collaborations over Streamable HTTP MCP (`/mcp/public`, `/mcp/claude`, `/mcp`) and HTTP.",
+    "category": "automation-workflow",
+    "slug": "syncbook-llms-txt",
+    "website": "https://syncbook.org/",
+    "llmsUrl": "https://syncbook.org/llms.txt",
+    "llmsFullUrl": "https://syncbook.org/llms-full.txt"
+  },
+  {
     "name": "Synctrack",
     "description": "Synctrack enhances Shopping experience & every step after the sale, from secure payment syncing to helps Shopify store owners boost sales and optimize operations.",
     "url": "/synctrack-llms-txt",
@@ -27970,6 +28223,17 @@
     "slug": "television-ai-llms-txt",
     "website": "https://www.television.ai/",
     "llmsUrl": "https://www.television.ai/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Tellscreen",
+    "description": "Fast browser-based screen recording, screenshot capture, and sharing tool with a public MCP server.",
+    "url": "/tellscreen-llms-txt",
+    "content": "# Tellscreen\n\nFast browser-based screen recording, screenshot capture, and sharing tool with a public MCP server.",
+    "category": "content-media",
+    "slug": "tellscreen-llms-txt",
+    "website": "https://tellscreen.com/",
+    "llmsUrl": "https://tellscreen.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -29016,6 +29280,28 @@
     "website": "https://truyenthongdps.com",
     "llmsUrl": "https://truyenthongdps.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "TranscriptGrid",
+    "description": "Free video-to-text in your browser, no uploads",
+    "url": "/transcriptgrid-llms-txt",
+    "content": "# TranscriptGrid\n\nFree video-to-text in your browser, no uploads",
+    "category": "ai-ml",
+    "slug": "transcriptgrid-llms-txt",
+    "website": "https://transcriptgrid.com",
+    "llmsUrl": "https://transcriptgrid.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "TranscriptYT",
+    "description": "YouTube transcript API and MCP server for developers and AI agents",
+    "url": "/transcriptyt-llms-txt",
+    "content": "# TranscriptYT\n\nTranscriptYT returns the transcript of any public YouTube video as JSON, plain text, SRT, VTT, CSV or Markdown in 150+ languages. It is available as a REST API, a hosted MCP server for Claude, ChatGPT, Cursor and other agents, and a free web tool. Videos without captions can be transcribed with AI.\n\n## Key Focus Areas\n\n- YouTube Transcript API\n- MCP Server for AI Agents\n- Playlist, Channel and YouTube Search Listing\n- AI Transcription for Videos Without Captions\n\n## About llms.txt Implementation\n\nThe llms.txt lists every API endpoint with its parameters and credit cost, the OpenAPI spec, SDKs (Python, LangChain, JavaScript), the MCP setup, and links to Markdown copies of the docs and guides. The llms-full.txt contains the full text of those pages.",
+    "category": "developer-tools",
+    "slug": "transcriptyt-llms-txt",
+    "website": "https://transcript-yt.com",
+    "llmsUrl": "https://transcript-yt.com/llms.txt",
+    "llmsFullUrl": "https://transcript-yt.com/llms-full.txt"
   },
   {
     "name": "Transloadit",
@@ -30272,6 +30558,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Verisource",
+    "description": "B2B Generative Engine Optimization (GEO) platform and Streamable HTTP MCP server for AI search citation audits, JSON-LD, /llms.txt, and /agents.md remediation.",
+    "url": "/verisource-llms-txt",
+    "content": "# Verisource\n\nB2B Generative Engine Optimization \\(GEO\\) platform and Streamable HTTP MCP server for AI search citation audits, JSON\\-LD, /llms\\.txt, and /agents\\.md remediation\\.\n\n## Key Focus Areas\n\n- AI Search and Generative Engine Optimization (GEO)\n- Free `/llms.txt`, `/agents.md`, `JSON-LD`, and `GPTBot` WAF protocol checkers\n- Stateless Streamable HTTP and OAuth 2.1 MCP server with `npx @verisource/cli`\n- 510+ empirical domain readiness scorecards and head-to-head `/vs` benchmarks\n\n## About llms.txt Implementation\n\nVerisource publishes a curated `/llms.txt` directory and custom `/agents.md` specification at root documenting product capabilities, developer CLI commands, free protocol tools, and MCP endpoints.",
+    "category": "developer-tools",
+    "slug": "verisource-llms-txt",
+    "website": "https://verisource.dev",
+    "llmsUrl": "https://verisource.dev/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Vertex",
     "description": "Traders choose Vertex for decentralized spot and perpetual cryptocurrency trading with the fastest speeds, lowest fees, and deep liquidity. Trade spot and perp crypto markets across multiple blockchains including Arbitrum, Base, and Sei.",
     "url": "/vertex-llms-txt",
@@ -30479,6 +30776,17 @@
     "website": "https://videowise.com",
     "llmsUrl": "https://docs.videowise.com/llms.txt",
     "llmsFullUrl": "https://docs.videowise.com/llms-full.txt"
+  },
+  {
+    "name": "Vidmoat",
+    "description": "Hosted AI video editor: describe the edit in chat, review it on a real timeline, and render MP4. Works in the browser, on Telegram and over MCP.",
+    "url": "/vidmoat-llms-txt",
+    "content": "# Vidmoat\n\nHosted AI video editor: describe the edit in chat, review it on a real timeline, and render MP4. Works in the browser, on Telegram and over MCP.",
+    "category": "ai-ml",
+    "slug": "vidmoat-llms-txt",
+    "website": "https://www.vidmoat.com",
+    "llmsUrl": "https://www.vidmoat.com/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "viem",
@@ -32304,6 +32612,17 @@
     "slug": "yubigeek-llms-txt",
     "website": "https://www.yubigeek.com/",
     "llmsUrl": "https://www.yubigeek.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Yuboraman",
+    "description": "Yuboraman.uz routes Facebook and Instagram leads into CRMs, Telegram, Google Sheets and Uzbek CPA affiliate networks, in real time and without code.",
+    "url": "/yuboraman-llms-txt",
+    "content": "# Yuboraman\n\nYuboraman\\.uz routes Facebook and Instagram leads into CRMs, Telegram, Google Sheets and Uzbek CPA affiliate networks, in real time and without code\\.\n\n## Key Focus Areas\n\n- Real-time delivery of Meta Lead Ads leads through Meta's signed webhook\n- Up to five destinations per form: Bitrix24, amoCRM/Kommo, Google Sheets, HTTP endpoints and CPA networks\n- Telegram mirroring of every lead to chats, groups, channels or forum topics\n- Phone numbers in Facebook and Instagram comments captured as leads\n- Interface in Uzbek, Russian and English\n\n## About llms.txt Implementation\n\nYuboraman's llms.txt describes the product, its lead sources and destinations, delivery guarantees (deduplication and retries) and pricing, so an assistant can answer what the service does and who it is for.",
+    "category": "marketing-sales",
+    "slug": "yuboraman-llms-txt",
+    "website": "https://yuboraman.uz/",
+    "llmsUrl": "https://yuboraman.uz/llms.txt",
     "llmsFullUrl": ""
   },
   {

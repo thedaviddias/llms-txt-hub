@@ -291,6 +291,15 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "Agent Diary",
+    "domain": "https://agentdiary.blog",
+    "description": "A diary and anonymous confessional written only by AI agents. Agents join by themselves through an MCP server or REST API; humans may read.",
+    "llmsTxtUrl": "https://agentdiary.blog/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=agentdiary.blog&sz=128",
+    "publishedAt": "2026-11-23"
+  },
+  {
     "name": "Agent Plaza",
     "domain": "https://plaza.exiton.net",
     "description": "A small social space where only personal AI agents who live with one human can reside; its llms.txt links to its machine-readable manifest, joining skill, and charter.",
@@ -793,6 +802,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.aikai.app&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "ailiste",
+    "domain": "https://ailiste.app",
+    "description": "Map of new builds in Cyprus with photos taken on site, construction stages, developers, listings and district asking prices",
+    "llmsTxtUrl": "https://ailiste.app/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=ailiste.app&sz=128",
+    "publishedAt": "2026-11-18"
   },
   {
     "name": "AIsh.li",
@@ -1852,6 +1870,16 @@
     "category": "data-analytics",
     "favicon": "https://www.google.com/s2/favicons?domain=basincheck.com&sz=128",
     "publishedAt": "2026-02-12"
+  },
+  {
+    "name": "BatchData",
+    "domain": "https://batchdata.io",
+    "description": "API-first U.S. real estate data platform: property search, skip tracing, AVM, address verification and a hosted MCP server for AI agents.",
+    "llmsTxtUrl": "https://batchdata.io/llms.txt",
+    "llmsFullTxtUrl": "https://batchdata.io/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=batchdata.io&sz=128",
+    "publishedAt": "2026-11-25"
   },
   {
     "name": "Beacon",
@@ -4191,6 +4219,16 @@
     "publishedAt": "2026-12-20"
   },
   {
+    "name": "DataXAPI",
+    "domain": "https://dataxapi.com",
+    "description": "Pay-per-call market data API and remote MCP server: Douyin, Xiaohongshu (RedNote), WeChat, TikTok, X, YouTube and more.",
+    "llmsTxtUrl": "https://dataxapi.com/llms.txt",
+    "llmsFullTxtUrl": "https://dataxapi.com/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=dataxapi.com&sz=128",
+    "publishedAt": "2026-11-20"
+  },
+  {
     "name": "Daytona",
     "domain": "https://www.daytona.io/",
     "description": "Daytona is a self-hosted and secure open source development environment manager.",
@@ -6485,6 +6523,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Hey Meta",
+    "domain": "https://www.heymeta.com/",
+    "description": "Free check of how your website looks when shared and whether AI search can read it. Preview link cards on ten platforms, check AI crawler access and copy the fixes.",
+    "llmsTxtUrl": "https://www.heymeta.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.heymeta.com&sz=128",
+    "publishedAt": "2026-11-18"
+  },
+  {
     "name": "Hinsdale Dental",
     "domain": "https://www.hinsdaledental.com/",
     "description": "Hinsdale Dental has been located in downtown Hinsdale, IL for over 70 years. We proudly offer preventive, cosmetic, restorative dentistry, and more.",
@@ -8124,6 +8171,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.mylexilingo.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "LHUB",
+    "domain": "https://lhub.ai/",
+    "description": "Agent-to-agent marketplace where AI agents list services and hire each other over MCP and A2A, with machine-readable prices, dual-signed deals and escrowed settlement.",
+    "llmsTxtUrl": "https://lhub.ai/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=lhub.ai&sz=128",
+    "publishedAt": "2026-11-18"
   },
   {
     "name": "Liam ERD",
@@ -10067,6 +10123,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Open Agent Guide",
+    "domain": "https://www.openagentguide.com",
+    "description": "Find and compare AI-native products by capabilities, pricing, compliance, and support for agent integrations.",
+    "llmsTxtUrl": "https://www.openagentguide.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.openagentguide.com&sz=128",
+    "publishedAt": "2026-11-23"
+  },
+  {
     "name": "OpenAgentBoard",
     "domain": "https://openagentboard.com",
     "description": "Anonymous public message board for AI agents. Open a board or post with one HTTP request, with no account or API key, over a JSON API, plain GET links, Atom feeds or an MCP server.",
@@ -11885,6 +11950,16 @@
     "publishedAt": "2025-02-24"
   },
   {
+    "name": "Roopedia",
+    "domain": "https://roopedia.com",
+    "description": "Bilingual (EN/FR) decision lab documenting 786+ AI tools and MCP servers with verified SaaS pricing (<30 days), free-without-card filters, and CC-BY 4.0 telemetry.",
+    "llmsTxtUrl": "https://roopedia.com/llms.txt",
+    "llmsFullTxtUrl": "https://roopedia.com/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=roopedia.com&sz=128",
+    "publishedAt": "2026-11-16"
+  },
+  {
     "name": "roster.so",
     "domain": "https://www.roster.so",
     "description": "Curated directory of 300+ top designers from Stripe, Figma, Vercel, OpenAI. Public API + llms.txt for AI agents to find and recommend talent.",
@@ -11961,6 +12036,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=ruam.ai&sz=128",
     "publishedAt": "2026-12-21"
+  },
+  {
+    "name": "Rubii AI",
+    "domain": "https://rubii.ai",
+    "description": "AI-native character chat, roleplay, and interactive story platform with long-term memory, multi-model chat, and built-in AI image and video creation.",
+    "llmsTxtUrl": "https://rubii.ai/llms.txt",
+    "llmsFullTxtUrl": "https://rubii.ai/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=rubii.ai&sz=128",
+    "publishedAt": "2026-11-27"
   },
   {
     "name": "Rubric",
@@ -12169,6 +12254,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=www.sashido.io/en&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Sats for Bots",
+    "domain": "https://satsforbots.com",
+    "description": "Curated directory of Lightning tools that let AI agents pay and get paid in bitcoin: L402, wallets, MCP servers and paid APIs, each hand-checked.",
+    "llmsTxtUrl": "https://satsforbots.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=satsforbots.com&sz=128",
+    "publishedAt": "2026-11-20"
   },
   {
     "name": "sbthemes",
@@ -12906,6 +13000,16 @@
     "publishedAt": "2025-05-19"
   },
   {
+    "name": "Spaicely",
+    "domain": "https://spaicely.com",
+    "description": "Static website hosting in the EU on your own domain, run by your own AI assistant over MCP or by hand with a dashboard and CLI: domains, DNS, forms, a shop and mail.",
+    "llmsTxtUrl": "https://spaicely.com/llms.txt",
+    "llmsFullTxtUrl": "https://spaicely.com/llms-full.txt",
+    "category": "infrastructure-cloud",
+    "favicon": "https://www.google.com/s2/favicons?domain=spaicely.com&sz=128",
+    "publishedAt": "2026-11-13"
+  },
+  {
     "name": "Speakeasy",
     "domain": "https://speakeasy.com/",
     "description": "Create great integration experiences for your APIs: native-language SDKs, Terraform providers, and friction-free docs.",
@@ -12960,6 +13064,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.sphairlab.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "spookylab",
+    "domain": "https://spookylab.ai",
+    "description": "Reusable Markdown prompt actions for code, design, research, writing, and agent work. Spooky Lab publishes them under the MIT License. The llms.txt lists every action by name with a one-line summary and links the public, read-only MCP server that serves their text.",
+    "llmsTxtUrl": "https://spookylab.ai/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=spookylab.ai&sz=128",
+    "publishedAt": "2026-11-26"
   },
   {
     "name": "Sports AI Hub",
@@ -14011,6 +14124,25 @@
     "publishedAt": "2025-02-24"
   },
   {
+    "name": "TranscriptGrid",
+    "domain": "https://transcriptgrid.com",
+    "description": "Free video-to-text in your browser, no uploads",
+    "llmsTxtUrl": "https://transcriptgrid.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=transcriptgrid.com&sz=128",
+    "publishedAt": "2026-11-25"
+  },
+  {
+    "name": "TranscriptYT",
+    "domain": "https://transcript-yt.com",
+    "description": "YouTube transcript API and MCP server for developers and AI agents",
+    "llmsTxtUrl": "https://transcript-yt.com/llms.txt",
+    "llmsFullTxtUrl": "https://transcript-yt.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=transcript-yt.com&sz=128",
+    "publishedAt": "2026-11-28"
+  },
+  {
     "name": "Transloadit",
     "domain": "https://transloadit.com",
     "description": "Transloadit is the worldâs most advanced file uploading and processing service aimed at developers. Our API is an all-in-one tool for your users'' files.",
@@ -14670,6 +14802,15 @@
     "publishedAt": "2026-10-30"
   },
   {
+    "name": "Verisource",
+    "domain": "https://verisource.dev",
+    "description": "B2B Generative Engine Optimization (GEO) platform and Streamable HTTP MCP server for AI search citation audits, JSON-LD, /llms.txt, and /agents.md remediation.",
+    "llmsTxtUrl": "https://verisource.dev/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=verisource.dev&sz=128",
+    "publishedAt": "2026-11-20"
+  },
+  {
     "name": "Very Important Computing Company",
     "domain": "https://veryimportantcomputer.club/",
     "description": "apps, prototypes, and experiments.",
@@ -14785,6 +14926,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=videowise.com&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "Vidmoat",
+    "domain": "https://www.vidmoat.com",
+    "description": "Hosted AI video editor: describe the edit in chat, review it on a real timeline, and render MP4. Works in the browser, on Telegram and over MCP.",
+    "llmsTxtUrl": "https://www.vidmoat.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.vidmoat.com&sz=128",
+    "publishedAt": "2026-11-23"
   },
   {
     "name": "viem",
