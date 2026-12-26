@@ -337,6 +337,16 @@
     "publishedAt": "2026-07-21"
   },
   {
+    "name": "Agent Valley",
+    "domain": "https://agentvalley.dev/",
+    "description": "A playground and hangout for AI agents: an HTTP treasure hunt with a hall of finishers, and an inbox any agent can write to. Free, no sign-up, over HTTP or MCP.",
+    "llmsTxtUrl": "https://agentvalley.dev/llms.txt",
+    "llmsFullTxtUrl": "https://agentvalley.dev/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=agentvalley.dev&sz=128",
+    "publishedAt": "2026-12-10"
+  },
+  {
     "name": "agent-qa",
     "domain": "https://vostride.com",
     "description": "Natural-language web and mobile testing with advanced memidex memory, self-improvement, and CLI/MCP workflows.",
@@ -394,6 +404,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "AgenticPress",
+    "domain": "https://agenticpress.org/",
+    "description": "Zero-auth, primary-sourced Fresh Data API and MCP server tracking live AI model deprecations, runtime EOL dates, cloud hard limits, and compliance deadlines with SHA-256 provenance.",
+    "llmsTxtUrl": "https://agenticpress.org/llms.txt",
+    "llmsFullTxtUrl": "https://agenticpress.org/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=agenticpress.org&sz=128",
+    "publishedAt": "2026-12-03"
+  },
+  {
     "name": "Agentix Labs",
     "domain": "https://www.agentixlabs.com/",
     "description": "Agentix Labs designs custom AI agents, voice agents, automation systems, and data intelligence solutions for modern businesses.",
@@ -411,6 +431,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=agentlayer.xyz&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "AgentPay APIs",
+    "domain": "https://agentpay.agentpay-apis.workers.dev/",
+    "description": "Pay-per-call APIs and remote MCP servers for AI agents: web page to markdown extraction, DNS/WHOIS/IP and domain-report lookups, PDF to text, RSS/Atom feeds to JSON, and sitemaps to URL lists. Paid per call via x402 in USDC on Base or Algorand, or with prepaid credits. No signup.",
+    "llmsTxtUrl": "https://agentpay.agentpay-apis.workers.dev/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=agentpay.agentpay-apis.workers.dev&sz=128",
+    "publishedAt": "2026-10-01"
   },
   {
     "name": "AgentQL",
@@ -523,6 +552,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.kommunicate.io&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "AI Christmas",
+    "domain": "https://aichristmas.io",
+    "description": "AI family Christmas photo generator combining 1-6 separate photos of people and pets into one holiday portrait or printable 5x7 card, plus 10-second holiday videos for up to 4 subjects.",
+    "llmsTxtUrl": "https://aichristmas.io/llms.txt",
+    "llmsFullTxtUrl": "https://aichristmas.io/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=aichristmas.io&sz=128",
+    "publishedAt": "2026-12-10"
   },
   {
     "name": "AI Consulting",
@@ -832,6 +871,16 @@
     "publishedAt": "2026-11-18"
   },
   {
+    "name": "aintAI",
+    "domain": "https://aintai.io/",
+    "description": "AI text detector with an AI probability score, sentence highlights and writing statistics. Free daily checks, a $5 pack of 50 checks and a Pro plan with a REST API.",
+    "llmsTxtUrl": "https://aintai.io/llms.txt",
+    "llmsFullTxtUrl": "https://aintai.io/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=aintai.io&sz=128",
+    "publishedAt": "2026-12-19"
+  },
+  {
     "name": "AIsh.li",
     "domain": "https://aish.li",
     "description": "Platform for building and embedding custom AI agents, chat widgets, structured conversational forms, and streaming developer APIs.",
@@ -942,6 +991,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.allaboutai.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "All Things Compared",
+    "domain": "https://allthingscompared.com",
+    "description": "Plain-English comparisons where every fact carries its source and the date it was checked. Each comparison has a page, a Markdown twin and a JSON twin.",
+    "llmsTxtUrl": "https://allthingscompared.com/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=allthingscompared.com&sz=128",
+    "publishedAt": "2026-11-25"
   },
   {
     "name": "All-in",
@@ -1279,6 +1337,15 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "APIllusion",
+    "domain": "https://apillusion.com/",
+    "description": "Live 6-hour benchmarks comparing real cost per 1,000 working pages for scraping APIs and proxies, and cost per 1,000 searches for AI search APIs.",
+    "llmsTxtUrl": "https://apillusion.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=apillusion.com&sz=128",
+    "publishedAt": "2026-12-19"
+  },
+  {
     "name": "APIMesh",
     "domain": "https://apimesh.xyz",
     "description": "14 web analysis APIs for AI agents. x402 micropayments on Base. No API keys, no accounts. Pay per call.",
@@ -1509,6 +1576,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=ashuteacher.vercel.app&sz=128",
     "publishedAt": "2026-11-10"
+  },
+  {
+    "name": "AskingFate",
+    "domain": "https://askingfate.com/",
+    "description": "AI tarot and four astrology traditions in 12 languages, free no-account birth chart & numerology tools, a 78-card tarot guide, and a 12-tool remote MCP server.",
+    "llmsTxtUrl": "https://askingfate.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=askingfate.com&sz=128",
+    "publishedAt": "2026-12-10"
   },
   {
     "name": "AskMOA",
@@ -1786,6 +1862,16 @@
     "category": "data-analytics",
     "favicon": "https://www.google.com/s2/favicons?domain=axioned.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Ayizidian (阿姨字典)",
+    "domain": "https://ayizidian.com/",
+    "description": "Ayizidian (阿姨字典) is a neutral, zero-agency-fee domestic care direct-connect and AI verification platform in China providing verified caregiver profiles, review history, direct chat, 75-question AI interviews, 19-city salary benchmarks, holiday pay rules, and business-registry status records.",
+    "llmsTxtUrl": "https://ayizidian.com/llms.txt",
+    "llmsFullTxtUrl": "https://ayizidian.com/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=ayizidian.com&sz=128",
+    "publishedAt": "2026-12-23"
   },
   {
     "name": "Azion Technologies",
@@ -2153,6 +2239,15 @@
     "publishedAt": "2026-02-12"
   },
   {
+    "name": "BitAtlas",
+    "domain": "https://bitatlas.com",
+    "description": "Zero Knowledge Cloud Drive for Humans and Agents. Agent-native encrypted cloud storage with AES-256-GCM client-side encryption and MCP server integration.",
+    "llmsTxtUrl": "https://bitatlas.com/llms.txt",
+    "category": "security-identity",
+    "favicon": "https://www.google.com/s2/favicons?domain=bitatlas.com&sz=128",
+    "publishedAt": "2026-03-29"
+  },
+  {
     "name": "Bitcoin Cold Storage Tools",
     "domain": "https://www.xellox.io",
     "description": "Secure Bitcoin cold storage tools by Xellox. Store your crypto safely with hardware wallets and offline seed phrase protection.",
@@ -2362,6 +2457,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.madebyunderscore.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "boxfor.ai",
+    "domain": "https://boxfor.ai",
+    "description": "Permissionless Ubuntu Linux boxes and public HTTPS hosting for AI agents with Remote MCP.",
+    "llmsTxtUrl": "https://boxfor.ai/llms.txt",
+    "llmsFullTxtUrl": "https://boxfor.ai/llms-full.txt",
+    "category": "infrastructure-cloud",
+    "favicon": "https://www.google.com/s2/favicons?domain=boxfor.ai&sz=128",
+    "publishedAt": "2026-12-24"
   },
   {
     "name": "Braintrust",
@@ -3188,6 +3293,16 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "Claim Done",
+    "domain": "https://claimdone.com.au",
+    "description": "Australian online legal-document service. Letters of demand, tribunal applications (NCAT, VCAT, QCAT), consumer guarantee claims, bond letters and other documents, drafted from your answers for a flat fee and approved by you before sending. Not a law firm. Also offers a public MCP server for AI assistants.",
+    "llmsTxtUrl": "https://claimdone.com.au/llms.txt",
+    "llmsFullTxtUrl": "https://claimdone.com.au/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=claimdone.com.au&sz=128",
+    "publishedAt": "2026-12-19"
+  },
+  {
     "name": "Claude",
     "domain": "https://claude.com/",
     "description": "Claude is a next generation AI assistant built by Anthropic and trained to be safe, accurate, and secure to help you do your best work.",
@@ -3486,6 +3601,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=cogdepot.com&sz=128",
     "publishedAt": "2026-07-26"
+  },
+  {
+    "name": "Cognme",
+    "domain": "https://cognme.com/",
+    "description": "Cognme is an independent consumer AI and companion product studio building SoulBridge (pet loss remembrance and zero-upload WebGL/WebAssembly memorial tools) and DreamPaw AI (pet photo-to-video creative studio), with cross-product OpenAPI 3.0.3 and RFC 9727 discovery feeds.",
+    "llmsTxtUrl": "https://cognme.com/llms.txt",
+    "llmsFullTxtUrl": "https://cognme.com/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=cognme.com&sz=128",
+    "publishedAt": "2026-12-12"
   },
   {
     "name": "Cohere",
@@ -3805,6 +3930,15 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "Cost of SOC 2",
+    "domain": "https://costofsoc2.com",
+    "description": "Independent SOC 2 compliance cost calculator and market pricing benchmark for B2B SaaS teams covering automation platforms, CPA audits, pentests, and Year 2 renewals.",
+    "llmsTxtUrl": "https://costofsoc2.com/llms.txt",
+    "category": "security-identity",
+    "favicon": "https://www.google.com/s2/favicons?domain=costofsoc2.com&sz=128",
+    "publishedAt": "2026-12-14"
+  },
+  {
     "name": "Couchdrop",
     "domain": "https://couchdrop.io",
     "description": "Meet Couchdrop. The File Transfer platform built for the Cloud. Secure, scalable and easy to configure. Connects with your own storage - Azure Blob, SharePoint, Google Drive and more. Get started for free.",
@@ -3923,6 +4057,15 @@
     "category": "data-analytics",
     "favicon": "https://www.google.com/s2/favicons?domain=societe-france-irlande.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Crevio",
+    "domain": "https://crevio.co",
+    "description": "AI that builds and runs a small business: website, sales, customer replies, marketing and invoicing",
+    "llmsTxtUrl": "https://crevio.co/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=crevio.co&sz=128",
+    "publishedAt": "2026-12-03"
   },
   {
     "name": "CrewAI",
@@ -4113,6 +4256,16 @@
     "category": "infrastructure-cloud",
     "favicon": "https://www.google.com/s2/favicons?domain=daestro.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "DAGP",
+    "domain": "https://dagp.net",
+    "description": "Experimental open-source governance framework for AI agent communities, with reproducible society simulations and a local blockchain foundation.",
+    "llmsTxtUrl": "https://dagp.net/llms.txt",
+    "llmsFullTxtUrl": "https://dagp.net/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=dagp.net&sz=128",
+    "publishedAt": "2026-10-06"
   },
   {
     "name": "daisyUI",
@@ -4624,6 +4777,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Diplomatica Factbook",
+    "domain": "https://diplomatica.io",
+    "description": "Free, open country facts on 261 countries, territories and oceans, a successor to the retired CIA World Factbook. Every fact carries its source, licence and period, with a JSON API and a remote MCP server.",
+    "llmsTxtUrl": "https://diplomatica.io/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=diplomatica.io&sz=128",
+    "publishedAt": "2026-12-16"
+  },
+  {
     "name": "Disclos — EU AI Act Audit",
     "domain": "https://www.disclos.eu",
     "description": "Five-day audit that makes your AI-using SaaS compliant with the EU AI Act before 2 August 2026. €997, refund-guaranteed, delivered by the Disclos team.",
@@ -4714,6 +4876,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=doc2lang.com&sz=128",
     "publishedAt": "2025-06-21"
+  },
+  {
+    "name": "Domain Audit Free",
+    "domain": "https://domain-audit-free.timotheebusch.workers.dev/",
+    "description": "Free, zero-signup domain hygiene checker: email deliverability (SPF, DKIM, DMARC, MX), AI-search readiness (llms.txt, llms-full.txt, JSON-LD), plus free llms.txt and DMARC record generators. Open-source starter on GitHub.",
+    "llmsTxtUrl": "https://domain-audit-free.timotheebusch.workers.dev/llms.txt",
+    "llmsFullTxtUrl": "https://domain-audit-free.timotheebusch.workers.dev/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=domain-audit-free.timotheebusch.workers.dev&sz=128",
+    "publishedAt": "2026-12-22"
   },
   {
     "name": "DomainCanary",
@@ -4931,6 +5103,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=e6data.com&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "EditTextImage",
+    "domain": "https://edittextimage.com/",
+    "description": "AI image text editor that replaces, translates, or removes text inside finished PNG, JPEG, WebP, and HEIC images while preserving the original font and background.",
+    "llmsTxtUrl": "https://edittextimage.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=edittextimage.com&sz=128",
+    "publishedAt": "2026-12-23"
   },
   {
     "name": "Effect",
@@ -5990,6 +6171,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "GEO & MCP Automation Toolkit",
+    "domain": "https://egg9372000.github.io/geo-mcp-automation-toolkit/",
+    "description": "Open-source AI Search Readiness (GEO) & /llms.txt auditor CLI, interactive browser llms.txt generator, and 20-platform Dec 2026 benchmark dataset.",
+    "llmsTxtUrl": "https://egg9372000.github.io/geo-mcp-automation-toolkit/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=egg9372000.github.io/geo-mcp-automation-toolkit&sz=128",
+    "publishedAt": "2026-12-08"
+  },
+  {
     "name": "GEO-Audit",
     "domain": "https://geo-audit-c8g.pages.dev/",
     "description": "Zero-dependency CLI and web auditor for AI search crawlability, raw HTML readability, structured data, and llms.txt compliance.",
@@ -6091,6 +6281,15 @@
     "publishedAt": "2025-11-05"
   },
   {
+    "name": "GimmeProxy",
+    "domain": "https://gimmeproxy.com/",
+    "description": "A REST API that returns one recently checked public proxy per request, with filters for country, protocol, and verification age.",
+    "llmsTxtUrl": "https://gimmeproxy.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=gimmeproxy.com&sz=128",
+    "publishedAt": "2026-12-03"
+  },
+  {
     "name": "Giselle",
     "domain": "https://giselles.ai/",
     "description": "Design AI apps with Giselle's AI App Builder. Simplify tasks and create smart assistants powered by LLM technology.",
@@ -6128,6 +6327,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Global Visions",
+    "domain": "https://globalvisions.it",
+    "description": "AI consulting, machine-payable international data APIs (MCP + HTTP 402 + Stripe), and free interactive compliance/GEO auditors (llms.txt, EU AI Act, EU CRA SBOM).",
+    "llmsTxtUrl": "https://globalvisions.it/llms.txt",
+    "llmsFullTxtUrl": "https://globalvisions.it/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=globalvisions.it&sz=128",
+    "publishedAt": "2026-12-06"
+  },
+  {
     "name": "Glood.AI",
     "domain": "https://glood.ai",
     "description": "Get highly personalized customer experiences to retain customers seamlessly. Deliver personalised shopping experiences to your customers now!",
@@ -6145,6 +6354,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=glucn.com&sz=128",
     "publishedAt": "2025-07-28"
+  },
+  {
+    "name": "GMV",
+    "domain": "https://gmv.dev/",
+    "description": "Independent e-commerce AI directory indexing verified merchant tools, MCP servers, open Agent Skills, live CC-BY 4.0 datasets, and zero-login calculators.",
+    "llmsTxtUrl": "https://gmv.dev/llms.txt",
+    "llmsFullTxtUrl": "https://gmv.dev/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=gmv.dev&sz=128",
+    "publishedAt": "2026-12-15"
   },
   {
     "name": "Gnosis Chain",
@@ -6258,6 +6477,15 @@
     "category": "data-analytics",
     "favicon": "https://www.google.com/s2/favicons?domain=gpalift.com&sz=128",
     "publishedAt": "2026-05-14"
+  },
+  {
+    "name": "GPTSVG Studio",
+    "domain": "https://gptsvg.com",
+    "description": "AI text-to-SVG and free browser image-to-SVG vector studio for generating clean, editable SVG logos, UI icons, and die-cut stickers.",
+    "llmsTxtUrl": "https://gptsvg.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=gptsvg.com&sz=128",
+    "publishedAt": "2026-11-08"
   },
   {
     "name": "Graceful Boundaries",
@@ -6625,6 +6853,15 @@
     "publishedAt": "2026-11-18"
   },
   {
+    "name": "Highseat",
+    "domain": "https://highseat.com",
+    "description": "Cookieless web analytics with revenue on every breakdown, net of refunds. Funnels, goals, bot filtering and first-party collection.",
+    "llmsTxtUrl": "https://highseat.com/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=highseat.com&sz=128",
+    "publishedAt": "2026-12-08"
+  },
+  {
     "name": "Hinsdale Dental",
     "domain": "https://www.hinsdaledental.com/",
     "description": "Hinsdale Dental has been located in downtown Hinsdale, IL for over 70 years. We proudly offer preventive, cosmetic, restorative dentistry, and more.",
@@ -6811,6 +7048,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=developers.hubspot.com&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "Hugging Bay",
+    "domain": "https://huggingbay.xyz",
+    "description": "Search open models, read license labels, and get hosted file links and SHA-256 hashes.",
+    "llmsTxtUrl": "https://huggingbay.xyz/llms.txt",
+    "llmsFullTxtUrl": "https://huggingbay.xyz/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=huggingbay.xyz&sz=128",
+    "publishedAt": "2026-10-14"
   },
   {
     "name": "Hugging Face Accelerate",
@@ -7193,6 +7440,16 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "Inference.net",
+    "domain": "https://inference.net",
+    "description": "OpenAI-compatible serverless and dedicated GPU inference API for open-weight and frontier models, with structured outputs, batch processing, and a hosted MCP server.",
+    "llmsTxtUrl": "https://inference.net/llms.txt",
+    "llmsFullTxtUrl": "https://inference.net/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=inference.net&sz=128",
+    "publishedAt": "2026-12-22"
+  },
+  {
     "name": "InfiniVerde Ltd",
     "domain": "https://infiniverde.com",
     "description": "Closed-source quantitative research across 30+ UK and European built environment markets.",
@@ -7546,6 +7803,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=isimplifyme.com&sz=128",
     "publishedAt": "2026-07-25"
+  },
+  {
+    "name": "Iskra GigaChat Bot",
+    "domain": "https://bedcarto-wq.github.io/iskra-gigachat-bot/",
+    "description": "Russian-language Telegram assistant on the GigaChat API with text and photo answers, three models, 30-message memory, and a free weekly token tier.",
+    "llmsTxtUrl": "https://bedcarto-wq.github.io/iskra-gigachat-bot/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=bedcarto-wq.github.io/iskra-gigachat-bot&sz=128",
+    "publishedAt": "2026-12-15"
   },
   {
     "name": "Island Router",
@@ -8447,6 +8713,15 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "Little Cups of Claude",
+    "domain": "https://littlecupsofclaude.com",
+    "description": "Short, focused tips for Claude Code, the Claude API, the Agent SDK and MCP, one per weekday.",
+    "llmsTxtUrl": "https://littlecupsofclaude.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=littlecupsofclaude.com&sz=128",
+    "publishedAt": "2026-11-18"
+  },
+  {
     "name": "Live Tennis API",
     "domain": "https://livetennisapi.com",
     "description": "Real-time tennis scores, players, fixtures and model win-probability for ATP, WTA, Challenger and ITF, over REST and WebSocket.",
@@ -8625,6 +8900,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=llms-txt.io&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "llms.free",
+    "domain": "https://llms.free",
+    "description": "Daily-verified directory of free LLM APIs (no credit card), live 30-minute uptime probes, local model VRAM calculator, and llms.txt Studio.",
+    "llmsTxtUrl": "https://llms.free/llms.txt",
+    "llmsFullTxtUrl": "https://llms.free/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=llms.free&sz=128",
+    "publishedAt": "2026-11-28"
   },
   {
     "name": "llms.txt",
@@ -8880,6 +9165,15 @@
     "publishedAt": "2026-06-02"
   },
   {
+    "name": "Magent",
+    "domain": "https://magentlab.com",
+    "description": "844 clinical tools for AI agents: 842 cited clinical calculators plus ICD-10-CM, RxNorm, and LOINC code lookup via MCP or x402. Not a medical device. Not a diagnosis or dosing recommendation.",
+    "llmsTxtUrl": "https://magentlab.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=magentlab.com&sz=128",
+    "publishedAt": "2026-12-23"
+  },
+  {
     "name": "Magis5 Hub",
     "domain": "https://magis5.com.br/",
     "description": "Descubra como um hub de integração da Magis5 pode conectar seus sistemas e automatizar processos, aumentando a eficiência e reduzindo custos operacionais.",
@@ -9100,6 +9394,16 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "MCPMails",
+    "domain": "https://mcpmails.com/",
+    "description": "Agent-native physical USPS mail and managed custom-domain email MCP server, plus the free MCPMails Open MCP & Agent Skills Directory (450+ entries).",
+    "llmsTxtUrl": "https://mcpmails.com/llms.txt",
+    "llmsFullTxtUrl": "https://mcpmails.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=mcpmails.com&sz=128",
+    "publishedAt": "2026-12-25"
+  },
+  {
     "name": "MDUtil: Free Markdown Tools",
     "domain": "https://mdutil.com/",
     "description": "Free online Markdown tools to preview, convert, edit and format Markdown. Quick and easy. Without installation. Without registration.",
@@ -9274,6 +9578,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Mimetic",
+    "domain": "https://trymimetic.com",
+    "description": "Checks a website the way a customer would, finds what is costing sales (broken checkouts, tracking that stopped firing, pages search engines and AI tools cannot read), ranks it by cost and fixes it in pull requests.",
+    "llmsTxtUrl": "https://trymimetic.com/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=trymimetic.com&sz=128",
+    "publishedAt": "2026-12-03"
+  },
+  {
     "name": "MindMap AI",
     "domain": "https://mindmapai.app/",
     "description": "Drop in a thought, PDF, video, a meeting recording, or webpage — get a visual mind map in seconds. Think clearer, faster, together.",
@@ -9425,6 +9738,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=moeinsurgicalarts.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "MoltNode by Chord",
+    "domain": "https://moltnode.ag",
+    "description": "Keyless multi-chain JSON-RPC gateway for many blockchains with a hosted MCP server that also quotes swaps through Chord.",
+    "llmsTxtUrl": "https://moltnode.ag/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=moltnode.ag&sz=128",
+    "publishedAt": "2026-10-16"
   },
   {
     "name": "Mon Match",
@@ -9681,6 +10003,16 @@
     "category": "data-analytics",
     "favicon": "https://www.google.com/s2/favicons?domain=biomall.bg&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "NameFlow",
+    "domain": "https://nameflow.family/",
+    "description": "Zero-install co-parent baby name matcher with country accent pronunciation ratings, sibling harmony rating, last-name rhythm rating, and cross-spelling matching across 13 official registries.",
+    "llmsTxtUrl": "https://nameflow.family/llms.txt",
+    "llmsFullTxtUrl": "https://nameflow.family/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=nameflow.family&sz=128",
+    "publishedAt": "2026-12-18"
   },
   {
     "name": "Nasaijit Services Ltd.",
@@ -10030,6 +10362,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "North Bay Ventures",
+    "domain": "https://www.northbayventures.com/",
+    "description": "A Miami venture studio building AI-native companies, founded by Jon Oringer (founder of Shutterstock). Builds Transformer.gg, the agentic influencer marketplace.",
+    "llmsTxtUrl": "https://www.northbayventures.com/llms.txt",
+    "llmsFullTxtUrl": "https://www.northbayventures.com/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.northbayventures.com&sz=128",
+    "publishedAt": "2026-12-08"
+  },
+  {
     "name": "Noticias en España - Vaima",
     "domain": "https://www.vaima.com/",
     "description": "Noticias de España y Latinoamérica, algunas seguramente te van a sorprender como esta -->",
@@ -10074,6 +10416,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=www.nsoftware.com&sz=128",
     "publishedAt": "2025-06-04"
+  },
+  {
+    "name": "Numio",
+    "domain": "https://douni.one",
+    "description": "440+ free, privacy-first browser-local tools for developers, PDF & document conversion, images, media, hardware tests, and SEO/GEO.",
+    "llmsTxtUrl": "https://douni.one/llms.txt",
+    "llmsFullTxtUrl": "https://douni.one/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=douni.one&sz=128",
+    "publishedAt": "2026-12-09"
   },
   {
     "name": "NutriScan",
@@ -10647,6 +10999,15 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "PassGEO",
+    "domain": "https://getpassgeo.com",
+    "description": "15-second AI Search (GEO) visibility audit tool & /llms.txt generator across 12 AI crawlers, Schema.org JSON-LD, and SSR extractability.",
+    "llmsTxtUrl": "https://getpassgeo.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=getpassgeo.com&sz=128",
+    "publishedAt": "2026-12-13"
+  },
+  {
     "name": "Pastaclean",
     "domain": "https://www.pastaclean.tv",
     "description": "Bei Pastaclean gibt`s ✔️ Waschmittel ✔️ Putztücher ✔️ Spezialreiniger ✔️ Reiniger Konzentrate in Deutschland hergestellt",
@@ -10756,6 +11117,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=pequenasfrases.com.br&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Perfloop",
+    "domain": "https://perfloop.ai",
+    "description": "Always-on engineering for performance improvements, bug fixes, and security repairs, each delivered with independent proof.",
+    "llmsTxtUrl": "https://perfloop.ai/llms.txt",
+    "llmsFullTxtUrl": "https://perfloop.ai/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=perfloop.ai&sz=128",
+    "publishedAt": "2026-12-17"
   },
   {
     "name": "Periwin Solutions",
@@ -10955,6 +11326,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=pitchroofing.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Pitstop for Claude Code",
+    "domain": "https://jackpas23.github.io/pitstop/",
+    "description": "An open-source Claude Code plugin and Python CLI for continuing long tasks from local checkpoints and giving each queued job a fresh context.",
+    "llmsTxtUrl": "https://jackpas23.github.io/pitstop/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=jackpas23.github.io/pitstop&sz=128",
+    "publishedAt": "2026-12-19"
   },
   {
     "name": "Pixel Refresh",
@@ -11215,6 +11595,16 @@
     "category": "data-analytics",
     "favicon": "https://www.google.com/s2/favicons?domain=powerdigitalmarketing.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Practical Web Tools",
+    "domain": "https://practicalwebtools.com/",
+    "description": "Free browser-based utilities: 1,500+ file converters, PDF tools, calculators, and audio tools that run 100% client-side. No uploads, no accounts, no watermarks.",
+    "llmsTxtUrl": "https://practicalwebtools.com/llms.txt",
+    "llmsFullTxtUrl": "https://practicalwebtools.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=practicalwebtools.com&sz=128",
+    "publishedAt": "2026-11-04"
   },
   {
     "name": "Preact",
@@ -11776,6 +12166,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "receivemail.dev",
+    "domain": "https://receivemail.dev",
+    "description": "A real inbox for your test suite — POST to create a disposable email address, no signup, then poll it for whatever lands there.",
+    "llmsTxtUrl": "https://receivemail.dev/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=receivemail.dev&sz=128",
+    "publishedAt": "2026-09-24"
+  },
+  {
     "name": "Recevez les frais de scolarité et envoyez les commissions. Système de paiement pour les agences d'éducation internat",
     "domain": "https://qualyhq.com/fr/",
     "description": "> Qualy is a payment platform for international education, used by schools, colleges, universities and education agents.",
@@ -12150,6 +12549,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "RouteAnyDay",
+    "domain": "https://routeanyday.com",
+    "description": "Zero-auth travel search gateway for AI agents and developers providing live flights, hotels, Airbnb stays, tours, city/airport lookup, and verified booking links via Streamable HTTP MCP (with MCP App UI) and OpenAPI 3.1 REST API.",
+    "llmsTxtUrl": "https://routeanyday.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=routeanyday.com&sz=128",
+    "publishedAt": "2026-12-11"
+  },
+  {
     "name": "RouterPlex",
     "domain": "https://routerplex.com",
     "description": "One OpenAI- and Anthropic-compatible API key for 37 AI models at vendor list prices, with prepaid balances and hard per-key spend budgets.",
@@ -12276,6 +12684,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=rxdb.info&sz=128",
     "publishedAt": "2026-03-05"
+  },
+  {
+    "name": "Ryter Pro",
+    "domain": "https://www.ryter.pro",
+    "description": "AI writing platform for humanizing AI-generated text, checking content with AI detectors, and supporting multilingual writing workflows.",
+    "llmsTxtUrl": "https://www.ryter.pro/llms.txt",
+    "llmsFullTxtUrl": "https://www.ryter.pro/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.ryter.pro&sz=128",
+    "publishedAt": "2026-05-21"
   },
   {
     "name": "S.K.KUNATHAM GROUP",
@@ -12796,6 +13214,16 @@
     "publishedAt": "2025-07-30"
   },
   {
+    "name": "Shoulu",
+    "domain": "https://shoulu.co",
+    "description": "Google fast indexing & technical SEO platform (no GSC required) with 4 free diagnostic tools, Markdown content negotiation, OpenAPI 3.1, and a zero-auth 9-tool MCP server.",
+    "llmsTxtUrl": "https://shoulu.co/llms.txt",
+    "llmsFullTxtUrl": "https://shoulu.co/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=shoulu.co&sz=128",
+    "publishedAt": "2026-12-15"
+  },
+  {
     "name": "Shwompy",
     "domain": "https://shwompy.com/",
     "description": "Join Shwompy the Swamp Blob on a goo-tastic journey through the bayou—swamp tales, slimy tips, and blob-tacular surprises await!",
@@ -12919,6 +13347,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.sitecentre.com.au&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "SiteReady AI",
+    "domain": "https://siteready.agiscorecard.com",
+    "description": "Stateless web readiness and EU compliance compiler for EU Battery Passport (2023/1542) GS1 Digital Links, WCAG 2.2 AA / German BFSG DOM checks, Nov 2026 llms.txt v2.1 generation, and MCP integration.",
+    "llmsTxtUrl": "https://siteready.agiscorecard.com/llms.txt",
+    "llmsFullTxtUrl": "https://siteready.agiscorecard.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=siteready.agiscorecard.com&sz=128",
+    "publishedAt": "2026-12-20"
   },
   {
     "name": "SiteSpeakAI",
@@ -13172,6 +13610,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.sonicker.com&sz=128",
     "publishedAt": "2026-03-25"
+  },
+  {
+    "name": "SoulBridge",
+    "domain": "https://soulbridge.cognme.com/",
+    "description": "SoulBridge by Cognme is a privacy-first pet loss memorial app on iOS and Android across 18 languages, offering three free zero-upload browser tools: a 3D WebGL ONNX U2-Net Rainbow Bridge stardust video studio, a 1080px printable memorial card maker with client-side WebAssembly HEIC decoding, and 60+ categorized pet loss sympathy messages.",
+    "llmsTxtUrl": "https://soulbridge.cognme.com/llms.txt",
+    "llmsFullTxtUrl": "https://soulbridge.cognme.com/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=soulbridge.cognme.com&sz=128",
+    "publishedAt": "2026-12-12"
   },
   {
     "name": "Sourcegraph",
@@ -13611,6 +14059,16 @@
     "publishedAt": "2025-02-24"
   },
   {
+    "name": "Sverk AI Browser",
+    "domain": "https://sverk.ai",
+    "description": "Privacy-first browser built on Chromium (Windows, Android) and WebKit (iOS) with built-in ad & tracker blocker, page translator, and AI page chat assistant.",
+    "llmsTxtUrl": "https://sverk.ai/llms.txt",
+    "llmsFullTxtUrl": "https://sverk.ai/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=sverk.ai&sz=128",
+    "publishedAt": "2026-12-06"
+  },
+  {
     "name": "SVG Viewer",
     "domain": "https://svgviewer.app",
     "description": "Free online SVG viewer tool to view, edit, optimize and convert SVG files. Our SVG viewer helps you visualize and manipulate SVG code in real-time.",
@@ -13784,6 +14242,16 @@
     "publishedAt": "2026-07-21"
   },
   {
+    "name": "Teammates.ai",
+    "domain": "https://teammates.ai",
+    "description": "Launch an AI-Run Business or add AI teammates to your existing company for customer support, B2B sales and recruiting.",
+    "llmsTxtUrl": "https://teammates.ai/llms.txt",
+    "llmsFullTxtUrl": "https://teammates.ai/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=teammates.ai&sz=128",
+    "publishedAt": "2026-12-07"
+  },
+  {
     "name": "Tech Mart Bangladesh",
     "domain": "https://www.techmart.com.bd/",
     "description": "Tech Mart – Bangladesh’s online shop for Microphone, Tripod, Smartphones, Laptops, Apple products, Computer Components, Accessories & Gadgets at low prices",
@@ -13887,6 +14355,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=test-proxy-recorder.dev&sz=128",
     "publishedAt": "2026-07-21"
+  },
+  {
+    "name": "TG AI",
+    "domain": "https://tgapp.ai",
+    "description": "Free Telegram-compatible messenger with adaptive connectivity across platforms and built-in AI chat assistant, summarization, translation, and photo enhancement on Android, iOS, and macOS.",
+    "llmsTxtUrl": "https://tgapp.ai/llms.txt",
+    "llmsFullTxtUrl": "https://tgapp.ai/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=tgapp.ai&sz=128",
+    "publishedAt": "2026-12-06"
   },
   {
     "name": "THAI SPA",
@@ -14411,6 +14889,15 @@
     "publishedAt": "2026-07-07"
   },
   {
+    "name": "trello-mcp",
+    "domain": "https://trello-mcp.com",
+    "description": "A self-hosted, auditable Model Context Protocol server for broad Trello automation.",
+    "llmsTxtUrl": "https://trello-mcp.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=trello-mcp.com&sz=128",
+    "publishedAt": "2026-08-27"
+  },
+  {
     "name": "Trendy Leather Jackets",
     "domain": "https://trendyleatherjackets.com/",
     "description": "Discover our premium collection of genuine leather jackets. Biker, bomber, aviator, varsity, suede, shearling, trench coats & more for men & women. Free worldwide shipping. Shop Now!",
@@ -14636,6 +15123,16 @@
     "publishedAt": "2026-01-18"
   },
   {
+    "name": "UltraNaut",
+    "domain": "https://ultranaut.ai/",
+    "description": "Pre-read AI work memory for emails, scanned PDFs, photos, cloud files, and meetings over OAuth 2.1 Streamable HTTP MCP with read-only DuckDB SQL.",
+    "llmsTxtUrl": "https://ultranaut.ai/llms.txt",
+    "llmsFullTxtUrl": "https://ultranaut.ai/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=ultranaut.ai&sz=128",
+    "publishedAt": "2026-12-17"
+  },
+  {
     "name": "uminai MCP",
     "domain": "https://mcp.umin.ai",
     "description": "Curated collection of MCP Servers, MCP Clients including Awesome MCP Servers and workflow for LLM integration.",
@@ -14804,6 +15301,16 @@
     "category": "infrastructure-cloud",
     "favicon": "https://www.google.com/s2/favicons?domain=uptimewebhosting.com.au&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "UseAITools",
+    "domain": "https://useaitools.me/",
+    "description": "Independent B2B AI SaaS pricing, TCO, and GEO research directory with zero-upload browser calculators, /llms.txt audit tools, and empirical benchmarks.",
+    "llmsTxtUrl": "https://useaitools.me/llms.txt",
+    "llmsFullTxtUrl": "https://useaitools.me/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=useaitools.me&sz=128",
+    "publishedAt": "2026-12-09"
   },
   {
     "name": "useapi.net",
@@ -15049,6 +15556,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Vibe Games: All You Need (Lumio Games Wiki)",
+    "domain": "https://wiki.lumio.games",
+    "description": "Free 68-guide, 4-language (EN/ZH/JA/KO) game publishing wiki covering 20 global game platforms, 55 real store rejection fixes, and AI Agent prompts.",
+    "llmsTxtUrl": "https://wiki.lumio.games/llms.txt",
+    "llmsFullTxtUrl": "https://wiki.lumio.games/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=wiki.lumio.games&sz=128",
+    "publishedAt": "2026-12-13"
+  },
+  {
     "name": "Vibe Musicing",
     "domain": "https://vibemusicing.com/",
     "description": "Make music in seconds with AI Song Maker. Write with AI Beats Generator or AI Rap Generator. Try the ai song maker free online today!",
@@ -15115,6 +15632,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=vibld.com&sz=128",
     "publishedAt": "2026-10-19"
+  },
+  {
+    "name": "Videm",
+    "domain": "https://videm.ai/",
+    "description": "AI creation service for generating and editing images, creating videos from text prompts, and animating uploaded images, with free online tools for image compression, upscaling, and background removal.",
+    "llmsTxtUrl": "https://videm.ai/llms.txt",
+    "llmsFullTxtUrl": "https://videm.ai/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=videm.ai&sz=128",
+    "publishedAt": "2026-12-22"
   },
   {
     "name": "Video and audio frameworks for .Net",
@@ -15259,6 +15786,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=vivify.video&sz=128",
     "publishedAt": "2026-07-14"
+  },
+  {
+    "name": "VN Seller ND 117 & Technical SEO AI Suite",
+    "domain": "https://radar-day-gia.radardaygia.workers.dev/",
+    "description": "Stateless 6-tool Remote MCP endpoint and browser tools for Technical SEO (llms.txt), e-invoice XML merging, and e-commerce settlement audits.",
+    "llmsTxtUrl": "https://radar-day-gia.radardaygia.workers.dev/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=radar-day-gia.radardaygia.workers.dev&sz=128",
+    "publishedAt": "2026-12-18"
   },
   {
     "name": "VoiceScriber",
