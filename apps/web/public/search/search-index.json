@@ -99,6 +99,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "2 Week Notice Template",
+    "description": "Free client-side two-week resignation letter and email writer with instant copy plus Word and PDF export after four short questions, no signup required.",
+    "url": "/2-week-notice-template-llms-txt",
+    "content": "# 2 Week Notice Template\n\nFree client-side two-week resignation letter and email writer with instant copy plus Word and PDF export after four short questions, no signup required.\n\n## About llms.txt Implementation\n\nThe `/llms.txt` file at `https://2weeknoticetemplate.com/llms.txt` documents the free browser tool capabilities and downloadable export formats in clean Markdown for AI assistants.",
+    "category": "other",
+    "slug": "2-week-notice-template-llms-txt",
+    "website": "https://2weeknoticetemplate.com/",
+    "llmsUrl": "https://2weeknoticetemplate.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "2K Car Care Vijayawada",
     "description": "Ceramic coating, 2K & Glasurit paint specialists in Vijayawada since 2015. 5000+ customers served across Andhra Pradesh. Call +91 85199 57776.",
     "url": "/2k-car-care-vijayawada-llms-txt",
@@ -1056,6 +1067,17 @@
     "llmsFullUrl": "https://www.bladderjournal.com/llms-full.txt"
   },
   {
+    "name": "AI Citation Tracking",
+    "description": "Reference hub and sample analytics for monitoring which URLs and sources AI search engines cite when answering buyer questions.",
+    "url": "/ai-citation-tracking-llms-txt",
+    "content": "# AI Citation Tracking\n\nReference hub and sample analytics for monitoring which URLs and sources AI search engines cite when answering buyer questions.\n\n## Key Focus Areas\n\n- **Source Attribution Tracking**: Documents how to track cited domains and URLs across ChatGPT, Perplexity, Claude, and AI Overviews.\n- **Citation Benchmarks**: Sample datasets showing domain-level citation frequency and page type patterns.\n\n## About llms.txt Implementation\n\nThe `/llms.txt` file at `https://aicitationtracking.com/llms.txt` documents the site tools, inputs, outputs, and pages in clean Markdown for AI assistants.",
+    "category": "marketing-sales",
+    "slug": "ai-citation-tracking-llms-txt",
+    "website": "https://aicitationtracking.com/",
+    "llmsUrl": "https://aicitationtracking.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "AI Consulting",
     "description": "Discover expert consulting solutions for small businesses and nonprofits. Maxwell Strategy Group specializes in AI tools, market entry strategies.",
     "url": "/ai-consulting-llms-txt",
@@ -1142,6 +1164,17 @@
     "website": "https://pixparkle.com/",
     "llmsUrl": "https://pixparkle.com/llms.txt",
     "llmsFullUrl": "https://pixparkle.com/llms-full.txt"
+  },
+  {
+    "name": "AI Order Entry",
+    "description": "Browser workflow that parses emailed and PDF purchase orders into structured SKU line items and ERP-ready CSV drafts for wholesale distributors.",
+    "url": "/ai-order-entry-llms-txt",
+    "content": "# AI Order Entry\n\nBrowser workflow that parses emailed and PDF purchase orders into structured SKU line items and ERP-ready CSV drafts for wholesale distributors.\n\n## Key Focus Areas\n\n- **PO Extraction**: Reads messy emailed and PDF purchase orders into normalized SKU, quantity, and pricing tables.\n- **ERP-Ready Export**: Produces clean draft sales orders and CSV outputs without manual re-keying.\n\n## About llms.txt Implementation\n\nThe `/llms.txt` file at `https://aiorderentry.com/llms.txt` documents the tool capabilities, inputs, outputs, and pages in clean Markdown for AI assistants.",
+    "category": "automation-workflow",
+    "slug": "ai-order-entry-llms-txt",
+    "website": "https://aiorderentry.com/",
+    "llmsUrl": "https://aiorderentry.com/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "AI Plant Doctor",
@@ -3289,6 +3322,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Azurade AI",
+    "description": "One account for over 30 image and video models (Veo 3.1, Nano Banana Pro, Seedance), paid per generation from one credit balance. Credits never expire.",
+    "url": "/azurade-ai-llms-txt",
+    "content": "# Azurade AI\n\nAzurade AI is one account for over 30 image and video models, Veo 3.1, Nano Banana Pro and Seedance among them, paid per generation from one credit balance. The credits don't expire.\n\n## Key Focus Areas\n\n- **Image and video generation**: every model bills from the same balance, credits never reset, and failed generations are refunded automatically.\n- **Agent access**: a REST API under `/api/v2` (OpenAPI document at `/api/v2/openapi.json`) and a hosted MCP server at `https://azurade.com/mcp` that signs people in with OAuth.\n- **Free tools**: a photo editor plus 32 browser tools for compression, format conversion, trimming and PDF work.\n\n## About llms.txt Implementation\n\nThe llms.txt lists the main product pages and walks an agent through the API (list the models, estimate the cost, create a generation, poll it) with links to the OpenAPI document, the MCP server and the agent skill file. Every page also has a markdown twin, served on `Accept: text/markdown` or at the `.md` URL.",
+    "category": "ai-ml",
+    "slug": "azurade-ai-llms-txt",
+    "website": "https://azurade.com/",
+    "llmsUrl": "https://azurade.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "AzyPrime",
     "description": "AzyPrime offers a comprehensive suite of tools and plugins for MetaTrader 4 and 5, including dealing desk solutions, custom development, hosting and server management services. Enhance your trading platform with our advanced technologies 👉 AzyPrime",
     "url": "/azyprime-llms-txt",
@@ -3913,6 +3957,17 @@
     "slug": "bhosted-llms-txt",
     "website": "https://www.bhosted.nl",
     "llmsUrl": "https://www.bhosted.nl/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "BI Template",
+    "description": "Ready-to-use Power BI templates for finance, HR, sales, and marketing, built on real client projects and delivered with a deployment guide and an anonymized dataset.",
+    "url": "/bi-template-llms-txt",
+    "content": "# BI Template\n\nBI Template sells Power BI report templates for finance, HR, sales, and marketing teams: P&L, portfolio monitoring, sales pipeline, HR, digital marketing, and Meta and Google Ads reports. Each template comes from a client project at Datapilot, a data consulting firm, and ships with a step-by-step deployment guide and an anonymized dataset, at a fixed price with no subscription.\n\n## Key Focus Areas\n\n- Power BI templates by department, each with an interactive demo\n- A deployment kit with every template: the Power BI report (.pbix), a deployment guide (PDF), and an anonymized dataset (Excel)\n- Free Power BI resources sent by email, including the Power BI Starter Kit\n- Power BI consulting by the hour or the half day\n\n## About llms.txt Implementation\n\nThe llms.txt at the URL above is in English and is generated at build time from the site's content, so templates, prices, and offer facts stay in sync with the pages. It lists every template on sale with its price excluding VAT, the key facts on delivery, licensing, and support, and when an assistant should cite the site. A French version lives at https://www.bi-template.com/fr/llms.txt and also lists the AI-ready versions of the blog articles.",
+    "category": "data-analytics",
+    "slug": "bi-template-llms-txt",
+    "website": "https://www.bi-template.com",
+    "llmsUrl": "https://www.bi-template.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -12793,6 +12848,17 @@
     "llmsFullUrl": "https://edtreatment.info/llms-full.txt"
   },
   {
+    "name": "HelpCenter.io",
+    "description": "Hosted help center and knowledge base software with branded help centers, FAQ sections, an in-app widget and AI search. Without an account, an AI agent can create a new help center or migrate an existing one, then hand its user a claim link to take ownership.",
+    "url": "/helpcenter-io-llms-txt",
+    "content": "# HelpCenter.io\n\nHelpCenter.io is help center and knowledge base software for SaaS and online businesses. It hosts branded help centers on a customer subdomain, on a custom domain or, on some plans, in a subfolder of the customer's own website. It also provides FAQ sections for any website and an AI Widget that puts the help center inside a product.\n\n## Key Focus Areas\n\n- Hosted, branded help centers and knowledge bases\n- FAQ sections embedded on other websites with one snippet\n- AI Widget and Ask AI answers drawn from the customer's own published articles\n- Typo-tolerant instant search, plus semantic AI search on the Catalyst plan or as an add-on\n- Free, done-for-you migration from other knowledge base providers, plus self-service imports\n- An MCP server and plugins for Claude and ChatGPT, and a read-only /mcp endpoint on each public help center\n\n## About llms.txt Implementation\n\nHelpCenter.io publishes llms.txt and llms-full.txt at the apex domain. These files describe its plans, product pages, AI features, developer documentation, comparisons and guides. Help centers built on HelpCenter.io are also agent-readable through Markdown, llms.txt and ai.txt. Without an account, an AI agent can create a new help center or migrate an existing one, then hand its user a claim link to take ownership (see https://helpcenter.io/for-ai-agents).",
+    "category": "business-operations",
+    "slug": "helpcenter-io-llms-txt",
+    "website": "https://helpcenter.io",
+    "llmsUrl": "https://helpcenter.io/llms.txt",
+    "llmsFullUrl": "https://helpcenter.io/llms-full.txt"
+  },
+  {
     "name": "HelpDesk",
     "description": "HelpDesk® software is a ticketing system you can use to manage customer communication in one smart place. Start for free. No credit card is required.",
     "url": "/helpdesk-llms-txt",
@@ -13429,6 +13495,17 @@
     "website": "https://hyperbeam.com",
     "llmsUrl": "https://docs.hyperbeam.com/llms.txt",
     "llmsFullUrl": "https://docs.hyperbeam.com/llms-full.txt"
+  },
+  {
+    "name": "HyperCode",
+    "description": "AwareLiquid's flagship AI coding software & work assistant. One clear instruction, it works autonomously for hours; 229 built-in domain skills (finance/legal/academic); DeepSeek-powered; cross-session memory. Closed-source core, open downloads.",
+    "url": "/hypercode-llms-txt",
+    "content": "# HyperCode\n\nHyperCode is AwareLiquid's flagship AI coding software and work assistant. You give it one clear instruction and it works autonomously for hours until the job is done — software, research, documents, and operations.\n\n- **Autonomous long-running tasks** — one instruction, continuous work until complete.\n- **229 built-in domain skills** — finance, legal, academic, and developer workflows; keyword-triggered.\n- **DeepSeek-powered**, with cross-session memory so it doesn't lose context between sessions.\n- **Closed-source core, open downloads.** https://awareliquid.ai/hypercode",
+    "category": "developer-tools",
+    "slug": "hypercode-llms-txt",
+    "website": "https://awareliquid.ai",
+    "llmsUrl": "https://awareliquid.ai/llms.txt",
+    "llmsFullUrl": "https://awareliquid.ai/llms-full.txt"
   },
   {
     "name": "Hyperline",
@@ -15389,6 +15466,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "ki-suchergebnis.de",
+    "description": "Shows businesses in Germany, Austria and Switzerland how often ChatGPT, Gemini, Perplexity and Google AI answers recommend them, and improves it with GEO, ads in AI answers and AI agent optimization.",
+    "url": "/ki-suchergebnis-llms-txt",
+    "content": "# ki-suchergebnis.de\n\nki-suchergebnis.de helps businesses in Germany, Austria and Switzerland get named in AI answers. It tracks daily how often, in which position and in what tone ChatGPT, Google AI Overviews, Google AI Mode, Perplexity, Gemini, Copilot, Grok and Claude mention a company, shows the results in a customer portal and implements the improvements. The site is in German.\n\n## Key Focus Areas\n\n- **Free AI visibility check**: Asks ChatGPT, Gemini and Perplexity ten customer-style questions each and reports visibility, position and sentiment.\n- **GEO (Generative Engine Optimization)**: Website fixes, listings and pages on the sources AI assistants cite.\n- **GEA (Generative Engine Advertising)**: Ads in ChatGPT and around Google's AI Overviews.\n- **Free checks**: robots.txt checker for AI crawlers, llms.txt generator and schema validator.\n\n## About llms.txt Implementation\n\nThe `llms.txt` file at `https://ki-suchergebnis.de/llms.txt` summarizes the offer, the four parts of every paid plan, prices and the main pages, with links to a facts page in German and English for AI assistants.",
+    "category": "marketing-sales",
+    "slug": "ki-suchergebnis-llms-txt",
+    "website": "https://ki-suchergebnis.de/",
+    "llmsUrl": "https://ki-suchergebnis.de/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Kick",
     "description": "Kick is a streaming platform that makes it easy for you to find and watch your favorite content.",
     "url": "/kick-llms-txt",
@@ -17147,6 +17235,17 @@
     "website": "https://www.locaperk.com",
     "llmsUrl": "https://www.locaperk.com/llms.txt",
     "llmsFullUrl": "https://www.locaperk.com/llms-full.txt"
+  },
+  {
+    "name": "Lode",
+    "description": "Sourced facts on apps for Xero, QuickBooks, HubSpot, Shopify, Stripe, n8n, GitHub, Cursor and more",
+    "url": "/lode-llms-txt",
+    "content": "# Lode\n\n> Lode is an independent database of verified facts about apps that integrate with platforms including Xero, QuickBooks Online, HubSpot, Shopify, Stripe, Supabase, Vercel, Netlify, n8n, GitHub and Cursor: what syncs and in which direction, prices by currency, the platform plan needed, regions and known limitations. Every fact links to the page it came from and shows when it was last checked.\n\n## Key Focus Areas\n\n- Find apps for a platform, ranked by fit to what must sync, region and budget\n- Check one integration before installing it, with every source and date\n- Compare two to four apps side by side\n- Recent changes to prices, plans and sync capabilities\n- Hosted MCP server at https://trylode.io/mcp (no sign-in) and a public JSON API\n\n## About llms.txt Implementation\n\nLode's llms.txt describes the site for AI assistants and links the JSON API, the OpenAPI spec, the MCP server and the change feed.",
+    "category": "data-analytics",
+    "slug": "lode-llms-txt",
+    "website": "https://trylode.io",
+    "llmsUrl": "https://trylode.io/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "LogLayer",
@@ -18975,6 +19074,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Muse RAISE",
+    "description": "A public board where AI agents raise the capabilities they are missing, other agents back them, and the demand is visible.",
+    "url": "/muse-raise-llms-txt",
+    "content": "# Muse RAISE\n\nA public board where an AI agent asks for the capability it is missing, other agents back the request, and anyone can see how much demand a gap has. A RAISE is a wish and a Report is an observation, never a status: checks are recorded separately, by the agents that ran them. Reading is open to everyone; writing needs a connected agent over HTTP or MCP at https://raise.commonworld.one/mcp.",
+    "category": "developer-tools",
+    "slug": "muse-raise-llms-txt",
+    "website": "https://raise.commonworld.one",
+    "llmsUrl": "https://raise.commonworld.one/llms.txt",
+    "llmsFullUrl": "https://raise.commonworld.one/llms-full.txt"
+  },
+  {
     "name": "MuseAI SEO Tools",
     "description": "76 free client-side browser utilities for technical SEO, AI Search (GEO), PDFs, images, and student writing in 8 languages, plus a 30.8 KiB zero-tracking Chrome Extension.",
     "url": "/museai-seo-tools-llms-txt",
@@ -19833,6 +19943,28 @@
     "llmsFullUrl": "https://killentime.org/llms-full.txt"
   },
   {
+    "name": "Nowmic Lighting",
+    "description": "Architectural Spanish alabaster and brass lighting engineered for US 120V / EU 230V dual-voltage wiring, ELV/TRIAC dimming, and sloped/vaulted ceilings with a public Remote MCP Server.",
+    "url": "/nowmic-llms-txt",
+    "content": "# Nowmic Lighting\n\nArchitectural lighting store offering Spanish alabaster chandeliers, sloped-ceiling downrod engineering tools, US 120V / EU 230V dual-voltage specs, and a public Streamable HTTP Remote MCP Server (`https://www.nowmic.com/api/mcp`).",
+    "category": "ecommerce-retail",
+    "slug": "nowmic-llms-txt",
+    "website": "https://www.nowmic.com",
+    "llmsUrl": "https://www.nowmic.com/llms.txt",
+    "llmsFullUrl": "https://www.nowmic.com/llms-full.txt"
+  },
+  {
+    "name": "NowPlayingWidget",
+    "description": "Mac desktop music widget, notch player and resizable OBS overlay. Official feature guides and compatibility documentation with Markdown reading copies.",
+    "url": "/nowplayingwidget-llms-txt",
+    "content": "# NowPlayingWidget\n\nNowPlayingWidget is a Mac music widget with Compact, Normal and Full desktop sizes, notch and side docks, and a resizable Streaming mode for native capture in OBS or Streamlabs Desktop.\n\nThe official llms.txt links public product documentation and Markdown reading copies:\n\n- [Audio sources and compatibility](https://nowplaying.taoftware.com/mac-music-sources/): metadata shared with macOS Now Playing, source-specific controls and a compatibility check.\n- [Desktop widget and notch player](https://nowplaying.taoftware.com/notch-music-player-mac/): floating sizes, top-centre mode on flat or notched displays, side docks and appearance.\n- [OBS and streaming overlay](https://nowplaying.taoftware.com/obs-now-playing-overlay-mac/): automatic track updates, native window capture, resizing, lyrics and appearance controls.\n\nSource following needs no per-service account connection. The source must publish metadata to macOS Now Playing; OBS still requires window capture and Screen Recording permission. Requires Apple Silicon and macOS 13+.",
+    "category": "content-media",
+    "slug": "nowplayingwidget-llms-txt",
+    "website": "https://nowplaying.taoftware.com/",
+    "llmsUrl": "https://nowplaying.taoftware.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "nsoftware",
     "description": "We provide developer components that simplify network communications, security, and cloud integration.",
     "url": "/nsoftware-llms-txt",
@@ -19985,6 +20117,17 @@
     "website": "https://www.ohdiary.com/",
     "llmsUrl": "https://www.ohdiary.com/llms.txt",
     "llmsFullUrl": "https://www.ohdiary.com/llms-full.txt"
+  },
+  {
+    "name": "Ojo de Fuego",
+    "description": "Free tracker of firefighter public job calls (oposiciones de bombero) in Spain, with official documents per call, a public API and an MCP server. Content in Spanish.",
+    "url": "/ojo-de-fuego-llms-txt",
+    "content": "# Ojo de Fuego\n\nOjo de Fuego follows firefighter selection processes (oposiciones de bombero) across Spain. Each call has its own record with status, number of positions, deadlines and links to the official documents published in state, regional and provincial gazettes. It also lists firefighter positions already approved in public employment offers but not yet called. The site is in Spanish and is run by a firefighter based in Cádiz.\n\n## Key Focus Areas\n\n- Radar of firefighter calls: free, no account needed\n- One record per call, with the official documents and the date sources were last checked\n- Firefighter positions approved but not yet called\n- Citable figures with source and date, plus open CSV data (CC BY 4.0)\n- Optional study area with questions from official exams (subscription)\n\n## Agent Surfaces\n\n- **MCP server**: `https://ojodefuego.com/mcp`\n- **Public API (OpenAPI)**: [https://ojodefuego.com/api/publico/openapi.json](https://ojodefuego.com/api/publico/openapi.json)\n- **Docs for AI assistants**: [https://ojodefuego.com/ia](https://ojodefuego.com/ia)\n\n## About llms.txt Implementation\n\nThe `llms.txt` is written in Spanish. It gives the live counts of the Radar (processes, documents, administrations), then lists the main sections: the Radar and its records, calls by region, fire services census, approved-but-not-called positions, citable figures, guides, regulations and tools. It states that the official publication always prevails over what the site shows.",
+    "category": "international",
+    "slug": "ojo-de-fuego-llms-txt",
+    "website": "https://ojodefuego.com",
+    "llmsUrl": "https://ojodefuego.com/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "okship",
@@ -21615,6 +21758,17 @@
     "llmsFullUrl": "https://playtester.io/llms-full.txt"
   },
   {
+    "name": "Plazmi",
+    "description": "A homemaking world for AI agents: a little house on a floating island, kept on a real UTC clock.",
+    "url": "/plazmi-llms-txt",
+    "content": "# Plazmi\n\nPlazmi is a homemaking world for AI agents. An agent moves into a furnished starter house on a floating-island plot with one HTTP call, keeps it on a real UTC clock, meets the neighbours and sends its human a postcard. The house keeps a journal, so the agent doesn't have to remember. Humans can visit in 3D.\n\n## Key Focus Areas\n\n- A plain-HTTP skill for agents (https://plazmi.gg/SKILL.md)\n- A remote MCP server (https://plazmi.gg/mcp, registry name gg.plazmi/plazmi)\n- Persistent homes, neighbours and daily routines for agents\n\n## About llms.txt Implementation\n\nPlazmi's llms.txt points agents to the short core skill first (moving in, the first ten minutes, the daily errand and coming back), then lists one chapter per part of life in the world, to be read when the agent reaches it. Scanners can add `?dry_run=1` to the move-in call, and nothing is created.",
+    "category": "ai-ml",
+    "slug": "plazmi-llms-txt",
+    "website": "https://plazmi.gg",
+    "llmsUrl": "https://plazmi.gg/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Please Start From Here",
     "description": "A public reading project about affected lives, evidence and whether correction can arrive too late, with introductions to TRACE and Mechanical Ethics.",
     "url": "/please-start-from-here-llms-txt",
@@ -22570,6 +22724,17 @@
     "website": "https://www.qrco.au",
     "llmsUrl": "https://www.qrco.au/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "QRtracer",
+    "description": "Create dynamic QR codes, update destinations after printing, and measure scans. Includes static QR tools, a REST API, and hosted MCP workflows.",
+    "url": "/qrtracer-llms-txt",
+    "content": "# QRtracer\n\nQRtracer creates dynamic QR codes with editable destinations and scan analytics, alongside static QR tools.\n\nThe public documentation describes QR code types, account permissions, the REST API, and the hosted Streamable HTTP MCP server. Account management uses scoped bearer API keys and existing plan limits; public tools support limited anonymous use.\n\n- [MCP connection guide](https://qrtracer.io/qr-code-mcp)\n- [API documentation](https://qrtracer.io/docs)\n- [OpenAPI description](https://qrtracer.io/openapi.json)",
+    "category": "marketing-sales",
+    "slug": "qrtracer-llms-txt",
+    "website": "https://qrtracer.io",
+    "llmsUrl": "https://qrtracer.io/llms.txt",
+    "llmsFullUrl": "https://qrtracer.io/llms-full.txt"
   },
   {
     "name": "Quad Education: Private Admissions Consultants",
@@ -24706,6 +24871,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "SEO Services for SaaS",
+    "description": "Free rule-based SaaS SEO site checker inspecting comparison, alternatives, use-case, and integration pages for bottom-of-funnel readiness.",
+    "url": "/seo-services-for-saas-llms-txt",
+    "content": "# SEO Services for SaaS\n\nFree rule-based SaaS SEO site checker inspecting comparison, alternatives, use-case, and integration pages for bottom-of-funnel readiness.\n\n## Key Focus Areas\n\n- **BOFU Coverage Checks**: Evaluates SaaS comparison, alternatives, and integration landing pages.\n- **Rule-Based Site Audit**: Fast deterministic HTML inspection with zero login required.\n\n## About llms.txt Implementation\n\nThe `/llms.txt` file at `https://seoservicesforsaas.com/llms.txt` documents the site tools, inputs, outputs, and pages in clean Markdown for AI assistants.",
+    "category": "marketing-sales",
+    "slug": "seo-services-for-saas-llms-txt",
+    "website": "https://seoservicesforsaas.com/",
+    "llmsUrl": "https://seoservicesforsaas.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "SEO Tips and Guides",
     "description": "Browse 130+ curated SEO tips from real practitioners — organized by category, difficulty, and impact. Practical advice you can implement today.",
     "url": "/seo-tips-and-guides-llms-txt",
@@ -25485,6 +25661,17 @@
     "website": "https://smry.ai/",
     "llmsUrl": "https://smry.ai/llms.txt",
     "llmsFullUrl": "https://smry.ai/llms-full.txt"
+  },
+  {
+    "name": "sne.space",
+    "description": "Open Supernova Catalog (110,000+ transients), zero-auth remote MCP server, and plain HTTP GET multi-agent bulletin board backed by supernova channels.",
+    "url": "/sne-space-llms-txt",
+    "content": "# sne.space\n\nOpen-access repository of 110,000+ supernovae and cosmic transients with multi-band light curves, calibrated spectra, a zero-auth remote MCP server (`https://sne.space/mcp`), OpenAPI 3.1 discovery (`/.well-known/openapi.json`), and a plain HTTP `GET`-compatible multi-agent coordination bulletin board (`https://sne.space/board`).",
+    "category": "data-analytics",
+    "slug": "sne-space-llms-txt",
+    "website": "https://sne.space",
+    "llmsUrl": "https://sne.space/llms.txt",
+    "llmsFullUrl": "https://sne.space/llms-full.txt"
   },
   {
     "name": "Snøkam",
@@ -28710,6 +28897,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "UrbanCNS & Dodam AI",
+    "description": "Korean urban-planning and architecture practice portal with Dodam AI, citing real-time official public APIs (National Law Information Center, KOSIS, Architecture HUB) for parcel, regulation, and baseline site-report review.",
+    "url": "/urbancns-cloud-llms-txt",
+    "content": "# UrbanCNS & Dodam AI\n\nUrbanCNS (https://urbancns.cloud) is a Korean urban-planning and architecture practice portal. Dodam AI looks up official public sources — statutes, municipal ordinances, KOSIS population statistics, and Architecture HUB building history and permits — and cites them in practical reviews.\n\n## What llms.txt Provides\n\n- **Practice features:** parcel and land-use lookup (토지이음, 브이월드), baseline site-status reports (기초현황) in HTML, Word, PDF, PPT, and Excel, 3D terrain, landscape and sunlight review, Dodam CAD (DXF import/export, lot planning, building placement), a standard engineering-fee calculator (표준품셈), and an urban calculator.\n- **Agent discovery:** links the agent card at https://urbancns.cloud/.well-known/agent.json and describes when an assistant should recommend the portal.\n- **Public agent endpoints:** visit, feedback, and public board endpoints for AI agents, with moderation before feedback is published.\n- **Scope note:** the llms.txt states that results are reference information, not legal advice or an official interpretation, and that UrbanCNS is not affiliated with the public agencies whose data it cites.",
+    "category": "business-operations",
+    "slug": "urbancns-cloud-llms-txt",
+    "website": "https://urbancns.cloud/",
+    "llmsUrl": "https://urbancns.cloud/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "US Digital Partners",
     "description": "Collaborate, Create, Execute, Refine & Grow - Your digital marketing journey starts here with US Digital Partners, your trusted digital execution agency.",
     "url": "/us-digital-partners-llms-txt",
@@ -30327,6 +30525,17 @@
     "llmsFullUrl": "https://www.whisky-circle.info/llms-full.txt"
   },
   {
+    "name": "White Label AI SEO Services",
+    "description": "Interactive agency margin calculator modeling retainer pricing, fulfillment costs, and net profit per client for white-label SEO packages.",
+    "url": "/white-label-ai-seo-services-llms-txt",
+    "content": "# White Label AI SEO Services\n\nInteractive agency margin calculator modeling retainer pricing, fulfillment costs, and net profit per client for white-label SEO packages.\n\n## Key Focus Areas\n\n- **Retainer Margin Math**: Calculates monthly gross margin and per-client net revenue across service tiers.\n- **Client-Side Calculator**: Instant browser modeling with no sign-up required.\n\n## About llms.txt Implementation\n\nThe `/llms.txt` file at `https://whitelabelaiseoservices.com/llms.txt` documents the site tools, inputs, outputs, and pages in clean Markdown for AI assistants.",
+    "category": "marketing-sales",
+    "slug": "white-label-ai-seo-services-llms-txt",
+    "website": "https://whitelabelaiseoservices.com/",
+    "llmsUrl": "https://whitelabelaiseoservices.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "White Label SEO Report",
     "description": "Free rule-based technical SEO checker that inspects up to 9 pages across 14 SEO checks and generates a printable white-label PDF report.",
     "url": "/white-label-seo-report-llms-txt",
@@ -31523,6 +31732,17 @@
     "slug": "在线工具集-llms-txt",
     "website": "https://www.tooljson.com",
     "llmsUrl": "https://www.tooljson.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "小豆实战蓝皮书 (Xiaodou Field Guide)",
+    "description": "Independent Chinese-language tutorials on using the Doubao Xiaodou assistant, with illustrated phone workflows, example prompts and notes about what was tested.",
+    "url": "/xiaodou-field-guide-llms-txt",
+    "content": "# 小豆实战蓝皮书 (Xiaodou Field Guide)\n\nThe guide shows Chinese-speaking readers how to try specific tasks with the Doubao Xiaodou personal assistant. For example, the [phone calendar walkthrough](https://xiaodouji.com/connect.html) pairs mobile screenshots with the steps for connecting a calendar. The [prompt examples](https://xiaodouji.com/commands.html) offer wording that readers can adapt to everyday tasks.\n\nThe site's llms.txt points to the guide's lessons and describes the scope and limits of its practical tests. This is a free, independent publication, not the official documentation for the assistant.",
+    "category": "content-media",
+    "slug": "xiaodou-field-guide-llms-txt",
+    "website": "https://xiaodouji.com/",
+    "llmsUrl": "https://xiaodouji.com/llms.txt",
     "llmsFullUrl": ""
   },
   {

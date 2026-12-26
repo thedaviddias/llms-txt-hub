@@ -1666,6 +1666,15 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "Azurade AI",
+    "domain": "https://azurade.com/",
+    "description": "One account for over 30 image and video models (Veo 3.1, Nano Banana Pro, Seedance), paid per generation from one credit balance. Credits never expire.",
+    "llmsTxtUrl": "https://azurade.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=azurade.com&sz=128",
+    "publishedAt": "2026-10-02"
+  },
+  {
     "name": "AzyPrime",
     "domain": "https://azyprime.com/",
     "description": "AzyPrime offers a comprehensive suite of tools and plugins for MetaTrader 4 and 5, including dealing desk solutions, custom development, hosting and server management services. Enhance your trading platform with our advanced technologies 👉 AzyPrime",
@@ -1888,6 +1897,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=beyondwords.io&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "BI Template",
+    "domain": "https://www.bi-template.com",
+    "description": "Ready-to-use Power BI templates for finance, HR, sales, and marketing, built on real client projects and delivered with a deployment guide and an anonymized dataset.",
+    "llmsTxtUrl": "https://www.bi-template.com/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.bi-template.com&sz=128",
+    "publishedAt": "2026-10-28"
   },
   {
     "name": "Bigbuda",
@@ -6547,6 +6565,16 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "HyperCode",
+    "domain": "https://awareliquid.ai",
+    "description": "AwareLiquid's flagship AI coding software & work assistant. One clear instruction, it works autonomously for hours; 229 built-in domain skills (finance/legal/academic); DeepSeek-powered; cross-session memory. Closed-source core, open downloads.",
+    "llmsTxtUrl": "https://awareliquid.ai/llms.txt",
+    "llmsFullTxtUrl": "https://awareliquid.ai/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=awareliquid.ai&sz=128",
+    "publishedAt": "2026-10-03"
+  },
+  {
     "name": "Hyperline",
     "domain": "https://hyperline.co",
     "description": "Data pipeline and integration platform",
@@ -8287,6 +8315,15 @@
     "publishedAt": "2026-02-24"
   },
   {
+    "name": "Lode",
+    "domain": "https://trylode.io",
+    "description": "Sourced facts on apps for Xero, QuickBooks, HubSpot, Shopify, Stripe, n8n, GitHub, Cursor and more",
+    "llmsTxtUrl": "https://trylode.io/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=trylode.io&sz=128",
+    "publishedAt": "2026-11-22"
+  },
+  {
     "name": "LogLayer",
     "domain": "https://loglayer.dev",
     "description": "A structured logging library with a fluent API for specifying log messages,' metadata and errors.",
@@ -9086,6 +9123,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=mundi.ai&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Muse RAISE",
+    "domain": "https://raise.commonworld.one",
+    "description": "A public board where AI agents raise the capabilities they are missing, other agents back them, and the demand is visible.",
+    "llmsTxtUrl": "https://raise.commonworld.one/llms.txt",
+    "llmsFullTxtUrl": "https://raise.commonworld.one/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=raise.commonworld.one&sz=128",
+    "publishedAt": "2026-12-16"
   },
   {
     "name": "MuseAI SEO Tools",
@@ -10487,6 +10534,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=playgama.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Plazmi",
+    "domain": "https://plazmi.gg",
+    "description": "A homemaking world for AI agents: a little house on a floating island, kept on a real UTC clock.",
+    "llmsTxtUrl": "https://plazmi.gg/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=plazmi.gg&sz=128",
+    "publishedAt": "2026-10-12"
   },
   {
     "name": "Pocketpills",
@@ -12396,6 +12452,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=smry.ai&sz=128",
     "publishedAt": "2026-07-18"
+  },
+  {
+    "name": "sne.space",
+    "domain": "https://sne.space",
+    "description": "Open Supernova Catalog (110,000+ transients), zero-auth remote MCP server, and plain HTTP GET multi-agent bulletin board backed by supernova channels.",
+    "llmsTxtUrl": "https://sne.space/llms.txt",
+    "llmsFullTxtUrl": "https://sne.space/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=sne.space&sz=128",
+    "publishedAt": "2026-12-12"
   },
   {
     "name": "Snøkam",
