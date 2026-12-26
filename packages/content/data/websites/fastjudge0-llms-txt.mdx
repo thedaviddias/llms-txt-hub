@@ -1,0 +1,23 @@
+---
+name: 'FastJudge0'
+description: 'Drop-in Judge0 1.13.1 compatible code execution engine in Rust (Tokio + Axum + isolate --cg) sustaining 19,729 cases/min on 16 vCPUs with built-in /mcp and OpenAPI 3.1.'
+website: 'https://github.com/arbazkhan971/fastjudge0'
+llmsUrl: 'https://raw.githubusercontent.com/arbazkhan971/fastjudge0/main/llms.txt'
+llmsFullUrl: 'https://raw.githubusercontent.com/arbazkhan971/fastjudge0/main/llms-full.txt'
+category: 'developer-tools'
+publishedAt: '2026-12-04'
+---
+
+# FastJudge0
+
+Drop-in Judge0 1.13.1 compatible code execution engine in Rust sustaining 19,729 test-case submissions/min on a single 16-vCPU VM with built-in MCP Streamable HTTP (`POST /mcp`) and Linux `isolate --cg` sandboxing.
+
+## Key Focus Areas
+
+- **High-Throughput Sandbox Engine**: Compile-once `/dev/shm` artifact caching, pre-warmed `isolate --cg` box pool, and in-sandbox multi-case execution delivering 17.5×–75.1× higher throughput than stock Judge0 across Python, Java, C++, C, SQLite, Node.js, and Bash.
+- **Built-in AI Agent & MCP Interfaces**: Native Streamable HTTP MCP (`POST /mcp`), A2A Agent Card (`/.well-known/agent-card.json`), OpenAPI 3.1 schema (`/openapi.yaml`), stdio MCP server (`examples/mcp_server.py`), and RLVR batch grader (`examples/rlvr_batch_eval.py`).
+- **Full Wire Compatibility**: Drop-in replacement for Judge0 clients with automatic upstream proxying via `UPSTREAM_JUDGE0_URL` for rare languages.
+
+## About llms.txt Implementation
+
+FastJudge0 publishes both [`llms.txt`](https://raw.githubusercontent.com/arbazkhan971/fastjudge0/main/llms.txt) and [`llms-full.txt`](https://raw.githubusercontent.com/arbazkhan971/fastjudge0/main/llms-full.txt) at repo root and serves them directly from the running Rust server (`/llms.txt`, `/llms-full.txt`).
