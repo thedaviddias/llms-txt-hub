@@ -4176,6 +4176,15 @@
     "publishedAt": "2025-06-21"
   },
   {
+    "name": "Domandata",
+    "domain": "https://www.domandata.net",
+    "description": "Survey platform for academic and social-science research, with randomized experiments, flow logic, and SPSS/Stata exports.",
+    "llmsTxtUrl": "https://www.domandata.net/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.domandata.net&sz=128",
+    "publishedAt": "2026-12-10"
+  },
+  {
     "name": "Donga Kasi Pavan Kumar",
     "domain": "https://kasi.sh/",
     "description": "Dive into Kasi's online hub where programming, cosmic wonders, and gaming adventures collide. Uncover insightful articles, guides, and musings that delve into the realms of technology, astronomy, and virtual realms.",
@@ -4726,6 +4735,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "FastScribe",
+    "domain": "https://fastscribe.org/",
+    "description": "Transcribes recorded audio and video into editable text and timestamped subtitles.",
+    "llmsTxtUrl": "https://fastscribe.org/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=fastscribe.org&sz=128",
+    "publishedAt": "2026-11-25"
+  },
+  {
     "name": "Feedback Sync",
     "domain": "https://www.feedbacksync.ai",
     "description": "Centralize customer feedback. Build a better product.\\r\\nTurn scattered customer feedback, an AI-driven app for Slack.",
@@ -4923,6 +4941,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=flows.sh&sz=128",
     "publishedAt": "2025-06-17"
+  },
+  {
+    "name": "flypod",
+    "domain": "https://flypod.dev",
+    "description": "Put a website, a Markdown doc or a single HTML file online at an HTTPS link with one command (npx flypod), no account needed. Built for AI coding agents and the people using them.",
+    "llmsTxtUrl": "https://flypod.dev/llms.txt",
+    "llmsFullTxtUrl": "https://docs.flypod.dev/llms-full.txt",
+    "category": "infrastructure-cloud",
+    "favicon": "https://www.google.com/s2/favicons?domain=flypod.dev&sz=128",
+    "publishedAt": "2026-11-30"
   },
   {
     "name": "Formo",
@@ -6819,6 +6847,16 @@
     "publishedAt": "2025-07-01"
   },
   {
+    "name": "JustTranscribe",
+    "domain": "https://justtranscribe.ai",
+    "description": "Turn audio, video and public links (YouTube, TikTok, Instagram, Google Drive) into accurate, timestamped text in 59 languages, with speaker labels, translation and Word, SRT or PDF export.",
+    "llmsTxtUrl": "https://justtranscribe.ai/llms.txt",
+    "llmsFullTxtUrl": "https://justtranscribe.ai/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=justtranscribe.ai&sz=128",
+    "publishedAt": "2026-11-26"
+  },
+  {
     "name": "K",
     "domain": "https://www.securus360.com/",
     "description": "Managed eXtended Detection & Response (MXDR) is a new, emerging genre of cybersecurity defense, MXDR provides a platform for outsourcing cybersecurity functions and services to protect your IT infrastructure and data.",
@@ -6965,6 +7003,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=getkirby.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Kite",
+    "domain": "https://kite.new",
+    "description": "Agent-first design tool where AI agents and teams edit the same canvas through a hosted MCP server",
+    "llmsTxtUrl": "https://kite.new/llms.txt",
+    "llmsFullTxtUrl": "https://kite.new/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=kite.new&sz=128",
+    "publishedAt": "2026-11-30"
   },
   {
     "name": "Koala",
@@ -9235,6 +9283,16 @@
     "category": "data-analytics",
     "favicon": "https://www.google.com/s2/favicons?domain=oraziorisponde.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Orb Vector",
+    "domain": "https://orbvector.com",
+    "description": "3D Great Circle flight path calculator, airspace overflight analyzer, aircraft payload-range simulator, and solar window-seat advisor across 7,906 global airports.",
+    "llmsTxtUrl": "https://orbvector.com/llms.txt",
+    "llmsFullTxtUrl": "https://orbvector.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=orbvector.com&sz=128",
+    "publishedAt": "2026-11-23"
   },
   {
     "name": "Organic Baby Clothes, Gifts & Non-Toxic Essentials",
@@ -13605,6 +13663,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=www.warp.dev&sz=128",
     "publishedAt": "2025-02-24"
+  },
+  {
+    "name": "WatchFor",
+    "domain": "https://watchfor.io/",
+    "description": "Uptime and infrastructure monitoring for websites, APIs, SSL, DNS, email, cron jobs and Linux servers, with a REST API and MCP server for AI agents.",
+    "llmsTxtUrl": "https://watchfor.io/llms.txt",
+    "llmsFullTxtUrl": "https://watchfor.io/llms-full.txt",
+    "category": "infrastructure-cloud",
+    "favicon": "https://www.google.com/s2/favicons?domain=watchfor.io&sz=128",
+    "publishedAt": "2026-11-27"
   },
   {
     "name": "Wave Informatica",

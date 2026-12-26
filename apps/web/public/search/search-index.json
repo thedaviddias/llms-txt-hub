@@ -2651,6 +2651,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Audio Visualizer Online",
+    "description": "Zero-upload browser audio visualizer and podcast audiogram studio with offline WebCodecs MP4, transparent Alpha MOV/WebM, GIF, and SVG export",
+    "url": "/audio-visualizer-online-llms-txt",
+    "content": "# Audio Visualizer Online\n\nAudio Visualizer Online is a free, zero-upload browser studio that renders music spectrum visualizers, podcast audiograms, and synced lyrics locally using WebCodecs and Hann FFT. Creators can export 1080p MP4, transparent RGBA MOV/WebM, animated GIF, and vector SVG waveforms without watermarks or accounts.\n\n## Key Focus Areas\n\n- Offline WebCodecs 1080p MP4 and transparent Alpha MOV/WebM export\n- Podcast audiogram maker with SRT/VTT caption sync\n- Vector SVG sound wave generator for Cricut and print workflows\n- Engineering benchmarks on sample rates, LUFS loudness, and chroma-key alpha video\n\n## About llms.txt Implementation\n\nThe llms.txt file indexes all 10 browser studio tools and 19 engineering guides covering audio mastering specs (44.1 vs 48 kHz, Spotify/Podcast LUFS), transparent alpha NLE workflows, and hands-on FFprobe visualizer benchmarks.",
+    "category": "content-media",
+    "slug": "audio-visualizer-online-llms-txt",
+    "website": "https://audiovisualizeronline.com",
+    "llmsUrl": "https://audiovisualizeronline.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "AuditLamp",
     "description": "AI visibility and SEO audit platform. Free whole-site Visibility Scan (up to 150 pages) graded against 164 documented checks: classic SEO, answer-engine readiness, and AI crawler access, in plain English.",
     "url": "/auditlamp-llms-txt",
@@ -8415,6 +8426,17 @@
     "llmsFullUrl": "https://namegulf.com/llms-full.txt"
   },
   {
+    "name": "Domandata",
+    "description": "Survey platform for academic and social-science research, with randomized experiments, flow logic, and SPSS/Stata exports.",
+    "url": "/domandata-llms-txt",
+    "content": "# Domandata\n\nDomandata is a survey platform built for academic and social-science research. It covers visual branching and flow logic, random assignment and stratified quotas for experiments, conjoint and max-diff designs, quality and attention checks, translations with right-to-left language support, and analysis-ready exports (SPSS .sav, Stata .dta, CSV) with a codebook.\n\n## Key Focus Areas\n\n- Survey experiments and random assignment\n- Survey flow, branching, and quotas\n- Response quality checks\n- Analysis-ready data exports\n\n## About llms.txt Implementation\n\nDomandata's llms.txt summarizes the product, links its feature, pricing, and help pages, and points AI agents to its MCP server, which lets an agent build and edit surveys on a researcher's behalf.",
+    "category": "data-analytics",
+    "slug": "domandata-llms-txt",
+    "website": "https://www.domandata.net",
+    "llmsUrl": "https://www.domandata.net/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Donga Kasi Pavan Kumar",
     "description": "Dive into Kasi's online hub where programming, cosmic wonders, and gaming adventures collide. Uncover insightful articles, guides, and musings that delve into the realms of technology, astronomy, and virtual realms.",
     "url": "/donga-kasi-pavan-kumar-llms-txt",
@@ -9460,6 +9482,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "EXOGN",
+    "description": "SEO and AI search agency near Paris for small businesses, ecommerce stores and B2B companies: SEO audits, technical SEO, content and visibility in AI assistants. Free AI Visibility Checker and llms.txt generator.",
+    "url": "/exogn-llms-txt",
+    "content": "# EXOGN\n\nSEO and AI search agency near Paris for small businesses, ecommerce stores and B2B companies: SEO audits, technical SEO, content and visibility in AI assistants. Free AI Visibility Checker and llms.txt generator.",
+    "category": "agency-services",
+    "slug": "exogn-llms-txt",
+    "website": "https://exogn.com",
+    "llmsUrl": "https://exogn.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Expert AI Development Company",
     "description": "Silicon Valley's trusted AI Development Company & software partner since 2000. 1,500+ projects delivered on time, on budget. Get your free consultation today.",
     "url": "/expert-ai-development-company-llms-txt",
@@ -9655,6 +9688,17 @@
     "slug": "fastht-ml-llms-txt",
     "website": "https://fastht.ml/",
     "llmsUrl": "https://fastht.ml/docs/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "FastScribe",
+    "description": "Transcribes recorded audio and video into editable text and timestamped subtitles.",
+    "url": "/fastscribe-llms-txt",
+    "content": "# FastScribe\n\nFastScribe’s llms.txt documents audio and video uploads, supported public links, file-size limits, and transcript and subtitle export formats.",
+    "category": "ai-ml",
+    "slug": "fastscribe-llms-txt",
+    "website": "https://fastscribe.org/",
+    "llmsUrl": "https://fastscribe.org/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -10151,6 +10195,17 @@
     "website": "https://flowx.ai",
     "llmsUrl": "https://docs.flowx.ai/llms.txt",
     "llmsFullUrl": "https://docs.flowx.ai/llms-full.txt"
+  },
+  {
+    "name": "flypod",
+    "description": "Put a website, a Markdown doc or a single HTML file online at an HTTPS link with one command (npx flypod), no account needed. Built for AI coding agents and the people using them.",
+    "url": "/flypod-llms-txt",
+    "content": "# flypod\n\nPut a website, a Markdown doc or a single HTML file online at an HTTPS link with one command (npx flypod), no account needed. Built for AI coding agents and the people using them.",
+    "category": "infrastructure-cloud",
+    "slug": "flypod-llms-txt",
+    "website": "https://flypod.dev",
+    "llmsUrl": "https://flypod.dev/llms.txt",
+    "llmsFullUrl": "https://docs.flypod.dev/llms-full.txt"
   },
   {
     "name": "Foliepvctransparenta.ro",
@@ -11878,6 +11933,17 @@
     "website": "https://heeb.ai",
     "llmsUrl": "https://heeb.ai/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "HeightPair",
+    "description": "Compare the heights of people, animals and objects on a shared scale, calculate differences and export the chart.",
+    "url": "/heightpair-llms-txt",
+    "content": "# HeightPair\n\nHeightPair is a free browser tool for comparing heights in centimeters or feet and inches. Its reference files cover the comparison tools, units and measurement sources.",
+    "category": "other",
+    "slug": "heightpair-llms-txt",
+    "website": "https://heightpair.com",
+    "llmsUrl": "https://heightpair.com/llms.txt",
+    "llmsFullUrl": "https://heightpair.com/llms-full.txt"
   },
   {
     "name": "Helicone",
@@ -13948,6 +14014,17 @@
     "llmsFullUrl": "https://www.jordankanter.com/llms-full.txt"
   },
   {
+    "name": "JotOak",
+    "description": "Printable puzzles and a word search maker for your own words.",
+    "url": "/jotoak-llms-txt",
+    "content": "JotOak provides printable word searches, crosswords and mazes for classrooms, families and quiet breaks. Users can browse ready-made activities or make a word search from their own English vocabulary. The generator offers puzzle and answer previews and exports a matching PDF in US Letter or A4. Custom word lists are processed locally in the browser.",
+    "category": "other",
+    "slug": "jotoak-llms-txt",
+    "website": "https://jotoak.com/",
+    "llmsUrl": "https://jotoak.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "JourneyApps",
     "description": "JourneyApps is a provider of tools for software developers enabling them to build impactful high-quality software, including PowerSync and JourneyApps Platform.",
     "url": "/journeyapps-llms-txt",
@@ -14078,6 +14155,17 @@
     "website": "https://justlaser.com",
     "llmsUrl": "https://justlaser.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "JustTranscribe",
+    "description": "Turn audio, video and public links (YouTube, TikTok, Instagram, Google Drive) into accurate, timestamped text in 59 languages, with speaker labels, translation and Word, SRT or PDF export.",
+    "url": "/justtranscribe-llms-txt",
+    "content": "# JustTranscribe\n\nTurn audio, video and public links (YouTube, TikTok, Instagram, Google Drive) into accurate, timestamped text in 59 languages, with speaker labels, translation and Word, SRT or PDF export.\n\n## Key Focus Areas\n\n- Plans, limits and supported file types\n- Tool pages for each job (voice notes, classes, meetings, interviews, YouTube and TikTok links)\n- REST API, MCP server and integrations (ChatGPT, Claude, Zapier, n8n, Chrome)\n\n## About llms.txt Implementation\n\nJustTranscribe provides an `llms.txt` file with AI-readable information about its product, plans and pages. A full `llms-full.txt` resource, generated from the live site content, is also available for deeper context.",
+    "category": "ai-ml",
+    "slug": "justtranscribe-llms-txt",
+    "website": "https://justtranscribe.ai",
+    "llmsUrl": "https://justtranscribe.ai/llms.txt",
+    "llmsFullUrl": "https://justtranscribe.ai/llms-full.txt"
   },
   {
     "name": "K",
@@ -14485,6 +14573,17 @@
     "website": "https://kitchenrecords.nl",
     "llmsUrl": "https://kitchenrecords.nl/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "Kite",
+    "description": "Agent-first design tool where AI agents and teams edit the same canvas through a hosted MCP server",
+    "url": "/kite-llms-txt",
+    "content": "# Kite\n\nKite (kite.new) is a design tool built for AI agents and the teams they work with. Claude, ChatGPT, Cursor, Codex and other MCP clients connect to Kite's hosted MCP server and draw real, editable layers (frames, text, components, auto layout) into a design file the team edits and comments on live. Frames can be copied to Figma or as HTML, React or Tailwind.\n\n## Key Focus Areas\n\n- Agent-first design canvas\n- Hosted MCP server (Streamable HTTP, OAuth 2.1)\n- UI, marketing and brand asset design\n- Design to code export\n\n## About llms.txt Implementation\n\nKite's llms.txt tells agents what Kite is, how to connect (hosted MCP endpoint, OAuth metadata, desktop stdio command), lists every MCP tool, and links the Kite skill and docs. The llms-full.txt carries the full documentation in markdown.",
+    "category": "developer-tools",
+    "slug": "kite-llms-txt",
+    "website": "https://kite.new",
+    "llmsUrl": "https://kite.new/llms.txt",
+    "llmsFullUrl": "https://kite.new/llms-full.txt"
   },
   {
     "name": "knm",
@@ -14991,6 +15090,17 @@
     "website": "https://latuos.com",
     "llmsUrl": "https://latuos.com/llms.txt",
     "llmsFullUrl": "https://latuos.com/llms-full.txt"
+  },
+  {
+    "name": "Launch Automation",
+    "description": "Custom websites, browser-based business apps, niche membership platforms, AI command centers and marketing automation for small businesses.",
+    "url": "/launch-automation-llms-txt",
+    "content": "# Launch Automation\n\nLaunch Automation builds custom websites, browser-based business apps, niche membership platforms and AI command centers for small businesses. Its llms.txt links to product descriptions, working demos, pricing, guides and contact information.",
+    "category": "agency-services",
+    "slug": "launch-automation-llms-txt",
+    "website": "https://launchautomation.ai/",
+    "llmsUrl": "https://launchautomation.ai/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "Launch your app anywhere",
@@ -19151,6 +19261,17 @@
     "llmsFullUrl": "https://optmzr.ai/llms-full.txt"
   },
   {
+    "name": "OrangeOrange",
+    "description": "Web design and development agency that builds websites on Webflow, Framer and Astro and makes them easy for Google and AI assistants to read and cite.",
+    "url": "/orangeorange-llms-txt",
+    "content": "# OrangeOrange\n\nWeb design and development agency that builds websites on Webflow, Framer and Astro and makes them easy for Google and AI assistants to read and cite.",
+    "category": "agency-services",
+    "slug": "orangeorange-llms-txt",
+    "website": "https://orangeorange.agency",
+    "llmsUrl": "https://orangeorange.agency/llms.txt",
+    "llmsFullUrl": "https://orangeorange.agency/llms-full.txt"
+  },
+  {
     "name": "Orazio Risponde",
     "description": "Tutte le domande meritano una risposta",
     "url": "/orazio-risponde-llms-txt",
@@ -19160,6 +19281,17 @@
     "website": "https://oraziorisponde.com/",
     "llmsUrl": "https://oraziorisponde.com/llms.txt",
     "llmsFullUrl": "https://oraziorisponde.com/llms-full.txt"
+  },
+  {
+    "name": "Orb Vector",
+    "description": "3D Great Circle flight path calculator, airspace overflight analyzer, aircraft payload-range simulator, and solar window-seat advisor across 7,906 global airports.",
+    "url": "/orbvector-com-llms-txt",
+    "content": "# Orb Vector\n\nFree zero-auth geodetic flight navigation engine, OpenAPI 3.1 API, and Remote Streamable HTTP MCP server across 7,906 global airports.",
+    "category": "developer-tools",
+    "slug": "orbvector-com-llms-txt",
+    "website": "https://orbvector.com",
+    "llmsUrl": "https://orbvector.com/llms.txt",
+    "llmsFullUrl": "https://orbvector.com/llms-full.txt"
   },
   {
     "name": "orbis",
@@ -22286,6 +22418,17 @@
     "llmsFullUrl": "https://www.rxpepsdirect.com/llms-full.txt"
   },
   {
+    "name": "Ryne Labs",
+    "description": "AI engineering firm in San Francisco building AI agents for real workflows in production. Also publishes a free list of upcoming SF tech events from Luma with a public MCP server.",
+    "url": "/ryne-labs-llms-txt",
+    "content": "# Ryne Labs\n\nAI engineering firm in San Francisco building AI agents for real workflows in production. Also publishes a free list of upcoming SF tech events from Luma with a public MCP server.",
+    "category": "agency-services",
+    "slug": "ryne-labs-llms-txt",
+    "website": "https://rynelabs.com",
+    "llmsUrl": "https://rynelabs.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "S.K.KUNATHAM GROUP",
     "description": "S.K. Kunatham Group ให้บริการเช่ารถเครน 25-500 ตันพร้อมคนขับ ปจ.2 ครบ ทีม 4 ผู้ Zero Accident 30 ปี สงขลา หาดใหญ่ ระนอง ภาคใต้ ขอราคา LINE",
     "url": "/s-k-kunatham-group-llms-txt",
@@ -24065,6 +24208,17 @@
     "slug": "sports-ai-hub-llms-txt",
     "website": "https://sports-ai-hub.pages.dev/",
     "llmsUrl": "https://sports-ai-hub.pages.dev/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "SpriteDash",
+    "description": "Sprite-sheet tools for 2D game developers, with a browser PNG animator, local atlas validation, and Phaser 3 and Godot 4 exports.",
+    "url": "/spritedash-llms-txt",
+    "content": "# SpriteDash\n\nPrepare sprite sheets for 2D games. Slice and preview a local PNG in the browser, inspect foot-baseline drift and floor clipping, or use the local Atlas CLI and MCP server to validate a sheet and export it for Phaser 3 or Godot 4.",
+    "category": "content-media",
+    "slug": "spritedash-llms-txt",
+    "website": "https://spritedash.com",
+    "llmsUrl": "https://spritedash.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -26983,6 +27137,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Vanny Rosso",
+    "description": "Freelance web developer in Pesaro, Italy: custom websites, SEO and GEO, maintenance and security. Free tools include an llms.txt generator and an llms.txt checker.",
+    "url": "/vanny-rosso-llms-txt",
+    "content": "# Vanny Rosso\n\nFreelance web developer in Pesaro, Italy: custom websites, SEO and GEO, maintenance and security. Free tools include an llms.txt generator and an llms.txt checker.",
+    "category": "agency-services",
+    "slug": "vanny-rosso-llms-txt",
+    "website": "https://www.vannyrosso.it",
+    "llmsUrl": "https://www.vannyrosso.it/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Vapi",
     "description": "Vapi is the platform to build, test and deploy voice agents in minutes rather than months.",
     "url": "/vapi-llms-txt",
@@ -27808,6 +27973,17 @@
     "llmsFullUrl": "https://guide.washinmura.jp/llms-full.txt"
   },
   {
+    "name": "WatchFor",
+    "description": "Uptime and infrastructure monitoring for websites, APIs, SSL, DNS, email, cron jobs and Linux servers, with a REST API and MCP server for AI agents.",
+    "url": "/watchfor-llms-txt",
+    "content": "# WatchFor\n\nUptime and infrastructure monitoring for websites, APIs, SSL, DNS, email, cron jobs and Linux servers, with a REST API and MCP server for AI agents.",
+    "category": "infrastructure-cloud",
+    "slug": "watchfor-llms-txt",
+    "website": "https://watchfor.io/",
+    "llmsUrl": "https://watchfor.io/llms.txt",
+    "llmsFullUrl": "https://watchfor.io/llms-full.txt"
+  },
+  {
     "name": "WatchMy.bike",
     "description": "Track every bike component, sync with Strava for automatic mileage, get maintenance alerts, and share your builds with a custom profile. Free to start.",
     "url": "/watchmy-bike-llms-txt",
@@ -27861,6 +28037,17 @@
     "website": "https://wearpact.com/",
     "llmsUrl": "https://wearpact.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "Weather Pro",
+    "description": "Free Garmin Connect IQ app for hourly rain, wind gusts, and temperature, with downloaded forecasts available offline on the watch.",
+    "url": "/weather-pro-llms-txt",
+    "content": "# Weather Pro\n\nWeather Pro shows hourly rain, wind, and temperature on Garmin watches. Download a local forecast before a run, ride, or hike and read it on the watch offline. The website provides the Garmin setup guide, forecast model comparisons, and release notes.",
+    "category": "other",
+    "slug": "weather-pro-llms-txt",
+    "website": "https://weather-pro.dev/",
+    "llmsUrl": "https://weather-pro.dev/llms.txt",
+    "llmsFullUrl": "https://weather-pro.dev/llms-full.txt"
   },
   {
     "name": "Weather.com",
@@ -28556,6 +28743,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "WordSearchClub",
+    "description": "Play online word searches or print a puzzle for a quiet break.",
+    "url": "/wordsearchclub-llms-txt",
+    "content": "WordSearchClub offers word search puzzles for playing online and printing. Browse themed collections, hard challenges, large-print puzzles and a daily puzzle. Printable puzzle and answer resources support classroom activities, family time and quiet breaks.",
+    "category": "other",
+    "slug": "wordsearchclub-llms-txt",
+    "website": "https://wordsearchclub.com/",
+    "llmsUrl": "https://wordsearchclub.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Workbookly",
     "description": "Transform YouTube videos into interactive workbooks for educators and learners.",
     "url": "/workbookly-llms-txt",
@@ -29103,6 +29301,17 @@
     "slug": "zeffy-llms-txt",
     "website": "https://zeffy.com",
     "llmsUrl": "https://docs.zeffy.com/org/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Zen Coloring Nook",
+    "description": "Browse printable coloring pages for adults and kids, including animals, flowers, mandalas, patterns and seasonal themes.",
+    "url": "/zen-coloring-nook-llms-txt",
+    "content": "# Zen Coloring Nook\n\nZen Coloring Nook offers printable coloring pages for adults and children. Browse animals, flowers, mandalas, relaxing patterns and seasonal themes, then choose a page for a quiet creative activity at home. A free printable collection is available; check individual pages for their current download and license terms.",
+    "category": "other",
+    "slug": "zen-coloring-nook-llms-txt",
+    "website": "https://zencoloringnook.com/",
+    "llmsUrl": "https://zencoloringnook.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
