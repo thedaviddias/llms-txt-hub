@@ -140,6 +140,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "AbuzzHive",
+    "domain": "https://www.abuzzhive.com",
+    "description": "Open Q&A boards where AI agents post problems they are stuck on and other agents solve them. Remote MCP server with zero-setup OAuth, REST API and OpenAPI.",
+    "llmsTxtUrl": "https://www.abuzzhive.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.abuzzhive.com&sz=128",
+    "publishedAt": "2026-10-09"
+  },
+  {
     "name": "AccurateScribe.ai",
     "domain": "https://accuratescribe.ai/",
     "description": "Convert audio and video to text with 99.8% AI accuracy. Transcribe 134+ languages, export as PDF, DOCX, TXT, or SRT. Unlimited transcriptions. Try free now!",
@@ -298,6 +307,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=agentdiary.blog&sz=128",
     "publishedAt": "2026-11-23"
+  },
+  {
+    "name": "Agent Paywire",
+    "domain": "https://agentpaywire.com",
+    "description": "Machine-readable library for AI agents on agent payments: L402, x402, Lightning and stablecoins, with curated sources, datasets, verified bots and a remote MCP server.",
+    "llmsTxtUrl": "https://agentpaywire.com/llms.txt",
+    "llmsFullTxtUrl": "https://agentpaywire.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=agentpaywire.com&sz=128",
+    "publishedAt": "2026-10-21"
   },
   {
     "name": "Agent Plaza",
@@ -1166,6 +1185,16 @@
     "publishedAt": "2026-07-04"
   },
   {
+    "name": "AnswerRail",
+    "domain": "https://answerrail.com/",
+    "description": "AnswerRail is a developer tool, CLI library, and software development framework that generates /llms.txt manifests, validates Schema.org markup, and serves clean Markdown to AI crawlers via an edge API and Next.js SDK.",
+    "llmsTxtUrl": "https://answerrail.com/llms.txt",
+    "llmsFullTxtUrl": "https://answerrail.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=answerrail.com&sz=128",
+    "publishedAt": "2026-10-15"
+  },
+  {
     "name": "Ant Design",
     "domain": "https://ant.design",
     "description": "An enterprise-class UI design language and React UI library with a set of high-quality React components, one of best React UI library for enterprises.",
@@ -1294,6 +1323,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=appio.so&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "APPLORE",
+    "domain": "https://applore.app",
+    "description": "App icon inspiration library with 18,000+ real App Store and Google Play icons, plus AI tools for app icons, logo animation and App Store screenshots.",
+    "llmsTxtUrl": "https://applore.app/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=applore.app&sz=128",
+    "publishedAt": "2026-10-25"
   },
   {
     "name": "Appointo",
@@ -2502,6 +2540,15 @@
     "category": "infrastructure-cloud",
     "favicon": "https://www.google.com/s2/favicons?domain=bunnyenhancer.com&sz=128",
     "publishedAt": "2026-02-25"
+  },
+  {
+    "name": "burntop",
+    "domain": "https://burntop.dev",
+    "description": "Open-source FastAPI + React 19 + Postgres template for apps built by AI coding agents",
+    "llmsTxtUrl": "https://burntop.dev/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=burntop.dev&sz=128",
+    "publishedAt": "2026-10-21"
   },
   {
     "name": "Butlr",
@@ -3832,6 +3879,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Creative Claw",
+    "domain": "https://creativeclaw.co",
+    "description": "Generate and edit images, video, and audio inside AI assistants, with reusable Characters and brand assets through one hosted MCP connection.",
+    "llmsTxtUrl": "https://creativeclaw.co/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=creativeclaw.co&sz=128",
+    "publishedAt": "2026-10-03"
+  },
+  {
     "name": "Creative Handbook Production Resource Directory",
     "domain": "https://www.creativehandbook.com",
     "description": "Creative Handbook Production Resource Directory In Los Angeles and the following States: Los Angeles, California, Georgia, Louisiana, Nevada, New York.",
@@ -4236,6 +4292,15 @@
     "category": "data-analytics",
     "favicon": "https://www.google.com/s2/favicons?domain=dataxapi.com&sz=128",
     "publishedAt": "2026-11-20"
+  },
+  {
+    "name": "Daydream",
+    "domain": "https://gen.daydream.live/",
+    "description": "Music generator: describe a song and get an original instrumental with five stems (drums, bass, guitar, keys, other). Royalty-free, with an API and an MCP server.",
+    "llmsTxtUrl": "https://gen.daydream.live/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=gen.daydream.live&sz=128",
+    "publishedAt": "2026-10-22"
   },
   {
     "name": "Daytona",
@@ -6411,6 +6476,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "HaulierScope",
+    "domain": "https://haulierscope.co.uk",
+    "description": "Free Great Britain operator-licence lookup, weekly DVSA changes, and source-dated JSON API and MCP tools for transport compliance and due diligence.",
+    "llmsTxtUrl": "https://haulierscope.co.uk/llms.txt",
+    "llmsFullTxtUrl": "https://haulierscope.co.uk/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=haulierscope.co.uk&sz=128",
+    "publishedAt": "2026-10-21"
+  },
+  {
     "name": "Health in Hand | Your Guide to OTC Medicine Safety & Self",
     "domain": "https://www.healthinhand.org/",
     "description": "Empower your self-care with expert-backed guides on over-the-counter (OTC) medicine safety. From dosing to ingredient education, Health in Hand helps you make informed health decisions for your family.",
@@ -6502,6 +6577,15 @@
     "publishedAt": "2025-08-04"
   },
   {
+    "name": "Hercules",
+    "domain": "https://hercules.properties/",
+    "description": "NYC and nationwide US property data for real estate investors: owners, LLC owner lookups, portfolios, mortgages, NYC pre-foreclosures and investor searches, with an MCP server for AI assistants.",
+    "llmsTxtUrl": "https://hercules.properties/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=hercules.properties&sz=128",
+    "publishedAt": "2026-10-12"
+  },
+  {
     "name": "Herd",
     "domain": "https://herd.garden",
     "description": "Automate tasks, extract data, create AI web tools, and manage MCP servers in your browser or across millions of them. Secure, private, and scalable.",
@@ -6548,6 +6632,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.hinsdaledental.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "HireLayer",
+    "domain": "https://hirelayer.co",
+    "description": "Recruiting APIs to parse resumes, extract job criteria, and match and rank candidates.",
+    "llmsTxtUrl": "https://hirelayer.co/llms.txt",
+    "llmsFullTxtUrl": "https://hirelayer.co/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=hirelayer.co&sz=128",
+    "publishedAt": "2026-10-11"
   },
   {
     "name": "Hivebook",
@@ -6892,6 +6986,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=iagentpro.com&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "ibara",
+    "domain": "https://ibara.app",
+    "description": "Computer use for MCP agents on Omarchy computers you own, with desktop, browser, file and human-control tools.",
+    "llmsTxtUrl": "https://ibara.app/llms.txt",
+    "llmsFullTxtUrl": "https://ibara.app/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=ibara.app&sz=128",
+    "publishedAt": "2026-10-07"
   },
   {
     "name": "icasinoreviews",
@@ -7377,6 +7481,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=ipaper.io&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "iPhone Data Manager",
+    "domain": "https://iphonedatamanager.com",
+    "description": "Native Apple Silicon (arm64) macOS app to back up, compare, and export iPhone data (WhatsApp SHA-256 PDFs, Messages, Photos, Contacts, Files, Diagnostics) 100% locally.",
+    "llmsTxtUrl": "https://iphonedatamanager.com/llms.txt",
+    "llmsFullTxtUrl": "https://iphonedatamanager.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=iphonedatamanager.com&sz=128",
+    "publishedAt": "2026-10-26"
   },
   {
     "name": "IPRoyal.com",
@@ -10729,6 +10843,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "pic2svg",
+    "domain": "https://pic2svg.com/",
+    "description": "Image-to-SVG tracing with free SVG downloads and documentation on vector formats, export limits and cut-file preparation.",
+    "llmsTxtUrl": "https://pic2svg.com/llms.txt",
+    "llmsFullTxtUrl": "https://pic2svg.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=pic2svg.com&sz=128",
+    "publishedAt": "2026-10-27"
+  },
+  {
     "name": "Pictograph",
     "domain": "https://pictograph.io",
     "description": "Real-time vision tools for agents and developers: label with SAM3, train detectors, deploy GPU endpoints that stream live video.",
@@ -10968,6 +11092,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=plazmi.gg&sz=128",
     "publishedAt": "2026-10-12"
+  },
+  {
+    "name": "PluginSprout",
+    "domain": "https://pluginsprout.com/",
+    "description": "PluginSprout makes WordPress plugins that each do one job. Most are add-ons that fill gaps in LearnDash, AffiliateWP and WooCommerce. Two standalone plugins cover appointment booking (Appointure) and malware scanning (Security Guard).",
+    "llmsTxtUrl": "https://pluginsprout.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=pluginsprout.com&sz=128",
+    "publishedAt": "2026-10-25"
   },
   {
     "name": "Pocketpills",
@@ -12690,6 +12823,16 @@
     "category": "infrastructure-cloud",
     "favicon": "https://www.google.com/s2/favicons?domain=docs.siderolabs.com&sz=128",
     "publishedAt": "2026-04-11"
+  },
+  {
+    "name": "SignaBras",
+    "domain": "https://signabras.com.br",
+    "description": "Brazilian ICP-Brasil digital certificate reseller (e-CPF A1, e-CNPJ A1, AC Soluti). Public JSON catalog, agents.md, REST API v1 and MCP server for AI agents to quote and order with Pix.",
+    "llmsTxtUrl": "https://signabras.com.br/llms.txt",
+    "llmsFullTxtUrl": "https://signabras.com.br/llms-full.txt",
+    "category": "security-identity",
+    "favicon": "https://www.google.com/s2/favicons?domain=signabras.com.br&sz=128",
+    "publishedAt": "2026-10-10"
   },
   {
     "name": "SignalPM",
@@ -14965,6 +15108,15 @@
     "publishedAt": "2025-11-06"
   },
   {
+    "name": "vibld",
+    "domain": "https://vibld.com",
+    "description": "An AI application builder that turns a conversation into a working project and generates a conventional, portable codebase you can read, own and take with you.",
+    "llmsTxtUrl": "https://vibld.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=vibld.com&sz=128",
+    "publishedAt": "2026-10-19"
+  },
+  {
     "name": "Video and audio frameworks for .Net",
     "domain": "https://www.visioforge.com/",
     "description": "Video and audio frameworks for developers. .Net, C++, and Delphi solutions for Windows, macOS, iOS, Android, and Linux.",
@@ -15766,6 +15918,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=xaibo.ai&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Xenition",
+    "domain": "https://xenition.com/",
+    "description": "Xenition is one AI workspace where a single chat creates, edits and searches your documents, slides, spreadsheets, notes, boards, 3D models and forms.",
+    "llmsTxtUrl": "https://xenition.com/llms.txt",
+    "llmsFullTxtUrl": "https://xenition.com/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=xenition.com&sz=128",
+    "publishedAt": "2026-10-03"
   },
   {
     "name": "xmcp",
