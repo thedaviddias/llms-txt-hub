@@ -1,0 +1,28 @@
+---
+name: 'OSHAVerify'
+description: 'Search US OSHA inspections, violations and penalties by employer, built on public Department of Labor enforcement data. Free employer records, a $5 dossier and a $15 state CSV.'
+website: 'https://oshaverify.com/'
+llmsUrl: 'https://oshaverify.com/llms.txt'
+llmsFullUrl: 'https://oshaverify.com/llms-full.txt'
+category: 'data-analytics'
+publishedAt: '2026-12-26'
+---
+
+# OSHAVerify
+
+Search US OSHA inspections, violations and penalties by employer, built on public Department of Labor enforcement data. Free employer records, a $5 dossier and a $15 state CSV.
+
+## What OSHAVerify is
+
+OSHAVerify is a lookup service for OSHA enforcement records of federal OSHA and State Plan offices over the last five years, reloaded weekly from data.dol.gov. Search works by company, city, inspection number or cited standard. It is used for subcontractor prequalification, insurance underwriting and safety consulting. It is not affiliated with OSHA.
+
+Free, no account: employer record with inspections, citation items, violation types and penalties. Paid: a $5 one-time Safety Risk and Violation Dossier for one employer (PDF and JSON), a $15 one-time CSV of recently cited facilities in one state, and a $29 per month Pro plan.
+
+## Developer access
+
+- **REST API**: search, company, inspection, recently cited and coverage endpoints; 100 free requests per day per IP, Bearer key on Pro with vendor screening of 100 companies per call. Docs: `https://oshaverify.com/osha-data-api/`
+- **MCP server**: `https://oshaverify.com/mcp` (Streamable HTTP)
+
+## About the llms.txt
+
+OSHAVerify publishes `https://oshaverify.com/llms.txt` with coverage, data limits, pricing and API endpoints, and `https://oshaverify.com/llms-full.txt` with the full text.
