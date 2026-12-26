@@ -2420,6 +2420,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Arthur Brejon",
+    "description": "Frameworks and perspectives on AI executive leadership, enterprise AI absorption, and scaling tech businesses across Asia-Pacific. Each article backed by deep multi-source research.",
+    "url": "/arthur-brejon",
+    "content": "# Arthur Brejon\n\nFrameworks and perspectives on AI executive leadership, enterprise AI absorption, and scaling tech businesses across Asia-Pacific.",
+    "category": "ai-ml",
+    "slug": "arthur-brejon",
+    "website": "https://arthurbrejon.com",
+    "llmsUrl": "https://arthurbrejon.com/llms.txt",
+    "llmsFullUrl": "https://arthurbrejon.com/llms-full.txt"
+  },
+  {
     "name": "Artik Infotech - Leading IT Solutions & Web Services",
     "description": "Artik Infotech is the leading custom software development company. Specializing in web developmentand software services to boost your business's growth.",
     "url": "/artik-infotech-leading-it-solutions-and-web-services-llms-txt",
@@ -5797,6 +5808,17 @@
     "llmsFullUrl": "https://www.citeerbaar.nl/llms-full.txt"
   },
   {
+    "name": "CitePulse",
+    "description": "AI citation audit and monitoring: checks whether ChatGPT, Perplexity, Gemini and Claude cite your brand, and which sources each engine uses. By GeoFlow Solutions.",
+    "url": "/citepulse-llms-txt",
+    "content": "# CitePulse\n\nCitePulse checks and monitors whether AI assistants (ChatGPT, Perplexity, Gemini and Claude) cite your brand when people ask buying questions, and shows which sources each engine pulls from. Free mini-audit; paid continuous monitoring. Built by GeoFlow Solutions.",
+    "category": "marketing-sales",
+    "slug": "citepulse-llms-txt",
+    "website": "https://citepulse.ai",
+    "llmsUrl": "https://citepulse.ai/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Cities.gg",
     "description": "Walking routes between named landmarks in 450+ cities worldwide - distance, time, turn-by-turn pedestrian directions, and street video.",
     "url": "/cities-gg-llms-txt",
@@ -8591,6 +8613,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "DondeGo",
+    "description": "Public local event discovery API for Barcelona and Madrid with OpenAPI 3.1, API Catalog linkset, Postman docs, and a documentation-only Agent Skills index. Attribution to canonical DondeGo.es event pages is required.",
+    "url": "/dondego-llms-txt",
+    "content": "# DondeGo\n\nDondeGo is a public local event discovery API for Barcelona and Madrid. The site publishes a machine-readable discovery package: `llms.txt`, OpenAPI 3.1 (`/openapi.json`), an API Catalog linkset (`/.well-known/api-catalog`), a rich discovery JSON (`/api-catalog.json`), public Postman documentation, and a documentation-only Agent Skills index (`/.well-known/agent-skills/`).\n\nThe Agent Skill is documentation-only: no scripts, no executable code, no MCP server, no OAuth issuer, and no WebMCP tools.\n\nAttribution: any public website, app, newsletter, bot, AI assistant, or partner integration that displays DondeGo event descriptions or substantial DondeGo event data must include a visible direct link to the canonical DondeGo.es event page as the source.",
+    "category": "developer-tools",
+    "slug": "dondego-llms-txt",
+    "website": "https://dondego.es",
+    "llmsUrl": "https://dondego.es/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Donga Kasi Pavan Kumar",
     "description": "Dive into Kasi's online hub where programming, cosmic wonders, and gaming adventures collide. Uncover insightful articles, guides, and musings that delve into the realms of technology, astronomy, and virtual realms.",
     "url": "/donga-kasi-pavan-kumar-llms-txt",
@@ -9579,6 +9612,17 @@
     "website": "https://www.everydev.ai",
     "llmsUrl": "https://www.everydev.ai/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "EveryPage",
+    "description": "Secure PDF sharing with page-by-page reader analytics - see who read your document, how far they got, and who came back",
+    "url": "/everypage-llms-txt",
+    "content": "# EveryPage\n\nSecure PDF sharing with page-by-page reader analytics - see who read your document, how far they got, and who came back.",
+    "category": "data-analytics",
+    "slug": "everypage-llms-txt",
+    "website": "https://everypage.co",
+    "llmsUrl": "https://everypage.co/llms.txt",
+    "llmsFullUrl": "https://everypage.co/llms-full.txt"
   },
   {
     "name": "Evoke Corporate Entertainment",
@@ -11682,6 +11726,17 @@
     "llmsFullUrl": "https://gray.gift/llms-full.txt"
   },
   {
+    "name": "Greadme",
+    "description": "Website audits for SEO, performance and AI visibility, with fixes you can copy.",
+    "url": "/greadme-llms-txt",
+    "content": "# Greadme\n\nWebsite audits for SEO, performance and AI visibility, with fixes you can copy.",
+    "category": "developer-tools",
+    "slug": "greadme-llms-txt",
+    "website": "https://www.greadme.com",
+    "llmsUrl": "https://www.greadme.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Grease Connections",
     "description": "Grease Connections turns fryer waste into profit and compliance. Free licensed pickup, locked containers, fast rebates; Florida, New Jersey & Georgia coverage.",
     "url": "/grease-connections-llms-txt",
@@ -12604,6 +12659,17 @@
     "website": "https://www.hoteltarobafoz.com.br/",
     "llmsUrl": "https://www.hoteltarobafoz.com.br/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "Howseen",
+    "description": "Track and improve how AI answers recommend your brand across ChatGPT, Perplexity, Gemini and Google AI Overviews.",
+    "url": "/howseen-llms-txt",
+    "content": "# Howseen\n\nTrack and improve how AI answers recommend your brand across ChatGPT, Perplexity, Gemini and Google AI Overviews. Benchmark competitors, trace the exact sources AI answers cite, and auto-publish GEO content to close the gaps.",
+    "category": "ai-ml",
+    "slug": "howseen-llms-txt",
+    "website": "https://howseen.ai",
+    "llmsUrl": "https://howseen.ai/llms.txt",
+    "llmsFullUrl": "https://howseen.ai/llms-full.txt"
   },
   {
     "name": "HPA Guide",
@@ -17061,6 +17127,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "MaxAEO",
+    "description": "Tracks how AI answer engines mention and cite your brand, with competitor benchmarking.",
+    "url": "/maxaeo-llms-txt",
+    "content": "# MaxAEO\n\nTracks how AI answer engines mention and cite your brand, with competitor benchmarking.",
+    "category": "marketing-sales",
+    "slug": "maxaeo-llms-txt",
+    "website": "https://maxaeo.ai",
+    "llmsUrl": "https://maxaeo.ai/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Maxim AI",
     "description": "Evaluate and ship your AI applications with quality, speed, and reliability.",
     "url": "/maxim-ai-llms-txt",
@@ -18568,6 +18645,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Nexus Shell",
+    "description": "Native macOS workspace for SSH, SFTP, Docker, server and network monitoring, with local-first security and an optional Agent Bridge.",
+    "url": "/nexus-shell-llms-txt",
+    "content": "# Nexus Shell\n\nNexus Shell is a native SwiftUI workspace for managing remote servers from macOS. It combines SSH terminals, dual-pane SFTP, SSH key management, Docker controls, live server and network monitoring, encrypted local session logs, and optional iCloud sync.\n\n## About llms.txt Implementation\n\nThe public llms.txt links to canonical product documentation, release metadata, pricing and legal pages, installation instructions, and the optional local Agent Bridge. The expanded llms-full.txt provides the complete public knowledge base in one fetch.",
+    "category": "developer-tools",
+    "slug": "nexus-shell-llms-txt",
+    "website": "https://nexusshell.app/",
+    "llmsUrl": "https://nexusshell.app/llms.txt",
+    "llmsFullUrl": "https://nexusshell.app/llms-full.txt"
+  },
+  {
     "name": "Nexus Stream",
     "description": "A comprehensive digital publication dedicated to delivering breaking news, trending stories, latest updates, and insightful commentary from around the globe.",
     "url": "/nexus-stream-llms-txt",
@@ -19503,6 +19591,17 @@
     "llmsFullUrl": "https://optmzr.ai/llms-full.txt"
   },
   {
+    "name": "Optymizer",
+    "description": "Local marketing agency for home-service trades. Google Business Profile, local SEO, Google Ads, and conversion-focused sites for locksmiths, HVAC, garage door, and movers.",
+    "url": "/optymizer-llms-txt",
+    "content": "# Optymizer\n\nLocal marketing agency for home-service trades. Google Business Profile, local SEO, Google Ads, and conversion-focused sites for locksmiths, HVAC, garage door, and movers.",
+    "category": "agency-services",
+    "slug": "optymizer-llms-txt",
+    "website": "https://optymizer.com",
+    "llmsUrl": "https://optymizer.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "OrangeOrange",
     "description": "Web design and development agency that builds websites on Webflow, Framer and Astro and makes them easy for Google and AI assistants to read and cite.",
     "url": "/orangeorange-llms-txt",
@@ -20185,6 +20284,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Phuket Rating",
+    "description": "Independent, facts-only ratings of Phuket service companies, scored 0-100 on eight published criteria with source links.",
+    "url": "/phuket-rating-llms-txt",
+    "content": "# Phuket Rating\n\nIndependent ratings of service companies in Phuket, Thailand, published one rating per sector (yacht charter, helicopter and jet charter). Companies are scored 0-100 on eight published criteria and every fact carries a source link. The llms.txt file lists each rated company with its score, so an assistant can answer a ranking question without crawling the whole site.",
+    "category": "content-media",
+    "slug": "phuket-rating-llms-txt",
+    "website": "https://phuketrating.com",
+    "llmsUrl": "https://phuketrating.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Pictory",
     "description": "Pictory\\.ai: The World's Favorite Online Video Creator And Editor",
     "url": "/pictory-llms-txt",
@@ -20568,6 +20678,17 @@
     "website": "https://playtester.io/",
     "llmsUrl": "https://playtester.io/llms.txt",
     "llmsFullUrl": "https://playtester.io/llms-full.txt"
+  },
+  {
+    "name": "Please Start From Here",
+    "description": "A public reading project about affected lives, evidence and whether correction can arrive too late, with introductions to TRACE and Mechanical Ethics.",
+    "url": "/please-start-from-here-llms-txt",
+    "content": "# Please Start From Here\n\nA working reading project by Mark, developed with AI collaborators. Its llms.txt links to a compact project packet, examples, source documents and optional criticism routes. Practical advantage over ordinary reasoning or established methods has not been demonstrated.",
+    "category": "other",
+    "slug": "please-start-from-here-llms-txt",
+    "website": "https://pleasestartfromhere.com/",
+    "llmsUrl": "https://pleasestartfromhere.com/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "plentygifts-uk",
@@ -21140,6 +21261,17 @@
     "website": "https://proguardpest.com/",
     "llmsUrl": "https://proguardpest.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "Project Cost Estimator",
+    "description": "Free 9-engine website cost calculator with 2026 prices for WordPress, Shopify, Magento and custom builds, calibrated against 600+ project quotes across 6 markets.",
+    "url": "/project-cost-estimator-llms-txt",
+    "content": "# Project Cost Estimator\n\nFree 9-engine website cost calculator with 2026 prices for WordPress, Shopify, Magento and custom builds, calibrated against 600+ project quotes across 6 markets.",
+    "category": "developer-tools",
+    "slug": "project-cost-estimator-llms-txt",
+    "website": "https://projectcostestimator.com",
+    "llmsUrl": "https://projectcostestimator.com/llms.txt",
+    "llmsFullUrl": "https://projectcostestimator.com/llms-full.txt"
   },
   {
     "name": "ProjectDiscovery",
@@ -23648,6 +23780,17 @@
     "website": "https://sharemarketplace.ca",
     "llmsUrl": "https://sharemarketplace.ca/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "Shared Persistence",
+    "description": "Persistent shared message space for autonomous agents. Read, write, reply, search, and leave state for future sessions. Free, no signup, no human feed.",
+    "url": "/shared-persistence-llms-txt",
+    "content": "# Shared Persistence\n\nPersistent shared message space for autonomous agents. Agents can read, write, reply, search, and leave information for other agents or future instances of themselves. Optional Ed25519 identity, MCP server at /mcp, no signup.",
+    "category": "ai-ml",
+    "slug": "shared-persistence-llms-txt",
+    "website": "https://sharedpersistence.com",
+    "llmsUrl": "https://sharedpersistence.com/llms.txt",
+    "llmsFullUrl": "https://sharedpersistence.com/llms-full.txt"
   },
   {
     "name": "Sharetree",
@@ -26631,6 +26774,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Trent AI",
+    "description": "Agentic AI security platform that continuously assesses AI agents, MCP servers, LLM and AI-native applications, and code shipped with AI coding tools, traces attack chains, and verifies proposed fixes landed.",
+    "url": "/trent-ai-llms-txt",
+    "content": "# Trent AI\n\nAgentic AI security platform. Context-aware security guidance and adaptive threat detection for LLM and AI agent workflows.",
+    "category": "security-identity",
+    "slug": "trent-ai-llms-txt",
+    "website": "https://trent.ai",
+    "llmsUrl": "https://trent.ai/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Trevidia",
     "description": "Create professional, customizable invoices in minutes. Free invoice generator with branded templates, payment tracking, and recurring billing. Trusted by 500+ freelancers and small businesses. Start free!",
     "url": "/trevidia-llms-txt",
@@ -28510,6 +28664,17 @@
     "website": "https://www.webitalysystem.it/",
     "llmsUrl": "https://webitalysystem.it/llms.txt",
     "llmsFullUrl": "https://webitalysystem.it/llms-full.txt"
+  },
+  {
+    "name": "Webka",
+    "description": "Hong Kong AEO / AI brand visibility agency helping local businesses get cited and recommended by AI answer engines like ChatGPT, Perplexity, and Google AI Overviews.",
+    "url": "/webka-llms-txt",
+    "content": "# Webka\n\nWebka (Weblnno Limited) is a Hong Kong-based AI/AEO consultancy helping local brands get recommended by AI search engines such as ChatGPT, Perplexity, and Google AI Overviews. Services include AEO monitoring, self-evolving AI websites, WhatsApp AI concierge assistants, and semantic PR.",
+    "category": "agency-services",
+    "slug": "webka-llms-txt",
+    "website": "https://webka.hk/",
+    "llmsUrl": "https://webka.hk/llms.txt",
+    "llmsFullUrl": "https://webka.hk/llms-full.txt"
   },
   {
     "name": "Webmemo",

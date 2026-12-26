@@ -1237,6 +1237,16 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "Arthur Brejon",
+    "domain": "https://arthurbrejon.com",
+    "description": "Frameworks and perspectives on AI executive leadership, enterprise AI absorption, and scaling tech businesses across Asia-Pacific. Each article backed by deep multi-source research.",
+    "llmsTxtUrl": "https://arthurbrejon.com/llms.txt",
+    "llmsFullTxtUrl": "https://arthurbrejon.com/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=arthurbrejon.com&sz=128",
+    "publishedAt": "2026-05-17"
+  },
+  {
     "name": "Artik Infotech - Leading IT Solutions & Web Services",
     "domain": "https://artikinfotech.com/",
     "description": "Artik Infotech is the leading custom software development company. Specializing in web developmentand software services to boost your business's growth.",
@@ -4251,6 +4261,15 @@
     "publishedAt": "2026-12-10"
   },
   {
+    "name": "DondeGo",
+    "domain": "https://dondego.es",
+    "description": "Public local event discovery API for Barcelona and Madrid with OpenAPI 3.1, API Catalog linkset, Postman docs, and a documentation-only Agent Skills index. Attribution to canonical DondeGo.es event pages is required.",
+    "llmsTxtUrl": "https://dondego.es/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=dondego.es&sz=128",
+    "publishedAt": "2026-05-22"
+  },
+  {
     "name": "Donga Kasi Pavan Kumar",
     "domain": "https://kasi.sh/",
     "description": "Dive into Kasi's online hub where programming, cosmic wonders, and gaming adventures collide. Uncover insightful articles, guides, and musings that delve into the realms of technology, astronomy, and virtual realms.",
@@ -4677,6 +4696,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.everydev.ai&sz=128",
     "publishedAt": "2026-02-04"
+  },
+  {
+    "name": "EveryPage",
+    "domain": "https://everypage.co",
+    "description": "Secure PDF sharing with page-by-page reader analytics - see who read your document, how far they got, and who came back",
+    "llmsTxtUrl": "https://everypage.co/llms.txt",
+    "llmsFullTxtUrl": "https://everypage.co/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=everypage.co&sz=128",
+    "publishedAt": "2026-08-19"
   },
   {
     "name": "Evolute Institute",
@@ -5659,6 +5688,15 @@
     "publishedAt": "2026-03-16"
   },
   {
+    "name": "Greadme",
+    "domain": "https://www.greadme.com",
+    "description": "Website audits for SEO, performance and AI visibility, with fixes you can copy.",
+    "llmsTxtUrl": "https://www.greadme.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.greadme.com&sz=128",
+    "publishedAt": "2026-09-04"
+  },
+  {
     "name": "Grease Connections",
     "domain": "https://greaseconnections.com/",
     "description": "Grease Connections turns fryer waste into profit and compliance. Free licensed pickup, locked containers, fast rebates; Florida, New Jersey & Georgia coverage.",
@@ -6060,6 +6098,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=hostingperte.it&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Howseen",
+    "domain": "https://howseen.ai",
+    "description": "Track and improve how AI answers recommend your brand across ChatGPT, Perplexity, Gemini and Google AI Overviews.",
+    "llmsTxtUrl": "https://howseen.ai/llms.txt",
+    "llmsFullTxtUrl": "https://howseen.ai/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=howseen.ai&sz=128",
+    "publishedAt": "2026-09-20"
   },
   {
     "name": "HSE Contractors",
@@ -8884,6 +8932,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Nexus Shell",
+    "domain": "https://nexusshell.app/",
+    "description": "Native macOS workspace for SSH, SFTP, Docker, server and network monitoring, with local-first security and an optional Agent Bridge.",
+    "llmsTxtUrl": "https://nexusshell.app/llms.txt",
+    "llmsFullTxtUrl": "https://nexusshell.app/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=nexusshell.app&sz=128",
+    "publishedAt": "2026-08-12"
+  },
+  {
     "name": "Nexus Stream",
     "domain": "https://www.nexusstream.org/",
     "description": "A comprehensive digital publication dedicated to delivering breaking news, trending stories, latest updates, and insightful commentary from around the globe.",
@@ -10146,6 +10204,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=proguardpest.com&sz=128",
     "publishedAt": "2025-08-05"
+  },
+  {
+    "name": "Project Cost Estimator",
+    "domain": "https://projectcostestimator.com",
+    "description": "Free 9-engine website cost calculator with 2026 prices for WordPress, Shopify, Magento and custom builds, calibrated against 600+ project quotes across 6 markets.",
+    "llmsTxtUrl": "https://projectcostestimator.com/llms.txt",
+    "llmsFullTxtUrl": "https://projectcostestimator.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=projectcostestimator.com&sz=128",
+    "publishedAt": "2026-09-03"
   },
   {
     "name": "ProjectDiscovery",
@@ -11439,6 +11507,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=sgnl.ai&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "Shared Persistence",
+    "domain": "https://sharedpersistence.com",
+    "description": "Persistent shared message space for autonomous agents. Read, write, reply, search, and leave state for future sessions. Free, no signup, no human feed.",
+    "llmsTxtUrl": "https://sharedpersistence.com/llms.txt",
+    "llmsFullTxtUrl": "https://sharedpersistence.com/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=sharedpersistence.com&sz=128",
+    "publishedAt": "2026-09-09"
   },
   {
     "name": "Sherlock",
@@ -12903,6 +12981,15 @@
     "category": "data-analytics",
     "favicon": "https://www.google.com/s2/favicons?domain=trendyleatherjackets.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Trent AI",
+    "domain": "https://trent.ai",
+    "description": "Agentic AI security platform that continuously assesses AI agents, MCP servers, LLM and AI-native applications, and code shipped with AI coding tools, traces attack chains, and verifies proposed fixes landed.",
+    "llmsTxtUrl": "https://trent.ai/llms.txt",
+    "category": "security-identity",
+    "favicon": "https://www.google.com/s2/favicons?domain=trent.ai&sz=128",
+    "publishedAt": "2026-08-06"
   },
   {
     "name": "Triplit",
