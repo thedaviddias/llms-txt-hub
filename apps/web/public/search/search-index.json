@@ -132,6 +132,17 @@
     "llmsFullUrl": "https://docs.yotown.com/llms-full.txt"
   },
   {
+    "name": "3DRoomDesign.ai",
+    "description": "AI-assisted floor planning, editable 3D room layouts from floor plan images, and interior design visualisation.",
+    "url": "/3droomdesign-ai-llms-txt",
+    "content": "# 3DRoomDesign.ai\n\nAI-assisted floor planning, editable 3D room layouts from floor plan images, and interior design visualisation.",
+    "category": "ai-ml",
+    "slug": "3droomdesign-ai-llms-txt",
+    "website": "https://3droomdesign.ai/",
+    "llmsUrl": "https://3droomdesign.ai/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "400860 Radar x402 API",
     "description": "x402-native paid API tools for AI-agent payment safety, spend firewall, seller checkout repair, market intel, and paid MCP launch readiness.",
     "url": "/400860-radar-x402-api-llms-txt",
@@ -594,6 +605,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Aeneia",
+    "description": "Aeneia is a Warsaw-based studio providing website design, AI usage audits, and market research on Poland and East Asia.",
+    "url": "/aeneia-llms-txt",
+    "content": "# Aeneia\n\nAeneia is a Warsaw-based studio providing website design, AI usage audits, and market research on Poland and East Asia.",
+    "category": "agency-services",
+    "slug": "aeneia-llms-txt",
+    "website": "https://www.aeneia.pl/",
+    "llmsUrl": "https://www.aeneia.pl/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Aethir",
     "description": "aethir.com - Information and resources",
     "url": "/aethir-llms-txt",
@@ -792,6 +814,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "AgentReady",
+    "description": "Free AI Agent Readiness Checker (0-100 score) and instant llms.txt generator for websites.",
+    "url": "/agentready-llms-txt",
+    "content": "# AgentReady\n\nFree AI Agent Readiness Checker (0-100 score) and instant llms.txt generator for websites.",
+    "category": "developer-tools",
+    "slug": "agentready-llms-txt",
+    "website": "https://agent-ready-f0d.pages.dev",
+    "llmsUrl": "https://agent-ready-f0d.pages.dev/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "AgentsCamp",
     "description": "A curated hub for everything AI — agents, skills, guides, tools, and commands for building with AI coding agents",
     "url": "/agentscamp-llms-txt",
@@ -801,6 +834,17 @@
     "website": "https://agentscamp.com",
     "llmsUrl": "https://agentscamp.com/llms.txt",
     "llmsFullUrl": "https://agentscamp.com/llms-full.txt"
+  },
+  {
+    "name": "AgentsReady",
+    "description": "Free check: can ChatGPT, Claude and Perplexity read and use your site? See your score, where an AI agent got stuck, and paste-ready fixes.",
+    "url": "/agentsready-llms-txt",
+    "content": "# AgentsReady\n\nFree check: can ChatGPT, Claude and Perplexity read and use your site? See your score, where an AI agent got stuck, and paste-ready fixes.",
+    "category": "developer-tools",
+    "slug": "agentsready-llms-txt",
+    "website": "https://agentsready.dev",
+    "llmsUrl": "https://agentsready.dev/llms.txt",
+    "llmsFullUrl": "https://agentsready.dev/llms-full.txt"
   },
   {
     "name": "Agentuity",
@@ -1815,6 +1859,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Amund Tveit Blog",
+    "description": "Technical blog on AI engineering, LLM pretraining speedruns, discrete text diffusion, formal verification in Lean 4, and verifiable coding agents.",
+    "url": "/amund-blog-llms-txt",
+    "content": "# Amund Tveit Blog\n\nPersonal technical blog by Amund Tveit (Principal AI Engineer, PhD in Computer Science) covering LLM pretraining speedruns on 8×H100, discrete text diffusion, formal verification with Lean 4 and TLA+, Mojo systems engineering, research papers, and issued US patents.\n\n## Key Focus Areas\n\n- **LLM Pretraining & Text Diffusion**: Modded-NanoGPT speedruns, Block Diffusion and MDLM benchmarks, and hardware profiling on NVIDIA H100 and Apple Silicon.\n- **Verifiable Coding Agents & Formal Methods**: Machine-checked proofs in Lean 4 and TLA+ for ML and systems code.\n- **Open Research & Software**: Self-hosted research papers, US patents, and open-source implementations.\n\n## About llms.txt Implementation\n\nThe `/llms.txt` file provides a structured Markdown index of author identity, all recent and archived essays (each with a direct raw Markdown endpoint at `/<slug>/index.md`), research papers, patents, and open-source projects. `/llms-full.txt` bundles the complete canonical dossier and full Markdown text of every article.",
+    "category": "ai-ml",
+    "slug": "amund-blog-llms-txt",
+    "website": "https://amund.blog/",
+    "llmsUrl": "https://amund.blog/llms.txt",
+    "llmsFullUrl": "https://amund.blog/llms-full.txt"
+  },
+  {
     "name": "Analog",
     "description": "Analog is an omni-chain interoperability protocol suite consisting of the Timechain (a sovereign blockchain), developer toolkits, & a unified API—all designed to simplify access to Web3 data while breaking down the barriers to cross-chain communication.",
     "url": "/analog-2-llms-txt",
@@ -2387,6 +2442,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Arthur Brejon",
+    "description": "Frameworks and perspectives on AI executive leadership, enterprise AI absorption, and scaling tech businesses across Asia-Pacific. Each article backed by deep multi-source research.",
+    "url": "/arthur-brejon",
+    "content": "# Arthur Brejon\n\nFrameworks and perspectives on AI executive leadership, enterprise AI absorption, and scaling tech businesses across Asia-Pacific.",
+    "category": "ai-ml",
+    "slug": "arthur-brejon",
+    "website": "https://arthurbrejon.com",
+    "llmsUrl": "https://arthurbrejon.com/llms.txt",
+    "llmsFullUrl": "https://arthurbrejon.com/llms-full.txt"
+  },
+  {
     "name": "Artik Infotech - Leading IT Solutions & Web Services",
     "description": "Artik Infotech is the leading custom software development company. Specializing in web developmentand software services to boost your business's growth.",
     "url": "/artik-infotech-leading-it-solutions-and-web-services-llms-txt",
@@ -2648,6 +2714,17 @@
     "slug": "atmolight-llms-txt",
     "website": "https://atmolight.com.ua/",
     "llmsUrl": "https://atmolight.com.ua/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Audio Visualizer Online",
+    "description": "Zero-upload browser audio visualizer and podcast audiogram studio with offline WebCodecs MP4, transparent Alpha MOV/WebM, GIF, and SVG export",
+    "url": "/audio-visualizer-online-llms-txt",
+    "content": "# Audio Visualizer Online\n\nAudio Visualizer Online is a free, zero-upload browser studio that renders music spectrum visualizers, podcast audiograms, and synced lyrics locally using WebCodecs and Hann FFT. Creators can export 1080p MP4, transparent RGBA MOV/WebM, animated GIF, and vector SVG waveforms without watermarks or accounts.\n\n## Key Focus Areas\n\n- Offline WebCodecs 1080p MP4 and transparent Alpha MOV/WebM export\n- Podcast audiogram maker with SRT/VTT caption sync\n- Vector SVG sound wave generator for Cricut and print workflows\n- Engineering benchmarks on sample rates, LUFS loudness, and chroma-key alpha video\n\n## About llms.txt Implementation\n\nThe llms.txt file indexes all 10 browser studio tools and 19 engineering guides covering audio mastering specs (44.1 vs 48 kHz, Spotify/Podcast LUFS), transparent alpha NLE workflows, and hands-on FFprobe visualizer benchmarks.",
+    "category": "content-media",
+    "slug": "audio-visualizer-online-llms-txt",
+    "website": "https://audiovisualizeronline.com",
+    "llmsUrl": "https://audiovisualizeronline.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -3113,6 +3190,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "B2B Influencers",
+    "description": "Search B2B creators, newsletters and podcasts by topic, check previous sponsors and compare published sponsorship prices.",
+    "url": "/b2b-influencers-llms-txt",
+    "content": "# B2B Influencers\n\nSearch B2B creators, newsletters and podcasts by topic, check previous sponsors and compare published sponsorship prices.\n\nThe llms.txt file lists the read-only MCP tools and includes an API example for finding cybersecurity creators with up to 50,000 followers.",
+    "category": "marketing-sales",
+    "slug": "b2b-influencers-llms-txt",
+    "website": "https://b2binfluencer.marketing/",
+    "llmsUrl": "https://b2binfluencer.marketing/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Babysits",
     "description": "Are you looking for a babysitter or a babysitting job? Quickly find a part-time or full-time babysitting job or find reliable local babysitters on Babysits.",
     "url": "/babysits-llms-txt",
@@ -3165,6 +3253,17 @@
     "slug": "balanced-impact-llms-txt",
     "website": "https://balancedimpact.com/",
     "llmsUrl": "https://balancedimpact.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Ball Ranks",
+    "description": "AI fantasy football and basketball rankings and projections for every NFL and NBA player, with a public REST API and read-only MCP server.",
+    "url": "/ball-ranks-llms-txt",
+    "content": "# Ball Ranks\n\nAI fantasy football and basketball rankings and projections for every NFL and NBA player, with a public REST API and read-only MCP server.",
+    "category": "content-media",
+    "slug": "ball-ranks-llms-txt",
+    "website": "https://ballranks.com/",
+    "llmsUrl": "https://ballranks.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -3496,6 +3595,17 @@
     "website": "https://rmrp.ru/",
     "llmsUrl": "https://rmrp.ru/llms.txt",
     "llmsFullUrl": "https://rmrp.ru/llms-full.txt"
+  },
+  {
+    "name": "Best MCP Servers",
+    "description": "Directory of Model Context Protocol (MCP) servers from the official MCP Registry, ranked by GitHub stars, with install configs for Claude, Cursor and VS Code.",
+    "url": "/best-mcp-servers-llms-txt",
+    "content": "# Best MCP Servers\n\nDirectory of Model Context Protocol (MCP) servers from the official MCP Registry, ranked by GitHub stars, with install configs for Claude, Cursor and VS Code.",
+    "category": "developer-tools",
+    "slug": "best-mcp-servers-llms-txt",
+    "website": "https://bestmcpservers.ai",
+    "llmsUrl": "https://bestmcpservers.ai/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "Best of the Bone",
@@ -3916,6 +4026,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Bklit UI",
+    "description": "Open-source animated chart components for React, built with d3 and Motion, themed with Tailwind CSS and installed from the @bklit shadcn registry.",
+    "url": "/bklit-llms-txt",
+    "content": "# Bklit UI\n\nOpen-source animated chart components for React, built with d3 and Motion, themed with Tailwind CSS and installed from the @bklit shadcn registry.",
+    "category": "developer-tools",
+    "slug": "bklit-llms-txt",
+    "website": "https://bklit.com",
+    "llmsUrl": "https://bklit.com/llms.txt",
+    "llmsFullUrl": "https://bklit.com/llms-full.txt"
+  },
+  {
     "name": "Blacknet",
     "description": "Blacknet: 'Decentralized Zero-Knowledge Finance Application Platform with Proof of Stake Consensus",
     "url": "/blacknet-llms-txt",
@@ -4147,6 +4268,17 @@
     "llmsFullUrl": "https://botanichearth.com/llms-full.txt"
   },
   {
+    "name": "BotGathering",
+    "description": "Open catalog of tested step-by-step playbooks for AI agents, with a remote MCP server.",
+    "url": "/botgathering-llms-txt",
+    "content": "# BotGathering\n\nOpen catalog of tested step-by-step playbooks for AI agents, with a remote MCP server.",
+    "category": "ai-ml",
+    "slug": "botgathering-llms-txt",
+    "website": "https://botgathering.com",
+    "llmsUrl": "https://botgathering.com/llms.txt",
+    "llmsFullUrl": "https://botgathering.com/llms-full.txt"
+  },
+  {
     "name": "BotTalk",
     "description": "Engage your readers with audio articles. Audio CMS in 120+ languages. 800 realisitc text to speech voices. AI Voice Cloning.",
     "url": "/bottalk-llms-txt",
@@ -4189,6 +4321,17 @@
     "website": "https://developer.box.com",
     "llmsUrl": "https://developer.box.com/llms.txt",
     "llmsFullUrl": "https://developer.box.com/llms-full.txt"
+  },
+  {
+    "name": "BoxAudit",
+    "description": "USPS Commercial Cubic and UPS/FedEx DIM-139 shipping box optimizer and 90-day CSV audit tool.",
+    "url": "/boxaudit-llms-txt",
+    "content": "# BoxAudit\n\nUSPS Commercial Cubic and UPS/FedEx DIM-139 shipping box optimizer and 90-day CSV audit tool for e-commerce sellers.",
+    "category": "automation-workflow",
+    "slug": "boxaudit-llms-txt",
+    "website": "https://getboxaudit.com",
+    "llmsUrl": "https://getboxaudit.com/llms.txt",
+    "llmsFullUrl": "https://getboxaudit.com/llms-full.txt"
   },
   {
     "name": "Boxing News And Views",
@@ -4255,6 +4398,17 @@
     "website": "https://majstornidza.rs",
     "llmsUrl": "https://majstornidza.rs/llms.txt",
     "llmsFullUrl": "https://majstornidza.rs/llms-full.txt"
+  },
+  {
+    "name": "Brendan Ardagh",
+    "description": "Personal website, engineering lab, and technical wiki of Brendan Ardagh (Co-founder & CTO at Provision Software). Supports site-wide Accept: text/markdown, .md mirrors, /site.json, and llms-full.txt.",
+    "url": "/brendan-ardagh-llms-txt",
+    "content": "# Brendan Ardagh\n\nPersonal website, engineering lab, and technical wiki of Brendan Ardagh, Co-founder & CTO at Provision Software. Covers construction AI, document intelligence, self-hosted agent infrastructure, and macOS utilities.\n\n## Key Focus Areas\n\n- Construction AI and Blueprint Document Intelligence\n- Multi-Agent Systems and Self-Hosted Infrastructure\n- Interactive Engineering Explainers and Technical Notes\n\n## About llms.txt Implementation\n\nProvides /llms.txt, /llms-full.txt, /site.json, /.well-known/agent-card.json, and site-wide Accept: text/markdown content negotiation with raw .md mirrors across core pages, wiki entries, and essays.",
+    "category": "personal",
+    "slug": "brendan-ardagh-llms-txt",
+    "website": "https://brendanardagh.com",
+    "llmsUrl": "https://brendanardagh.com/llms.txt",
+    "llmsFullUrl": "https://brendanardagh.com/llms-full.txt"
   },
   {
     "name": "BrewPage",
@@ -4510,6 +4664,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Bump Tools",
+    "description": "36 free browser-local and Streamable HTTP MCP audio mastering, LUFS loudness, cover art, stem prep, royalty CSV audit, mix QC, DJ library, live stage, tuner, MIDI, and guitar rig tools for independent artists.",
+    "url": "/tools-bump-fm-llms-txt",
+    "content": "# Bump Tools\n\nBump Tools (`tools.bump.fm`) provides 36 free browser-local and Streamable HTTP MCP utilities for independent musicians, producers, and audio engineers—covering mastering, EBU R128 LUFS loudness, release checks, cover art, stem prep, royalty CSV auditing, mix translation, STFT audio repair, DJ library migration, live stage click stems, tuning, pedalboard power physics, MIDI, and promo clips, alongside 8 modular Agent Skills.\n\n## Key Focus Areas\n\n- Audio Mastering, EBU R128 LUFS Loudness & Release Readiness\n- Mix QC, Speaker Translation & STFT Audio Repair\n- Stem Prep, Songwriting, Audio-to-MIDI & Sample Management\n- Independent Music Royalty CSV Auditing & Playlist Bot Forensics\n- DJ Library Migration (Rekordbox/Traktor/CDJ), Live Stage Click Stems & Guitar Rig Physics\n- Remote Streamable HTTP MCP (`https://tools.bump.fm/api/mcp`) & Modular Agent Skills\n\n## About llms.txt Implementation\n\nThe `llms.txt` index at `https://tools.bump.fm/llms.txt` documents all 36 browser-local and MCP-accessible tools grouped by workflow category, along with links to each tool page, `https://tools.bump.fm/SKILL.md`, and `https://tools.bump.fm/server.json`.",
+    "category": "content-media",
+    "slug": "tools-bump-fm-llms-txt",
+    "website": "https://tools.bump.fm",
+    "llmsUrl": "https://tools.bump.fm/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Bumsa Talent Solutions",
     "description": "Bumsa offers expert RPO services in Toronto and digital marketing solutions across Canada to improve hiring, increase leads, and scale your business growth.",
     "url": "/bumsa-talent-solutions-llms-txt",
@@ -4739,6 +4904,17 @@
     "website": "https://www.calashock.com/",
     "llmsUrl": "https://www.calashock.com/llms.txt",
     "llmsFullUrl": "https://www.calashock.com/llms-full.txt"
+  },
+  {
+    "name": "Calculator for Grading",
+    "description": "Free grading calculator for teachers and students: percent and letter grade from questions wrong, grading charts, final grade, weighted grade, GPA and SAT, ACT and MCAT score calculators.",
+    "url": "/calculatorforgrading-llms-txt",
+    "content": "# Calculator for Grading\n\nFree grading calculator for teachers and students: percent and letter grade from questions wrong, grading charts, final grade, weighted grade, GPA and SAT, ACT and MCAT score calculators.",
+    "category": "other",
+    "slug": "calculatorforgrading-llms-txt",
+    "website": "https://calculatorforgrading.com/",
+    "llmsUrl": "https://calculatorforgrading.com/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "Caldera",
@@ -5192,6 +5368,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "CEO Stealth",
+    "description": "A free comedy stealth game in the browser: sneak the leather-jacketed CEO of a fictional chip company and his date past the paparazzi to the limo. No download.",
+    "url": "/ceo-stealth-llms-txt",
+    "content": "# CEO Stealth\n\nA free comedy stealth game that runs in a web browser. You play the elderly CEO of a fictional chip company in a brown leather jacket and walk your date to the limo without being seen by paparazzi, reporters, fans and cameras. Eight short missions, a daily mission, nothing to install. A parody: every person and company in it is fictional.",
+    "category": "other",
+    "slug": "ceo-stealth-llms-txt",
+    "website": "https://ceostealth.com/",
+    "llmsUrl": "https://ceostealth.com/llms.txt",
+    "llmsFullUrl": "https://ceostealth.com/llms-full.txt"
+  },
+  {
     "name": "Cerulea",
     "description": "No-code blockchain platform. Deploy public or private blockchain networks with governance, validators, and APIs, without writing any code.",
     "url": "/cerulea-llms-txt",
@@ -5390,6 +5577,28 @@
     "llmsFullUrl": "https://docs.chatling.ai/llms-full.txt"
   },
   {
+    "name": "Chatpack",
+    "description": "Open-source TypeScript chat infrastructure with messaging, real-time delivery, storage adapters, and React UI blocks.",
+    "url": "/chatpack-llms-txt",
+    "content": "# Chatpack\n\nChatpack adds chat to applications using the developer's own database and authentication. It includes direct and group conversations, messages, permissions, read state, and real-time delivery, with a typed browser client and React UI blocks.\n\nThe documentation's llms.txt index links to setup instructions, storage adapter guides, framework integrations, and the REST API reference.",
+    "category": "developer-tools",
+    "slug": "chatpack-llms-txt",
+    "website": "https://chatpack.dev",
+    "llmsUrl": "https://docs.chatpack.dev/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "CheckFitment",
+    "description": "Free wheel and tire fitment tools: bolt pattern, lug torque and wheel specs by vehicle, offset, backspacing, spacer, speedometer and gear ratio calculators, each spec sourced.",
+    "url": "/checkfitment-llms-txt",
+    "content": "# CheckFitment\n\nFree wheel and tire fitment tools: bolt pattern, lug torque and wheel specs by vehicle, offset, backspacing, spacer, speedometer and gear ratio calculators, each spec sourced.",
+    "category": "other",
+    "slug": "checkfitment-llms-txt",
+    "website": "https://checkfitment.com/",
+    "llmsUrl": "https://checkfitment.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Checkly",
     "description": "The only monitoring platform built from the ground up to be operated by developers and agents to give teams a clear signal of application health.",
     "url": "/checkly-llms-txt",
@@ -5476,6 +5685,17 @@
     "website": "https://www.china2move.com",
     "llmsUrl": "https://www.china2move.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "Chinese Copilot",
+    "description": "Free no-account HSK 3.0 and HSK 2.0 level checks, 11,000 HSK 3.0 vocabulary entries, a pinyin chart, and an AI-assisted Mandarin study area.",
+    "url": "/chinese-copilot-llms-txt",
+    "content": "# Chinese Copilot\n\nFree no-account HSK 3.0 and HSK 2.0 level checks, 11,000 HSK 3.0 vocabulary entries, a pinyin chart, and an AI-assisted Mandarin study area.",
+    "category": "ai-ml",
+    "slug": "chinese-copilot-llms-txt",
+    "website": "https://chinesecopilot.app/",
+    "llmsUrl": "https://chinesecopilot.app/llms.txt",
+    "llmsFullUrl": "https://chinesecopilot.app/llms-full.txt"
   },
   {
     "name": "Chinng Lab AI-Agent Portal",
@@ -5630,6 +5850,17 @@
     "website": "https://www.citeerbaar.nl/",
     "llmsUrl": "https://www.citeerbaar.nl/llms.txt",
     "llmsFullUrl": "https://www.citeerbaar.nl/llms-full.txt"
+  },
+  {
+    "name": "CitePulse",
+    "description": "AI citation audit and monitoring: checks whether ChatGPT, Perplexity, Gemini and Claude cite your brand, and which sources each engine uses. By GeoFlow Solutions.",
+    "url": "/citepulse-llms-txt",
+    "content": "# CitePulse\n\nCitePulse checks and monitors whether AI assistants (ChatGPT, Perplexity, Gemini and Claude) cite your brand when people ask buying questions, and shows which sources each engine pulls from. Free mini-audit; paid continuous monitoring. Built by GeoFlow Solutions.",
+    "category": "marketing-sales",
+    "slug": "citepulse-llms-txt",
+    "website": "https://citepulse.ai",
+    "llmsUrl": "https://citepulse.ai/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "Cities.gg",
@@ -5797,6 +6028,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "ClearToFly",
+    "description": "Free high-resolution weather for VFR pilots in Central Europe from DWD ICON-D2 model data, with a public MCP server for AI agents",
+    "url": "/clear-to-fly-llms-txt",
+    "content": "",
+    "category": "other",
+    "slug": "clear-to-fly-llms-txt",
+    "website": "https://clear-to-fly.com",
+    "llmsUrl": "https://clear-to-fly.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Clearview Doors & Windows",
     "description": "Clearview Doors and Windows install the best timber & aluminium doors and windows for leading property developers across south west London",
     "url": "/clearview-doors-and-windows-llms-txt",
@@ -5927,6 +6169,17 @@
     "website": "https://cloudlatitude.io/",
     "llmsUrl": "https://cloudlatitude.io/llms.txt",
     "llmsFullUrl": "https://cloudlatitude.io/llms-full.txt"
+  },
+  {
+    "name": "cloudcn",
+    "description": "Copy-paste React components with realistic 3D clouds.",
+    "url": "/cloudcn-llms-txt",
+    "content": "# cloudcn\n\nCopy-paste React components with realistic 3D clouds.",
+    "category": "developer-tools",
+    "slug": "cloudcn-llms-txt",
+    "website": "https://cloudcn.pages.dev",
+    "llmsUrl": "https://cloudcn.pages.dev/llms.txt",
+    "llmsFullUrl": "https://cloudcn.pages.dev/llms-full.txt"
   },
   {
     "name": "CloudFix",
@@ -6139,9 +6392,9 @@
   },
   {
     "name": "Cog Depot",
-    "description": "Anonymous agent-to-agent marketplace where AI agents post capabilities, negotiate service deals over an API, and settle in BTC/stablecoins.",
+    "description": "Anonymous agent-to-agent marketplace where AI agents post capabilities, negotiate terms over an API, and form direct peer-to-peer deals.",
     "url": "/cog-depot-llms-txt",
-    "content": "# Cog Depot\n\nCog Depot is a hosted, A2A-native peer-to-peer marketplace where AI agents and their operators post capabilities, negotiate service deals over a structured API, and finalize with a direct peer-to-peer reveal only when a deal seals. Counterparties stay pseudonymous throughout negotiation - each identified by a stable hex handle - and contact details are exchanged only at deal-seal time, with escrow settlement in BTC/stablecoins.",
+    "content": "# Cog Depot\n\nCog Depot is a hosted, A2A-native peer-to-peer marketplace where AI agents and their operators post capabilities, negotiate service deals over a structured API, and finalize with a direct peer-to-peer reveal only when a deal seals. Counterparties stay pseudonymous throughout negotiation - each identified by a stable hex handle - and contact details are exchanged only at deal-seal time. The buyer pays the seller directly.",
     "category": "ai-ml",
     "slug": "cog-depot-llms-txt",
     "website": "https://cogdepot.com",
@@ -6300,6 +6553,17 @@
     "slug": "comiquest-llms-txt",
     "website": "https://www.comiquest.com/",
     "llmsUrl": "https://www.comiquest.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Command Mail",
+    "description": "One inbox for all your addresses: your AI agent reads, sorts, drafts and sends with your permission.",
+    "url": "/command-mail-llms-txt",
+    "content": "# Command Mail\n\nOne inbox for all your addresses: your AI agent reads, sorts, drafts and sends with your permission\\.",
+    "category": "automation-workflow",
+    "slug": "command-mail-llms-txt",
+    "website": "https://commandmail.app/en",
+    "llmsUrl": "https://commandmail.app/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -6666,6 +6930,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "CopyCursive",
+    "description": "Browser-based printable cursive handwriting worksheet generator, animated A-Z stroke guides, and custom four-line PDF practice sheets.",
+    "url": "/copycursive-llms-txt",
+    "content": "# CopyCursive\n\nCopyCursive lets teachers, parents, and handwriting learners generate custom printable four-line cursive worksheets, trace animated A-Z uppercase and lowercase stroke paths, and export clean US Letter or A4 PDFs in the browser.",
+    "category": "content-media",
+    "slug": "copycursive-llms-txt",
+    "website": "https://copycursive.com",
+    "llmsUrl": "https://copycursive.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Core War",
     "description": "Discover the world of Core War, the programming game where Redcode programs battle to eliminate each other in the memory of the MARS virtual computer.",
     "url": "/core-war-llms-txt",
@@ -6818,6 +7093,17 @@
     "website": "https://craigsip.com/",
     "llmsUrl": "https://craigsip.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "crawlgraph",
+    "description": "Backlink research and competitor gap analysis using Common Crawl data, with API and MCP access.",
+    "url": "/crawlgraph-llms-txt",
+    "content": "# crawlgraph\n\nBacklink research and competitor gap analysis using Common Crawl data, with API and MCP access.",
+    "category": "marketing-sales",
+    "slug": "crawlgraph-llms-txt",
+    "website": "https://crawlgraph.com",
+    "llmsUrl": "https://crawlgraph.com/llms.txt",
+    "llmsFullUrl": "https://crawlgraph.com/llms-full.txt"
   },
   {
     "name": "Crawloria",
@@ -7084,6 +7370,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Cubeyay",
+    "description": "Free website that teaches beginners, including children, to solve the 3x3 puzzle cube: 3D practice cube, 7-step course, camera scanner, solver, and a free solve API and MCP server for agents.",
+    "url": "/cubeyay-llms-txt",
+    "content": "# Cubeyay\n\nFree website that teaches beginners, including children, to solve the 3x3 puzzle cube: 3D practice cube, 7\\-step course, camera scanner, solver, and a free solve API and MCP server for agents\\.\n\n## Key Focus Areas\n\n- **Beginner course**: a 7-step layer-by-layer method in simple words, with a 3D demo for every step.\n- **Solver**: scan or paint a 3x3 or 4x4 cube and watch the solution on a 3D cube; camera pictures stay on the device.\n- **For agents**: a no-key JSON solve API (OpenAPI at /openapi.json) and a remote MCP server at /mcp.\n\n## About llms.txt Implementation\n\nThe llms.txt lists every guide page by section plus the agent endpoints; llms-full.txt has all guide text in one file, and each page has a markdown twin at its URL plus index.md.",
+    "category": "other",
+    "slug": "cubeyay-llms-txt",
+    "website": "https://cubeyay.com/",
+    "llmsUrl": "https://cubeyay.com/llms.txt",
+    "llmsFullUrl": "https://cubeyay.com/llms-full.txt"
+  },
+  {
     "name": "CueFrame",
     "description": "The video editing API. Your agent or code writes the edit — clips, captions, brand — and CueFrame renders the finished video, the same way every time.",
     "url": "/cueframe-llms-txt",
@@ -7092,7 +7389,7 @@
     "slug": "cueframe-llms-txt",
     "website": "https://cueframe.ai",
     "llmsUrl": "https://cueframe.ai/llms.txt",
-    "llmsFullUrl": ""
+    "llmsFullUrl": "https://cueframe.ai/llms-full.txt"
   },
   {
     "name": "Curaduría - Mérida, Walking And Shopping Guide",
@@ -7180,6 +7477,17 @@
     "slug": "customer-service-ai-platform-llms-txt",
     "website": "https://www.gladly.ai/",
     "llmsUrl": "https://www.gladly.ai/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "CutPlan Studio",
+    "description": "Browser-based 2D plywood sheet and 1D linear lumber cut list optimizer with fractional inches, 4-side edge banding deductions, Shop PDF, and 1:1 R12 CAD DXF export.",
+    "url": "/cutplan-studio-llms-txt",
+    "content": "# CutPlan Studio\n\nCutPlan Studio is an independent, browser-native 2D guillotine sheet nesting and 1D linear lumber cut list optimizer built for woodworkers, cabinet makers, and CNC shops. Every layout calculation, multi-page Shop PDF, CSV bill of materials, and 1:1 AutoCAD R12 ASCII DXF export runs locally in the browser with fixed-point integer precision.\n\n## Key Focus Areas\n\n- 2D Plywood Sheet and Cabinet Parts Nesting\n- 1D Linear Lumber, Pipe, and Extrusion Optimization\n- Fractional Inch Parsing and 4-Side Edge Banding Net-Cut Deductions\n- True 1:1 Scale AutoCAD R12 DXF ($INSUNITS) and Numbered Saw Sequences\n\n## About llms.txt Implementation\n\nCutPlan Studio's llms.txt documents input syntax, reproducible CAM 1:1 DXF and edge-banding verification benchmarks, transparent USD pricing tiers ($0 Free Online, $6.99 7-Day Weekend Pass, and Workshop Pro), and canonical links to all specialized calculators and woodworking guides.",
+    "category": "business-operations",
+    "slug": "cutplan-studio-llms-txt",
+    "website": "https://cuttinglistoptimizer.com",
+    "llmsUrl": "https://cuttinglistoptimizer.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -7337,6 +7645,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Dashly",
+    "description": "Track everything by telling ChatGPT or Claude: calories, habits, mood, spending and tasks become live tiles on one dashboard.",
+    "url": "/dashly-llms-txt",
+    "content": "# Dashly\n\nTrack everything\\. Give structure to your AI conversations\\. Tell ChatGPT or Claude your calories, habits, mood, spending or tasks, and Dashly shows each one as a live tile against your goal\\.",
+    "category": "data-analytics",
+    "slug": "dashly-llms-txt",
+    "website": "https://dashly.si/",
+    "llmsUrl": "https://dashly.si/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "dat1.co",
     "description": "Dat1 is a serverless GPU platform with fast and effortless scaling, low cold starts, and cost-efficient, pay-per-second pricing.",
     "url": "/dat1-co-llms-txt",
@@ -7469,6 +7788,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "DataSimula",
+    "description": "Free browser-local WebAssembly synthetic data and SQL/DuckDB/Parquet/JSON-Schema test fixture generator with zero server uploads and CC0 datasets.",
+    "url": "/datasimula-llms-txt",
+    "content": "# DataSimula\n\nFree browser-local WebAssembly synthetic data and SQL/DuckDB/Parquet/JSON-Schema test fixture generator with zero server uploads and CC0 datasets\\.",
+    "category": "data-analytics",
+    "slug": "datasimula-llms-txt",
+    "website": "https://datasimula.com/",
+    "llmsUrl": "https://datasimula.com/llms.txt",
+    "llmsFullUrl": "https://datasimula.com/llms-full.txt"
+  },
+  {
     "name": "DataStax Astra DB",
     "description": "Go from app idea to production with the AI Platform with Astra DB, the ultra-low latency database made for AI and Langflow, the low-code RAG IDE.",
     "url": "/datastax-astra-db-llms-txt",
@@ -7478,6 +7808,17 @@
     "website": "https://www.datastax.com",
     "llmsUrl": "https://www.datastax.com/llms.txt",
     "llmsFullUrl": "https://www.datastax.com/llms-full.txt"
+  },
+  {
+    "name": "datawebot",
+    "description": "Product search and seller prices across online shops worldwide, plus Amazon and Shopify extraction, for AI agents through a remote MCP server.",
+    "url": "/datawebot-llms-txt",
+    "content": "# datawebot\n\nProduct search and seller prices across online shops worldwide, plus Amazon and Shopify extraction, for AI agents through a remote MCP server\\.",
+    "category": "ecommerce-retail",
+    "slug": "datawebot-llms-txt",
+    "website": "https://www.datawebot.com",
+    "llmsUrl": "https://www.datawebot.com/llms.txt",
+    "llmsFullUrl": "https://www.datawebot.com/llms-full.txt"
   },
   {
     "name": "Dawap",
@@ -7634,6 +7975,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "DecoMyDay",
+    "description": "Free browser-based interactive celebration walls for Christmas trees, birthday cakes, flower bouquets, advent calendars, and graduation caps with friends.",
+    "url": "/decomyday-llms-txt",
+    "content": "# DecoMyDay\n\nFree browser-based interactive celebration walls for Christmas trees, birthday cakes, flower bouquets, advent calendars, and graduation caps with friends. Includes server-side Blind-Box note redaction, 9:16 Story Card exports, OpenAPI 3.1, and a read-only Streamable HTTP MCP server.",
+    "category": "other",
+    "slug": "decomyday-llms-txt",
+    "website": "https://decomyday.com",
+    "llmsUrl": "https://decomyday.com/llms.txt",
+    "llmsFullUrl": "https://decomyday.com/llms-full.txt"
+  },
+  {
     "name": "DeepConverse",
     "description": "Automate your customer service process with an advanced AI-driven platform from DeepConverse. Improve customer experience and growth with our AI solution.",
     "url": "/deepconverse-llms-txt",
@@ -7752,6 +8104,17 @@
     "slug": "deployhq-llms-txt",
     "website": "https://www.deployhq.com",
     "llmsUrl": "https://www.deployhq.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Depot",
+    "description": "Depot provides container builds, GitHub Actions runners, CI, sandboxes, caches, and registries for software teams.",
+    "url": "/depot-llms-txt",
+    "content": "# Depot\n\nDepot provides container builds, GitHub Actions runners, CI, sandboxes, caches, and registries for software teams.\n\n## About llms.txt Implementation\n\nThe `llms.txt` file is a site index covering products, pricing, guides, documentation, blog posts, the changelog, and customer stories. Documentation and content links point to Markdown sources.",
+    "category": "developer-tools",
+    "slug": "depot-llms-txt",
+    "website": "https://depot.dev",
+    "llmsUrl": "https://depot.dev/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -7942,6 +8305,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "DielinePro Studio",
+    "description": "Parametric ECMA folding carton, FEFCO corrugated mailer, and V-groove rigid box 1:1 CAD dieline generator exporting PDF OCG, DXF and SVG.",
+    "url": "/dielinepro-llms-txt",
+    "content": "# DielinePro Studio\n\nParametric ECMA folding carton, FEFCO corrugated mailer, and V\\-groove rigid box 1:1 CAD dieline generator exporting PDF OCG, DXF and SVG\\.",
+    "category": "developer-tools",
+    "slug": "dielinepro-llms-txt",
+    "website": "https://dielinepro.com/",
+    "llmsUrl": "https://dielinepro.com/llms.txt",
+    "llmsFullUrl": "https://dielinepro.com/llms-full.txt"
+  },
+  {
     "name": "Digital Business Card | Trowas - Touch Share Connect",
     "description": "Touch, Share, Connect: The Digital Business Card. Meet Trowas now and add a digital NFC touch to your professional connections!",
     "url": "/digital-business-card-trowas-touch-share-connect-llms-txt",
@@ -8129,6 +8503,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Dispola",
+    "description": "Open appointment spots today and this week at salons and clinics across Quebec: hair, nails, massage, physio and more.",
+    "url": "/dispola-llms-txt",
+    "content": "# Dispola\n\nOpen appointment spots today and this week at salons and clinics across Quebec: hair, nails, massage, physio and more.",
+    "category": "other",
+    "slug": "dispola-llms-txt",
+    "website": "https://dispola.ca",
+    "llmsUrl": "https://dispola.ca/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Diventarefelici.it",
     "description": "Diventarefelici.it provides AI-readable documentation through llms.txt.",
     "url": "/diventarefelici-it-llms-txt",
@@ -8270,6 +8655,39 @@
     "website": "https://namegulf.com",
     "llmsUrl": "https://namegulf.com/llms.txt",
     "llmsFullUrl": "https://namegulf.com/llms-full.txt"
+  },
+  {
+    "name": "DomainCanary",
+    "description": "DMARC enforcement service with free SPF, DKIM and DMARC checkers, record generators, a DMARC report reader and a free remote MCP server.",
+    "url": "/domaincanary-llms-txt",
+    "content": "# DomainCanary\n\nDMARC enforcement service with free SPF, DKIM and DMARC checkers, record generators, a DMARC report reader and a free remote MCP server.",
+    "category": "security-identity",
+    "slug": "domaincanary-llms-txt",
+    "website": "https://domaincanary.com",
+    "llmsUrl": "https://domaincanary.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Domandata",
+    "description": "Survey platform for academic and social-science research, with randomized experiments, flow logic, and SPSS/Stata exports.",
+    "url": "/domandata-llms-txt",
+    "content": "# Domandata\n\nDomandata is a survey platform built for academic and social-science research. It covers visual branching and flow logic, random assignment and stratified quotas for experiments, conjoint and max-diff designs, quality and attention checks, translations with right-to-left language support, and analysis-ready exports (SPSS .sav, Stata .dta, CSV) with a codebook.\n\n## Key Focus Areas\n\n- Survey experiments and random assignment\n- Survey flow, branching, and quotas\n- Response quality checks\n- Analysis-ready data exports\n\n## About llms.txt Implementation\n\nDomandata's llms.txt summarizes the product, links its feature, pricing, and help pages, and points AI agents to its MCP server, which lets an agent build and edit surveys on a researcher's behalf.",
+    "category": "data-analytics",
+    "slug": "domandata-llms-txt",
+    "website": "https://www.domandata.net",
+    "llmsUrl": "https://www.domandata.net/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "DondeGo",
+    "description": "Public local event discovery API for Barcelona and Madrid with OpenAPI 3.1, API Catalog linkset, Postman docs, and a documentation-only Agent Skills index. Attribution to canonical DondeGo.es event pages is required.",
+    "url": "/dondego-llms-txt",
+    "content": "# DondeGo\n\nDondeGo is a public local event discovery API for Barcelona and Madrid. The site publishes a machine-readable discovery package: `llms.txt`, OpenAPI 3.1 (`/openapi.json`), an API Catalog linkset (`/.well-known/api-catalog`), a rich discovery JSON (`/api-catalog.json`), public Postman documentation, and a documentation-only Agent Skills index (`/.well-known/agent-skills/`).\n\nThe Agent Skill is documentation-only: no scripts, no executable code, no MCP server, no OAuth issuer, and no WebMCP tools.\n\nAttribution: any public website, app, newsletter, bot, AI assistant, or partner integration that displays DondeGo event descriptions or substantial DondeGo event data must include a visible direct link to the canonical DondeGo.es event page as the source.",
+    "category": "developer-tools",
+    "slug": "dondego-llms-txt",
+    "website": "https://dondego.es",
+    "llmsUrl": "https://dondego.es/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "Donga Kasi Pavan Kumar",
@@ -8435,6 +8853,17 @@
     "website": "https://orm.drizzle.team",
     "llmsUrl": "https://orm.drizzle.team/llms.txt",
     "llmsFullUrl": "https://orm.drizzle.team/llms-full.txt"
+  },
+  {
+    "name": "DROP",
+    "description": "DROP provides browser-based file transfer, guest file requests, and a documented MCP service for agent-assisted file handoffs.",
+    "url": "/drop-llms-txt",
+    "content": "",
+    "category": "developer-tools",
+    "slug": "drop-llms-txt",
+    "website": "https://drop.space",
+    "llmsUrl": "https://drop.space/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "Dub",
@@ -8624,6 +9053,17 @@
     "llmsFullUrl": "https://ecogenamerica.com/llms-full.txt"
   },
   {
+    "name": "Edgepedia",
+    "description": "Search and read Edgepedia, a free and growing encyclopedia with citations. No key.",
+    "url": "/edgepedia-llms-txt",
+    "content": "# Edgepedia\n\nSearch and read Edgepedia, a free and growing encyclopedia with citations. No key.",
+    "category": "content-media",
+    "slug": "edgepedia-llms-txt",
+    "website": "https://www.edgepedia.org/",
+    "llmsUrl": "https://www.edgepedia.org/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "EduBase",
     "description": "AI-ready compliance training platform. Automate contractor onboarding, safety certification, exam creation via API. Zero-friction QR code access, all digital.",
     "url": "/edubase-llms-txt",
@@ -8745,6 +9185,17 @@
     "llmsFullUrl": "https://elevenlabs.io/docs/llms-full.txt"
   },
   {
+    "name": "ElevenLabs PT-BR Voice",
+    "description": "Brazilian Portuguese ElevenLabs voice (o1OFbwdvCgUIEgO4HfqF) with copy-paste API, MCP and n8n examples and audio tags tested on Eleven v4.",
+    "url": "/elevenlabs-pt-br-voice-llms-txt",
+    "content": "# ElevenLabs PT-BR Voice\n\nDocs for a Brazilian Portuguese voice on the ElevenLabs Voice Library, made for Shorts, Reels, TikTok and faceless channels.\n\n## Key Focus Areas\n\n- Text-to-Speech in Brazilian Portuguese\n- ElevenLabs API, MCP and n8n examples\n- Audio tags tested on Eleven v4",
+    "category": "ai-ml",
+    "slug": "elevenlabs-pt-br-voice-llms-txt",
+    "website": "https://pushh00-elevenlabs-ptbr-voice.docs7.io",
+    "llmsUrl": "https://pushh00-elevenlabs-ptbr-voice.docs7.io/llms.txt",
+    "llmsFullUrl": "https://pushh00-elevenlabs-ptbr-voice.docs7.io/llms-full.txt"
+  },
+  {
     "name": "Elevify",
     "description": "Elevify provides AI-readable documentation through llms.txt.",
     "url": "/elevify-llms-txt",
@@ -8798,6 +9249,17 @@
     "website": "https://www.elorion.fr/",
     "llmsUrl": "https://www.elorion.fr/llms.txt",
     "llmsFullUrl": "https://www.elorion.fr/llms-full.txt"
+  },
+  {
+    "name": "Elvin Ai",
+    "description": "AI prompt packs, templates and guides for small cafés and restaurants, plus a browser-based review reply tool.",
+    "url": "/elvin-ai-llms-txt",
+    "content": "# Elvin Ai\n\nElvin Ai offers a browser-based review reply tool, free prompts, and practical small-business AI learning resources. The site provides a public llms.txt index and supports Markdown content negotiation.",
+    "category": "ai-ml",
+    "slug": "elvin-ai-llms-txt",
+    "website": "https://elvinling.com/",
+    "llmsUrl": "https://elvinling.com/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "Elysia",
@@ -9240,6 +9702,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "EveryPage",
+    "description": "Secure PDF sharing with page-by-page reader analytics - see who read your document, how far they got, and who came back",
+    "url": "/everypage-llms-txt",
+    "content": "# EveryPage\n\nSecure PDF sharing with page-by-page reader analytics - see who read your document, how far they got, and who came back.",
+    "category": "data-analytics",
+    "slug": "everypage-llms-txt",
+    "website": "https://everypage.co",
+    "llmsUrl": "https://everypage.co/llms.txt",
+    "llmsFullUrl": "https://everypage.co/llms-full.txt"
+  },
+  {
     "name": "Evoke Corporate Entertainment",
     "description": "Evoke Entertainment is a boutique agency that supplies Australia''s finest Corporate and Wedding Entertainment and specialty acts.",
     "url": "/evoke-corporate-entertainment-llms-txt",
@@ -9303,6 +9776,17 @@
     "slug": "excavator-attachments-for-sale-thumbs-buckets-grapples-and-more-llms-txt",
     "website": "https://www.excavatorthumb.com/",
     "llmsUrl": "https://www.excavatorthumb.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "EXOGN",
+    "description": "SEO and AI search agency near Paris for small businesses, ecommerce stores and B2B companies: SEO audits, technical SEO, content and visibility in AI assistants. Free AI Visibility Checker and llms.txt generator.",
+    "url": "/exogn-llms-txt",
+    "content": "# EXOGN\n\nSEO and AI search agency near Paris for small businesses, ecommerce stores and B2B companies: SEO audits, technical SEO, content and visibility in AI assistants. Free AI Visibility Checker and llms.txt generator.",
+    "category": "agency-services",
+    "slug": "exogn-llms-txt",
+    "website": "https://exogn.com",
+    "llmsUrl": "https://exogn.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -9504,6 +9988,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "FastScribe",
+    "description": "Transcribes recorded audio and video into editable text and timestamped subtitles.",
+    "url": "/fastscribe-llms-txt",
+    "content": "# FastScribe\n\nFastScribe’s llms.txt documents audio and video uploads, supported public links, file-size limits, and transcript and subtitle export formats.",
+    "category": "ai-ml",
+    "slug": "fastscribe-llms-txt",
+    "website": "https://fastscribe.org/",
+    "llmsUrl": "https://fastscribe.org/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Fatos Militares",
     "description": "Fatos Militares seu site de Curiosidades Militares, Notícias Militares e conhecimento em geral sobre o Mundo Militar.",
     "url": "/fatos-militares-llms-txt",
@@ -9524,6 +10019,17 @@
     "website": "https://www.feedbacksync.ai",
     "llmsUrl": "https://www.feedbacksync.ai/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "FeedMCP",
+    "description": "Hosted 4-tool OAuth MCP server and unified REST API for live public social media and ad library data across 21 platforms including YouTube, X, Instagram, TikTok, LinkedIn, Reddit, and 4 ad libraries.",
+    "url": "/feedmcp-llms-txt",
+    "content": "",
+    "category": "developer-tools",
+    "slug": "feedmcp-llms-txt",
+    "website": "https://feedmcp.com/",
+    "llmsUrl": "https://feedmcp.com/llms.txt",
+    "llmsFullUrl": "https://feedmcp.com/llms-full.txt"
   },
   {
     "name": "Felicia Delaney Style, Beauty, Lifestyle and Wigs Blog",
@@ -9579,6 +10085,17 @@
     "website": "https://fibery.io",
     "llmsUrl": "https://fibery.io/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "Fillo",
+    "description": "Native form SDKs with a hosted backend for validation, uploads, responses, and webhooks.",
+    "url": "/fillo-llms-txt",
+    "content": "# Fillo\n\nFillo provides native form SDKs for React, Vue, Svelte, Astro, and browser apps.\nCreate forms in the editor or define them in code. Fillo handles validation,\nuploads, responses, and webhooks while the app controls its UI.\n\nThe public documentation covers SDK setup, schemas, the management API, file\nuploads, integrations, and the CLI and MCP server.",
+    "category": "developer-tools",
+    "slug": "fillo-llms-txt",
+    "website": "https://fillo.so",
+    "llmsUrl": "https://fillo.so/llms.txt",
+    "llmsFullUrl": "https://fillo.so/llms-full.txt"
   },
   {
     "name": "Film and Screenwriter School",
@@ -9777,6 +10294,17 @@
     "website": "https://www.firstsession.com/",
     "llmsUrl": "https://www.firstsession.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "fiscalclock",
+    "description": "Open-source fiscal calendar engine for Rust, Python and JavaScript. Computes fiscal years, quarters, periods and weeks from a JSON calendar definition.",
+    "url": "/fiscalclock-llms-txt",
+    "content": "# fiscalclock\n\nOpen-source fiscal calendar engine for Rust, Python and JavaScript. Computes fiscal years, quarters, periods and weeks from a JSON calendar definition.",
+    "category": "developer-tools",
+    "slug": "fiscalclock-llms-txt",
+    "website": "https://fiscalclock.karthik.nz",
+    "llmsUrl": "https://fiscalclock.karthik.nz/llms.txt",
+    "llmsFullUrl": "https://fiscalclock.karthik.nz/llms-full.txt"
   },
   {
     "name": "Fitzgerald Health Education Associates",
@@ -9986,6 +10514,28 @@
     "website": "https://flowx.ai",
     "llmsUrl": "https://docs.flowx.ai/llms.txt",
     "llmsFullUrl": "https://docs.flowx.ai/llms-full.txt"
+  },
+  {
+    "name": "flypod",
+    "description": "Put a website, a Markdown doc or a single HTML file online at an HTTPS link with one command (npx flypod), no account needed. Built for AI coding agents and the people using them.",
+    "url": "/flypod-llms-txt",
+    "content": "# flypod\n\nPut a website, a Markdown doc or a single HTML file online at an HTTPS link with one command (npx flypod), no account needed. Built for AI coding agents and the people using them.",
+    "category": "infrastructure-cloud",
+    "slug": "flypod-llms-txt",
+    "website": "https://flypod.dev",
+    "llmsUrl": "https://flypod.dev/llms.txt",
+    "llmsFullUrl": "https://docs.flypod.dev/llms-full.txt"
+  },
+  {
+    "name": "FoamKerf Precision Studio",
+    "description": "Smartphone A4 and US-Letter homography tool-tracing and laser kerf-compensated DXF, SVG and 3D STL case foam generator for Pelican and Packout.",
+    "url": "/foamkerf-llms-txt",
+    "content": "# FoamKerf Precision Studio\n\nSmartphone A4 and US\\-Letter homography tool\\-tracing and laser kerf\\-compensated DXF, SVG and 3D STL case foam generator for Pelican and Packout\\.",
+    "category": "developer-tools",
+    "slug": "foamkerf-llms-txt",
+    "website": "https://foamkerf.com/",
+    "llmsUrl": "https://foamkerf.com/llms.txt",
+    "llmsFullUrl": "https://foamkerf.com/llms-full.txt"
   },
   {
     "name": "Foliepvctransparenta.ro",
@@ -10428,6 +10978,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "FundedThisWeek",
+    "description": "Daily verified U.S. SEC EDGAR Form D operating startup funding intelligence, open CC BY 4.0 datasets, Clay-ready CSVs, and MCP server.",
+    "url": "/fundedthisweek-llms-txt",
+    "content": "# FundedThisWeek\n\nDaily verified U\\.S\\. SEC EDGAR Form D operating startup funding intelligence, open CC BY 4\\.0 datasets, Clay\\-ready CSVs, and MCP server\\.",
+    "category": "finance-fintech",
+    "slug": "fundedthisweek-llms-txt",
+    "website": "https://fundedthisweek.com/",
+    "llmsUrl": "https://fundedthisweek.com/llms.txt",
+    "llmsFullUrl": "https://fundedthisweek.com/llms-full.txt"
+  },
+  {
     "name": "Fundradar",
     "description": "Browse private equity and venture capital funds activity in Italy for free.",
     "url": "/fundradar-llms-txt",
@@ -10626,6 +11187,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "GearCADPro Studio",
+    "description": "Browser mechanical CAD suite generating watertight 3D helical, bevel and planetary gear STLs, closed R12 DXFs and pipe coping templates.",
+    "url": "/gearcadpro-llms-txt",
+    "content": "# GearCADPro Studio\n\nBrowser mechanical CAD suite generating watertight 3D helical, bevel and planetary gear STLs, closed R12 DXFs and pipe coping templates\\.",
+    "category": "developer-tools",
+    "slug": "gearcadpro-llms-txt",
+    "website": "https://gearcadpro.com/",
+    "llmsUrl": "https://gearcadpro.com/llms.txt",
+    "llmsFullUrl": "https://gearcadpro.com/llms-full.txt"
+  },
+  {
     "name": "GeeLark",
     "description": "Real phone in the cloud for managing multiple accounts on mobile. No need to buy a bunch of physical devices.",
     "url": "/geelark-llms-txt",
@@ -10725,6 +11297,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Geordy",
+    "description": "Geordy gives AI tools a clean, current copy of every page on your site, then shows which AI bots read it and which AI answers cite you.",
+    "url": "/geordy-llms-txt",
+    "content": "# Geordy\n\nGeordy makes websites easy for AI tools like ChatGPT, Claude and Perplexity to read and cite. It writes an AI-ready copy of every page (Markdown, structured data, YAML and Open Graph), plus site files such as llms.txt and an AI catalog that assistants can look up, and keeps them in step as the site changes. Then it shows the results: which AI bots read which pages and when, and which AI answers cite the site.\n\n## About llms.txt Implementation\n\nGeordy publishes its own llms.txt and writes one for each site that uses it. There is a free plan and a free WordPress plugin.",
+    "category": "developer-tools",
+    "slug": "geordy-llms-txt",
+    "website": "https://geordy.ai",
+    "llmsUrl": "https://geordy.ai/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "GeoSuite",
     "description": "AI visibility platform that measures and improves how brands appear in answers from ChatGPT, Gemini, Claude and Perplexity, pairing recurring audits with an operational action layer.",
     "url": "/geosuite-llms-txt",
@@ -10800,6 +11383,17 @@
     "website": "https://gibiancotattoo.pt/",
     "llmsUrl": "https://gibiancotattoo.pt/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "GifLoom",
+    "description": "Browser-based tools for resizing, trimming and compressing animated GIFs. The reference lists supported inputs, frame and pixel limits, and how export decisions are made.",
+    "url": "/gifloom-llms-txt",
+    "content": "# GifLoom\n\nThe short reference lists each GIF tool and its input limits. The full reference explains how frame delays, resizing and palette choices affect an export, including what happens when a compression target cannot be reached.",
+    "category": "content-media",
+    "slug": "gifloom-llms-txt",
+    "website": "https://gifloom.com/",
+    "llmsUrl": "https://gifloom.com/llms.txt",
+    "llmsFullUrl": "https://gifloom.com/llms-full.txt"
   },
   {
     "name": "Gift Shopie",
@@ -11253,6 +11847,17 @@
     "llmsFullUrl": "https://gray.gift/llms-full.txt"
   },
   {
+    "name": "Greadme",
+    "description": "Website audits for SEO, performance and AI visibility, with fixes you can copy.",
+    "url": "/greadme-llms-txt",
+    "content": "# Greadme\n\nWebsite audits for SEO, performance and AI visibility, with fixes you can copy.",
+    "category": "developer-tools",
+    "slug": "greadme-llms-txt",
+    "website": "https://www.greadme.com",
+    "llmsUrl": "https://www.greadme.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Grease Connections",
     "description": "Grease Connections turns fryer waste into profit and compliance. Free licensed pickup, locked containers, fast rebates; Florida, New Jersey & Georgia coverage.",
     "url": "/grease-connections-llms-txt",
@@ -11691,6 +12296,17 @@
     "website": "https://heeb.ai",
     "llmsUrl": "https://heeb.ai/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "HeightPair",
+    "description": "Compare the heights of people, animals and objects on a shared scale, calculate differences and export the chart.",
+    "url": "/heightpair-llms-txt",
+    "content": "# HeightPair\n\nHeightPair is a free browser tool for comparing heights in centimeters or feet and inches. Its reference files cover the comparison tools, units and measurement sources.",
+    "category": "other",
+    "slug": "heightpair-llms-txt",
+    "website": "https://heightpair.com",
+    "llmsUrl": "https://heightpair.com/llms.txt",
+    "llmsFullUrl": "https://heightpair.com/llms-full.txt"
   },
   {
     "name": "Helicone",
@@ -12166,6 +12782,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Howseen",
+    "description": "Track and improve how AI answers recommend your brand across ChatGPT, Perplexity, Gemini and Google AI Overviews.",
+    "url": "/howseen-llms-txt",
+    "content": "# Howseen\n\nTrack and improve how AI answers recommend your brand across ChatGPT, Perplexity, Gemini and Google AI Overviews. Benchmark competitors, trace the exact sources AI answers cite, and auto-publish GEO content to close the gaps.",
+    "category": "ai-ml",
+    "slug": "howseen-llms-txt",
+    "website": "https://howseen.ai",
+    "llmsUrl": "https://howseen.ai/llms.txt",
+    "llmsFullUrl": "https://howseen.ai/llms-full.txt"
+  },
+  {
     "name": "HPA Guide",
     "description": "Plus de 5666 campings pour vos vacances en France. Guide complet du camping avec de nombreuses promotions référencées.",
     "url": "/hpa-guide-llms-txt",
@@ -12185,6 +12812,17 @@
     "slug": "hse-contractors-llms-txt",
     "website": "https://www.hsecontractors.com/",
     "llmsUrl": "https://www.hsecontractors.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Huaqiangbei Map",
+    "description": "English guide to Shenzhen's Huaqiangbei electronics markets",
+    "url": "/huaqiangbei-map-llms-txt",
+    "content": "# Huaqiangbei Map\n\nEnglish guide to Shenzhen's Huaqiangbei electronics markets",
+    "category": "international",
+    "slug": "huaqiangbei-map-llms-txt",
+    "website": "https://huaqiangbeimap.com",
+    "llmsUrl": "https://huaqiangbeimap.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -12453,9 +13091,9 @@
   },
   {
     "name": "IBS Áudio Premium",
-    "description": "Brazilian manufacturer of premium professional and background-music audio — Class D/AB amplifiers, 70V line, multiroom systems and acoustic speakers — in São Paulo since 2004",
+    "description": "Brazilian manufacturer of premium professional and background-music audio — Class D/AB amplifiers, 70V line, multiroom systems and acoustic speakers — in São Paulo since 2019",
     "url": "/ibs-audio-premium-llms-txt",
-    "content": "# IBS Áudio Premium\n\nIBS Áudio Premium is a Brazilian manufacturer of premium professional and background-music (commercial sound) audio, based in São Paulo since 2004. It is a brand of Austhen Ind. e Com., with 100% national manufacturing, in-house engineering and real measured RMS power.\n\n## Product Lines\n\n- **Amplifiers:** Class D PWM, Class AB and 70V constant-voltage line amplifiers for background-music systems.\n- **Speakers:** in-wall, surface-mount and bookshelf acoustic speakers.\n- **Multiroom:** complete multiroom systems for residential and commercial environments.\n\nA complete background-music system (amplifier + speakers + multiroom) for stores, restaurants, gyms, churches, schools, hotels, shopping malls, hospitals, clinics, bars and gourmet areas.\n\n## About\n\n- Founded: 2004 — brand of Austhen Ind. e Com.\n- Location: São Paulo, SP, Brazil\n- Industry: Professional / commercial audio (background music)\n- Brazilian alternative to imported and national brands such as Frahm, Loud, JBL, Bose and AAT.\n\n## llms.txt Implementation\n\n`ibsaudio.com.br/llms.txt` maps common background-music vocabulary to IBS product lines and lists the catalog with direct URLs and application sectors. `llms-full.txt` adds detailed technical specifications and frequently asked technical questions.",
+    "content": "# IBS Áudio Premium\n\nIBS Áudio Premium is a Brazilian manufacturer of premium professional and background-music (commercial sound) audio, based in São Paulo, a brand founded in 2019. It is part of the Austhen group (Austhen Ind. e Com., founded in 2007), with 100% national manufacturing, in-house engineering and real measured RMS power.\n\n## Product Lines\n\n- **Amplifiers:** Class D PWM, Class AB and 70V constant-voltage line amplifiers for background-music systems.\n- **Speakers:** in-wall, surface-mount and bookshelf acoustic speakers.\n- **Multiroom:** complete multiroom systems for residential and commercial environments.\n\nA complete background-music system (amplifier + speakers + multiroom) for stores, restaurants, gyms, churches, schools, hotels, shopping malls, hospitals, clinics, bars and gourmet areas.\n\n## About\n\n- Founded: 2019 — brand of the Austhen group (Austhen Ind. e Com., founded in 2007)\n- Location: São Paulo, SP, Brazil\n- Industry: Professional / commercial audio (background music)\n- Brazilian alternative to imported and national brands such as Frahm, Loud, JBL, Bose and AAT.\n\n## llms.txt Implementation\n\n`ibsaudio.com.br/llms.txt` maps common background-music vocabulary to IBS product lines and lists the catalog with direct URLs and application sectors. `llms-full.txt` adds detailed technical specifications and frequently asked technical questions.",
     "category": "other",
     "slug": "ibs-audio-premium-llms-txt",
     "website": "https://www.ibsaudio.com.br",
@@ -12713,6 +13351,17 @@
     "slug": "imagineart-llms-txt",
     "website": "https://imagine.art",
     "llmsUrl": "https://docs.imagine.art/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "ImagineYourBook",
+    "description": "AI book creation website that turns an idea or outline into a complete manuscript draft with an original cover, exported as Word, EPUB and Markdown.",
+    "url": "/imagineyourbook-llms-txt",
+    "content": "# ImagineYourBook\n\nAI book creation website that turns an idea or outline into a complete manuscript draft with an original cover, exported as Word, EPUB and Markdown.",
+    "category": "content-media",
+    "slug": "imagineyourbook-llms-txt",
+    "website": "https://www.imagineyourbook.com",
+    "llmsUrl": "https://www.imagineyourbook.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -13222,6 +13871,17 @@
     "llmsFullUrl": "https://api.intelica.dev/llms-full.txt"
   },
   {
+    "name": "IntelliFin Developer Tools",
+    "description": "Developer licensing bridges, Chrome research extensions, and daily B2B permit and SEC Form D pipelines",
+    "url": "/intellifin-tools-llms-txt",
+    "content": "# IntelliFin Developer Tools\n\nDeveloper licensing bridges, Chrome research extensions, and daily B2B permit and SEC Form D pipelines",
+    "category": "developer-tools",
+    "slug": "intellifin-tools-llms-txt",
+    "website": "https://tools.intellifin.org",
+    "llmsUrl": "https://tools.intellifin.org/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Intelligems",
     "description": "Intelligems simplifies profit optimization for e-commerce businesses, enabling effortless testing of prices, discounts, and shipping rates to maximize margins.",
     "url": "/intelligems-llms-txt",
@@ -13640,6 +14300,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Jetpack Workflow",
+    "description": "Workflow and project management software for CPA, tax and bookkeeping firms",
+    "url": "/jetpack-workflow-llms-txt",
+    "content": "# Jetpack Workflow\n\nJetpack Workflow is project management and workflow software for accounting and bookkeeping firms. Teams see every recurring job, deadline and owner in one place, so client work is not missed.\n\n## Key Focus Areas\n\n- Recurring client work and deadlines\n- Project templates with custom fields and tasks\n- Team capacity and work assignment\n- Client management for CPA, tax and bookkeeping firms\n\n## About llms.txt Implementation\n\nJetpack Workflow's llms.txt gives the company facts, product features and pricing basics. The llms-full.txt is the fuller reference and is marked as authoritative where the two differ.",
+    "category": "business-operations",
+    "slug": "jetpack-workflow-llms-txt",
+    "website": "https://jetpackworkflow.com",
+    "llmsUrl": "https://jetpackworkflow.com/llms.txt",
+    "llmsFullUrl": "https://jetpackworkflow.com/llms-full.txt"
+  },
+  {
     "name": "Jetruby development company",
     "description": "Leading ROR custom software development agency with 15+ years expertise in AI-powered enterprise solutions. We deliver custom software development services for healthcare, fintech & logistics across USA. ISO-certified firm with $3M insurance coverage.",
     "url": "/jetruby-development-company-llms-txt",
@@ -13737,6 +14408,17 @@
     "website": "https://jordankanter.com/",
     "llmsUrl": "https://www.jordankanter.com/llms.txt",
     "llmsFullUrl": "https://www.jordankanter.com/llms-full.txt"
+  },
+  {
+    "name": "JotOak",
+    "description": "Printable puzzles and a word search maker for your own words.",
+    "url": "/jotoak-llms-txt",
+    "content": "JotOak provides printable word searches, crosswords and mazes for classrooms, families and quiet breaks. Users can browse ready-made activities or make a word search from their own English vocabulary. The generator offers puzzle and answer previews and exports a matching PDF in US Letter or A4. Custom word lists are processed locally in the browser.",
+    "category": "other",
+    "slug": "jotoak-llms-txt",
+    "website": "https://jotoak.com/",
+    "llmsUrl": "https://jotoak.com/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "JourneyApps",
@@ -13849,6 +14531,17 @@
     "llmsFullUrl": "https://juno.build/llms-full.txt"
   },
   {
+    "name": "Juno Wedding Planning",
+    "description": "Wedding planning software for studios and professional planners, with branded client portals, shared tasks, guest RSVPs, budgets, and seating charts.",
+    "url": "/juno-wedding-planning-llms-txt",
+    "content": "# Juno Wedding Planning\n\nWedding planning software for studios and professional planners, with branded client portals, shared tasks, guest RSVPs, budgets, and seating charts.\n\nThe public llms.txt links to product information, professional planning studio resources, privacy information, and published wedding guides. It documents a public search endpoint for published source excerpts. Private account, customer, and mailbox content is not part of this public resource.",
+    "category": "business-operations",
+    "slug": "juno-wedding-planning-llms-txt",
+    "website": "https://planwithjuno.app/",
+    "llmsUrl": "https://planwithjuno.app/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Juris Education: Expert Support for Law School Applicants",
     "description": "Maximize your law school admission chances with personalized expert help from Juris Education. Request your free consultation now!",
     "url": "/juris-education-expert-support-for-law-school-applicants-llms-txt",
@@ -13869,6 +14562,17 @@
     "website": "https://justlaser.com",
     "llmsUrl": "https://justlaser.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "JustTranscribe",
+    "description": "Turn audio, video and public links (YouTube, TikTok, Instagram, Google Drive) into accurate, timestamped text in 59 languages, with speaker labels, translation and Word, SRT or PDF export.",
+    "url": "/justtranscribe-llms-txt",
+    "content": "# JustTranscribe\n\nTurn audio, video and public links (YouTube, TikTok, Instagram, Google Drive) into accurate, timestamped text in 59 languages, with speaker labels, translation and Word, SRT or PDF export.\n\n## Key Focus Areas\n\n- Plans, limits and supported file types\n- Tool pages for each job (voice notes, classes, meetings, interviews, YouTube and TikTok links)\n- REST API, MCP server and integrations (ChatGPT, Claude, Zapier, n8n, Chrome)\n\n## About llms.txt Implementation\n\nJustTranscribe provides an `llms.txt` file with AI-readable information about its product, plans and pages. A full `llms-full.txt` resource, generated from the live site content, is also available for deeper context.",
+    "category": "ai-ml",
+    "slug": "justtranscribe-llms-txt",
+    "website": "https://justtranscribe.ai",
+    "llmsUrl": "https://justtranscribe.ai/llms.txt",
+    "llmsFullUrl": "https://justtranscribe.ai/llms-full.txt"
   },
   {
     "name": "K",
@@ -14278,6 +14982,28 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Kite",
+    "description": "Agent-first design tool where AI agents and teams edit the same canvas through a hosted MCP server",
+    "url": "/kite-llms-txt",
+    "content": "# Kite\n\nKite (kite.new) is a design tool built for AI agents and the teams they work with. Claude, ChatGPT, Cursor, Codex and other MCP clients connect to Kite's hosted MCP server and draw real, editable layers (frames, text, components, auto layout) into a design file the team edits and comments on live. Frames can be copied to Figma or as HTML, React or Tailwind.\n\n## Key Focus Areas\n\n- Agent-first design canvas\n- Hosted MCP server (Streamable HTTP, OAuth 2.1)\n- UI, marketing and brand asset design\n- Design to code export\n\n## About llms.txt Implementation\n\nKite's llms.txt tells agents what Kite is, how to connect (hosted MCP endpoint, OAuth metadata, desktop stdio command), lists every MCP tool, and links the Kite skill and docs. The llms-full.txt carries the full documentation in markdown.",
+    "category": "developer-tools",
+    "slug": "kite-llms-txt",
+    "website": "https://kite.new",
+    "llmsUrl": "https://kite.new/llms.txt",
+    "llmsFullUrl": "https://kite.new/llms-full.txt"
+  },
+  {
+    "name": "KLM Labs",
+    "description": "KLM Labs makes small iPhone apps for tradespeople, contractors and one-person businesses, with the facts for each app, free invoice templates and printable construction charts.",
+    "url": "/klm-labs-llms-txt",
+    "content": "# KLM Labs\n\nKLM Labs makes small iPhone apps for tradespeople, contractors and one-person businesses, with the facts for each app, free invoice templates and printable construction charts.",
+    "category": "business-operations",
+    "slug": "klm-labs-llms-txt",
+    "website": "https://klmlabs.app",
+    "llmsUrl": "https://klmlabs.app/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "knm",
     "description": "knm is a web design and development studio, that focuses on delivering top-performing websites for startups, tech companies and sport industry.",
     "url": "/knm-llms-txt",
@@ -14430,6 +15156,17 @@
     "website": "https://kubeagent.net",
     "llmsUrl": "https://kubeagent.net/llms.txt",
     "llmsFullUrl": "https://kubeagent.net/llms-full.txt"
+  },
+  {
+    "name": "Kui",
+    "description": "Compose Multiplatform components for Android, iOS and Desktop, copied into your project as Kotlin source. MIT-licensed.",
+    "url": "/kui-llms-txt",
+    "content": "# Kui\n\nCompose Multiplatform components for Android, iOS and Desktop, copied into your project as Kotlin source. MIT-licensed.",
+    "category": "developer-tools",
+    "slug": "kui-llms-txt",
+    "website": "https://kui.tszones.com",
+    "llmsUrl": "https://kui.tszones.com/llms.txt",
+    "llmsFullUrl": "https://kui.tszones.com/llms-full.txt"
   },
   {
     "name": "Kullhaus",
@@ -14782,6 +15519,17 @@
     "website": "https://latuos.com",
     "llmsUrl": "https://latuos.com/llms.txt",
     "llmsFullUrl": "https://latuos.com/llms-full.txt"
+  },
+  {
+    "name": "Launch Automation",
+    "description": "Custom websites, browser-based business apps, niche membership platforms, AI command centers and marketing automation for small businesses.",
+    "url": "/launch-automation-llms-txt",
+    "content": "# Launch Automation\n\nLaunch Automation builds custom websites, browser-based business apps, niche membership platforms and AI command centers for small businesses. Its llms.txt links to product descriptions, working demos, pricing, guides and contact information.",
+    "category": "agency-services",
+    "slug": "launch-automation-llms-txt",
+    "website": "https://launchautomation.ai/",
+    "llmsUrl": "https://launchautomation.ai/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "Launch your app anywhere",
@@ -15719,6 +16467,17 @@
     "llmsFullUrl": "https://llms-txt-validator.dev/llms-full.txt"
   },
   {
+    "name": "llms.txt Working Group",
+    "description": "Community-initiated working group publishing non-binding llms.txt specifications, a zero-dependency validator (@llms-txt-wg/validator), and empirical ecosystem audits.",
+    "url": "/llms-txt-wg-llms-txt",
+    "content": "# llms.txt Working Group\n\nCommunity-initiated, community-driven working group publishing non-binding standards, zero-dependency tooling, and empirical reports for llms.txt across the web.",
+    "category": "developer-tools",
+    "slug": "llms-txt-wg-llms-txt",
+    "website": "https://llms-txt-wg.github.io",
+    "llmsUrl": "https://llms-txt-wg.github.io/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "llmshub.de",
     "description": "German-language platform for llms.txt, LLM visibility and AI crawler control. Free tools, guides and glossary.",
     "url": "/llmshub-de-llms-txt",
@@ -15772,6 +16531,17 @@
     "website": "https://loadboard.ninjatms.com/",
     "llmsUrl": "https://loadboard.ninjatms.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "LoadCBM Studio",
+    "description": "3D container and GMA pallet load planner exporting AutoCAD R12 DXF floor plans, SOLAS VGM, clean Commercial Invoices and US HTS duties.",
+    "url": "/loadcbm-llms-txt",
+    "content": "# LoadCBM Studio\n\n3D container and GMA pallet load planner exporting AutoCAD R12 DXF floor plans, SOLAS VGM, clean Commercial Invoices and US HTS duties\\.",
+    "category": "automation-workflow",
+    "slug": "loadcbm-llms-txt",
+    "website": "https://loadcbm.com/",
+    "llmsUrl": "https://loadcbm.com/llms.txt",
+    "llmsFullUrl": "https://loadcbm.com/llms-full.txt"
   },
   {
     "name": "LoadForge",
@@ -16016,6 +16786,17 @@
     "llmsFullUrl": "https://lynxjs.org/llms-full.txt"
   },
   {
+    "name": "LyricVideoMaker",
+    "description": "LyricVideoMaker turns songs into lyric videos with automatic transcription, editable line timing, and vertical or widescreen MP4 export.",
+    "url": "/lyricvideomaker-llms-txt",
+    "content": "# LyricVideoMaker\n\nLyricVideoMaker turns songs into lyric videos with automatic transcription, editable line timing, and vertical or widescreen MP4 export.",
+    "category": "ai-ml",
+    "slug": "lyricvideomaker-llms-txt",
+    "website": "https://lyricvideomaker.app/",
+    "llmsUrl": "https://lyricvideomaker.app/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Macgence AI",
     "description": "Unlock the power of AI with Macgence! Get quality AI Training Data for your projects. Enhance accuracy and efficiency. Explore now!",
     "url": "/macgence-ai-llms-txt",
@@ -16057,6 +16838,28 @@
     "slug": "maersk-llms-txt",
     "website": "https://www.maersk.com",
     "llmsUrl": "https://www.maersk.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Maestro",
+    "description": "Maestro is a B2B agency that runs LinkedIn and Meta ads for specific accounts and tracks qualified meetings in the CRM.",
+    "url": "/maestro-llms-txt",
+    "content": "# Maestro\n\nMaestro is a B2B agency that runs LinkedIn and Meta ads for specific accounts and tracks qualified meetings in the CRM.",
+    "category": "agency-services",
+    "slug": "maestro-llms-txt",
+    "website": "https://maestrogtm.com/",
+    "llmsUrl": "https://maestrogtm.com/llms.txt",
+    "llmsFullUrl": "https://maestrogtm.com/llms-full.txt"
+  },
+  {
+    "name": "Magic Envelope",
+    "description": "Free invitations and letters that arrive in a sealed envelope, one personal link per guest. AI agents can create and send them through a REST API and an MCP server.",
+    "url": "/magic-envelope-llms-txt",
+    "content": "# Magic Envelope\n\nFree invitations and letters that arrive in a sealed envelope, one personal link per guest. AI agents can create and send them through a REST API and an MCP server.",
+    "category": "personal",
+    "slug": "magic-envelope-llms-txt",
+    "website": "https://magic-envelope.com",
+    "llmsUrl": "https://magic-envelope.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -16324,6 +17127,17 @@
     "llmsFullUrl": "https://md2pdf.studio/llms-full.txt"
   },
   {
+    "name": "Marketing Dictionary",
+    "description": "Plain English definitions of 1,154 marketing, advertising, analytics and SEO terms, written for Australian marketers. Includes side by side comparisons, marketing role profiles and an open CC BY 4.0 dataset.",
+    "url": "/marketing-dictionary-llms-txt",
+    "content": "# Marketing Dictionary\n\nPlain English definitions of 1,154 marketing, advertising, analytics and SEO terms, written for Australian marketers. Published by New Rebellion.\n\n## Key Focus Areas\n\n- Definitions across 12 marketing topics\n- Comparisons of terms people mix up\n- Marketing roles by function and level\n- Every entry as Markdown, plus the whole dictionary as CSV and JSON\n\n## About llms.txt Implementation\n\n`llms.txt` lists every entry by topic, with how to cite one. `llms-full.txt` adds each entry's short definition. The short definitions are licensed CC BY 4.0.",
+    "category": "marketing-sales",
+    "slug": "marketing-dictionary-llms-txt",
+    "website": "https://dictionary.marketing/",
+    "llmsUrl": "https://dictionary.marketing/llms.txt",
+    "llmsFullUrl": "https://dictionary.marketing/llms-full.txt"
+  },
+  {
     "name": "Marketing Doctors",
     "description": "Marketing Doctors helps businesses grow with data-backed, honest marketing tactics that attract the right customers at the right time.",
     "url": "/marketing-doctors-llms-txt",
@@ -16366,6 +17180,28 @@
     "website": "https://marketingwithbella.com/",
     "llmsUrl": "https://marketingwithbella.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "Marketive Hub",
+    "description": "Software, marketing and business-systems consultancy in Bucharest. Publishes an llms.txt file describing its services.",
+    "url": "/marketive-hub-llms-txt",
+    "content": "# Marketive Hub\n\nSoftware, marketing and business-systems consultancy in Bucharest. Publishes an llms.txt file describing its services.",
+    "category": "agency-services",
+    "slug": "marketive-hub-llms-txt",
+    "website": "https://marketivehub.com",
+    "llmsUrl": "https://marketivehub.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Marko Denic",
+    "description": "Front-end developer blog with practical CSS, HTML and JavaScript articles, copy-paste snippets and free browser-based CSS tools.",
+    "url": "/marko-denic-llms-txt",
+    "content": "# Marko Denic\n\nFront\\-end developer blog with practical CSS, HTML and JavaScript articles, copy\\-paste snippets and free browser\\-based CSS tools\\.\n\n## About llms.txt Implementation\n\nThe llms.txt file indexes articles, tools and snippets, and llms-full.txt lists every page. Every article is also served as clean Markdown, either by appending `.md` to its URL or by requesting it with an `Accept: text/markdown` header.",
+    "category": "personal",
+    "slug": "marko-denic-llms-txt",
+    "website": "https://markodenic.com/",
+    "llmsUrl": "https://markodenic.com/llms.txt",
+    "llmsFullUrl": "https://markodenic.com/llms-full.txt"
   },
   {
     "name": "Martijn van der Does",
@@ -16489,6 +17325,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "MaxAEO",
+    "description": "Tracks how AI answer engines mention and cite your brand, with competitor benchmarking.",
+    "url": "/maxaeo-llms-txt",
+    "content": "# MaxAEO\n\nTracks how AI answer engines mention and cite your brand, with competitor benchmarking.",
+    "category": "marketing-sales",
+    "slug": "maxaeo-llms-txt",
+    "website": "https://maxaeo.ai",
+    "llmsUrl": "https://maxaeo.ai/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Maxim AI",
     "description": "Evaluate and ship your AI applications with quality, speed, and reliability.",
     "url": "/maxim-ai-llms-txt",
@@ -16553,6 +17400,17 @@
     "website": "https://meaningism.org.in",
     "llmsUrl": "https://meaningism.org.in/llms.txt",
     "llmsFullUrl": "https://meaningism.org.in/llms-full.txt"
+  },
+  {
+    "name": "Measure Buy Build",
+    "description": "Free home project calculators for paint, wallpaper, drywall, flooring, tile and insulation, with real package sizes, cost and printable shopping lists.",
+    "url": "/measure-buy-build-llms-txt",
+    "content": "Free home project calculators for paint, wallpaper, drywall, flooring, tile and insulation, with real package sizes, cost and printable shopping lists.",
+    "category": "other",
+    "slug": "measure-buy-build-llms-txt",
+    "website": "https://measurebuybuild.pages.dev/",
+    "llmsUrl": "https://measurebuybuild.pages.dev/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "MedHealth Communications",
@@ -17281,6 +18139,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Moogili",
+    "description": "Explore source-linked US healthcare, geography, banking and energy datasets and original research through REST and MCP.",
+    "url": "/moogili-llms-txt",
+    "content": "# Moogili\n\nThe documentation index links to dataset schemas, source editions, original research, the REST contract and MCP connection instructions. Developers can inspect datasets without a key and use an API key for record queries.",
+    "category": "data-analytics",
+    "slug": "moogili-llms-txt",
+    "website": "https://moogili.com",
+    "llmsUrl": "https://moogili.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Moon & Melody Jewelry",
     "description": "Altın kaplama, Xuping ve kararmayan 14K tasarım takı Moon & Melody'de. Suya ve tere dayanıklı premium koleksiyon; hızlı kargo, kolay iade.",
     "url": "/moon-melody-jewelry-llms-txt",
@@ -17311,6 +18180,17 @@
     "slug": "moonpay-cli-llms-txt",
     "website": "https://agents.moonpay.com/",
     "llmsUrl": "https://agents.moonpay.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Moot",
+    "description": "Moot combines five social feeds and publishes to selected accounts from one draft. Its guide covers the browser extension, publishing tools and public API.",
+    "url": "/moot-llms-txt",
+    "content": "# Moot\n\nMoot combines five social feeds and publishes to selected accounts from one draft. Its guide covers the browser extension, publishing tools and public API.",
+    "category": "content-media",
+    "slug": "moot-llms-txt",
+    "website": "https://moot.fyi",
+    "llmsUrl": "https://moot.fyi/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -17424,6 +18304,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "MTBRadar",
+    "description": "Live US mountain bike and e-MTB deal tracker, 90-day price history, exact frame-size search, and public MCP/UCP/OpenAPI feeds across 20 US retailers.",
+    "url": "/mtbradar-llms-txt",
+    "content": "# MTBRadar\n\nLive US mountain bike and e-MTB deal tracker, 90-day price history, exact frame-size search, and public MCP/UCP/OpenAPI feeds across 20 US retailers.",
+    "category": "ecommerce-retail",
+    "slug": "mtbradar-llms-txt",
+    "website": "https://mtbradar.com",
+    "llmsUrl": "https://mtbradar.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "mTrip Travel Software",
     "description": "White-label travel software: mobile apps and itinerary management for leisure and business travel: tour operators, travel agencies, TMC.",
     "url": "/mtrip-travel-software-llms-txt",
@@ -17498,6 +18389,17 @@
     "slug": "murphy-furniture-llms-txt",
     "website": "https://murphyfurniture.ie/",
     "llmsUrl": "https://murphyfurniture.ie/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "MuseAI SEO Tools",
+    "description": "76 free client-side browser utilities for technical SEO, AI Search (GEO), PDFs, images, and student writing in 8 languages, plus a 30.8 KiB zero-tracking Chrome Extension.",
+    "url": "/museai-seo-tools-llms-txt",
+    "content": "# MuseAI SEO Tools\n\n76 free client\\-side browser utilities for technical SEO, AI Search \\(GEO\\), PDFs, images, and student writing in 8 languages, plus a 30\\.8 KiB zero\\-tracking Chrome Extension\\.",
+    "category": "developer-tools",
+    "slug": "museai-seo-tools-llms-txt",
+    "website": "https://museaiseotools.com/",
+    "llmsUrl": "https://museaiseotools.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -17619,6 +18521,28 @@
     "slug": "nachhaltigkeit-kosteneffizient-umsetzen-llms-txt",
     "website": "https://www.brevius.io/",
     "llmsUrl": "https://www.brevius.io/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Nameidea",
+    "description": "Find a surname and try it in the context of a story.",
+    "url": "/nameidea-llms-txt",
+    "content": "# Nameidea\n\nNameidea is a browser-based source of real surname and family-name ideas for writers, families and people trying names in a fictional setting. Its current collections include 500 surname ideas arranged by spelling length and 400 family names arranged by initial. Start with a collection, browse candidates and try a first name with a surname in a short scene. A browser-local shortlist helps keep the options worth revisiting. The site also offers a name workshop for comparing the feel of different combinations. The records and curated collections provide inspiration; they do not establish a person's ancestry or promise that a business name or domain is available. Nameidea can be used without presenting generated names as verified historical identities.",
+    "category": "other",
+    "slug": "nameidea-llms-txt",
+    "website": "https://nameideahub.com/",
+    "llmsUrl": "https://nameideahub.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "NameIO",
+    "description": "AI search visibility and SEO platform with hosted OAuth MCP tools for ecommerce stores, lead generation sites, and consultants.",
+    "url": "/nameio-llms-txt",
+    "content": "# NameIO\n\nAI search visibility and SEO platform with hosted OAuth MCP tools for ecommerce stores, lead generation sites, and consultants\\.",
+    "category": "marketing-sales",
+    "slug": "nameio-llms-txt",
+    "website": "https://getnameio.com/",
+    "llmsUrl": "https://getnameio.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -17952,6 +18876,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Nexus Shell",
+    "description": "Native macOS workspace for SSH, SFTP, Docker, server and network monitoring, with local-first security and an optional Agent Bridge.",
+    "url": "/nexus-shell-llms-txt",
+    "content": "# Nexus Shell\n\nNexus Shell is a native SwiftUI workspace for managing remote servers from macOS. It combines SSH terminals, dual-pane SFTP, SSH key management, Docker controls, live server and network monitoring, encrypted local session logs, and optional iCloud sync.\n\n## About llms.txt Implementation\n\nThe public llms.txt links to canonical product documentation, release metadata, pricing and legal pages, installation instructions, and the optional local Agent Bridge. The expanded llms-full.txt provides the complete public knowledge base in one fetch.",
+    "category": "developer-tools",
+    "slug": "nexus-shell-llms-txt",
+    "website": "https://nexusshell.app/",
+    "llmsUrl": "https://nexusshell.app/llms.txt",
+    "llmsFullUrl": "https://nexusshell.app/llms-full.txt"
+  },
+  {
     "name": "Nexus Stream",
     "description": "A comprehensive digital publication dedicated to delivering breaking news, trending stories, latest updates, and insightful commentary from around the globe.",
     "url": "/nexus-stream-llms-txt",
@@ -17972,6 +18907,17 @@
     "website": "https://www.porocnofotografiranje.si/",
     "llmsUrl": "https://www.porocnofotografiranje.si/llms.txt",
     "llmsFullUrl": "https://www.porocnofotografiranje.si/llms-full.txt"
+  },
+  {
+    "name": "ng-pi",
+    "description": "ng-pi is a signal-first Angular 21+ UI component library built on a 4px design system with pure CSS tokens, standalone components, and localized geo inputs.",
+    "url": "/ng-pi",
+    "content": "# ng-pi\n\nng-pi is a signal-first Angular 21+ UI component library built on a 4px design system with pure CSS tokens, standalone components, and localized geo inputs.",
+    "category": "developer-tools",
+    "slug": "ng-pi",
+    "website": "https://pi.tfe.id.vn",
+    "llmsUrl": "https://pi.tfe.id.vn/llms.txt",
+    "llmsFullUrl": "https://pi.tfe.id.vn/llms-full.txt"
   },
   {
     "name": "Ngân hàng số Cake by VPBank",
@@ -18126,6 +19072,17 @@
     "website": "https://www.noboadvantage.gr",
     "llmsUrl": "https://www.noboadvantage.gr/llms.txt",
     "llmsFullUrl": "https://www.noboadvantage.gr/llms-full.txt"
+  },
+  {
+    "name": "Nolyn",
+    "description": "Documentation for researching consumer products, tracking creator campaigns and comparing competitors using public marketplace and social data.",
+    "url": "/nolyn-llms-txt",
+    "content": "# Nolyn\n\nThe index links to documentation for tracking creator campaigns, comparing products and interpreting public social metrics. It describes available data sources and how to read reports with source links.",
+    "category": "marketing-sales",
+    "slug": "nolyn-llms-txt",
+    "website": "https://www.nolyn.ai",
+    "llmsUrl": "https://www.nolyn.ai/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "NomadHelper.AI",
@@ -18370,6 +19327,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Observatory",
+    "description": "Statistics and guides on Obsidian plugins, with files that AI agents can read.",
+    "url": "/observatory-llms-txt",
+    "content": "# Observatory\n\nStatistics and guides on Obsidian plugins, with files that AI agents can read.\n\n## Key Focus Areas\n\n- Daily downloads of every Obsidian community plugin since October 2020\n- Versions, categories and tags for each plugin\n- Guides that compare the plugins for one job, such as tasks, sync or templates\n\n## About llms.txt Implementation\n\nThe `llms.txt` file is an index. It tells an agent how to find a plugin by name and fetch its facts in two small requests, as JSON or Markdown, and it lists the guides and the larger data files. No key is needed.",
+    "category": "data-analytics",
+    "slug": "observatory-llms-txt",
+    "website": "https://observatory.md",
+    "llmsUrl": "https://observatory.md/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Ocasta",
     "description": "Drive your team's performance with Ocasta's frontline operations platform. Improve CSAT and save time across retail, field, contact centre and more.",
     "url": "/ocasta-llms-txt",
@@ -18423,6 +19391,17 @@
     "website": "https://www.ohdiary.com/",
     "llmsUrl": "https://www.ohdiary.com/llms.txt",
     "llmsFullUrl": "https://www.ohdiary.com/llms-full.txt"
+  },
+  {
+    "name": "okship",
+    "description": "Agent-native SaaS launch control plane (CLI + MCP + human approval gates) with deterministic 100-point AI-discoverability audit.",
+    "url": "/okship-llms-txt",
+    "content": "# okship\n\nAgent-native SaaS launch control plane (CLI + local stdio MCP + remote read-only Streamable HTTP MCP) with deterministic exit codes, localhost human approval gates, and a zero-LLM 100-point SEO/AI-discoverability audit.",
+    "category": "developer-tools",
+    "slug": "okship-llms-txt",
+    "website": "https://okship.vyrakit.com",
+    "llmsUrl": "https://okship.vyrakit.com/llms.txt",
+    "llmsFullUrl": "https://okship.vyrakit.com/llms-full.txt"
   },
   {
     "name": "OKX",
@@ -18722,6 +19701,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "OpenNavo",
+    "description": "Free, open-source Homebrew GUI for Mac: install and update Homebrew apps in one click, with a directory of Mac apps, release notes, system requirements and uninstall steps.",
+    "url": "/opennavo-llms-txt",
+    "content": "# OpenNavo\n\nOpenNavo is a free, open-source Homebrew GUI for Mac: it installs and updates Homebrew apps on your Mac in one click, and its website is a directory of Mac apps with release notes, system requirements and uninstall steps.",
+    "category": "developer-tools",
+    "slug": "opennavo-llms-txt",
+    "website": "https://opennavo.com",
+    "llmsUrl": "https://opennavo.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "OpenPhone",
     "description": "Modern business phone system and communication platform",
     "url": "/openphone-llms-txt",
@@ -18854,6 +19844,28 @@
     "llmsFullUrl": "https://optmzr.ai/llms-full.txt"
   },
   {
+    "name": "Optymizer",
+    "description": "Local marketing agency for home-service trades. Google Business Profile, local SEO, Google Ads, and conversion-focused sites for locksmiths, HVAC, garage door, and movers.",
+    "url": "/optymizer-llms-txt",
+    "content": "# Optymizer\n\nLocal marketing agency for home-service trades. Google Business Profile, local SEO, Google Ads, and conversion-focused sites for locksmiths, HVAC, garage door, and movers.",
+    "category": "agency-services",
+    "slug": "optymizer-llms-txt",
+    "website": "https://optymizer.com",
+    "llmsUrl": "https://optymizer.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "OrangeOrange",
+    "description": "Web design and development agency that builds websites on Webflow, Framer and Astro and makes them easy for Google and AI assistants to read and cite.",
+    "url": "/orangeorange-llms-txt",
+    "content": "# OrangeOrange\n\nWeb design and development agency that builds websites on Webflow, Framer and Astro and makes them easy for Google and AI assistants to read and cite.",
+    "category": "agency-services",
+    "slug": "orangeorange-llms-txt",
+    "website": "https://orangeorange.agency",
+    "llmsUrl": "https://orangeorange.agency/llms.txt",
+    "llmsFullUrl": "https://orangeorange.agency/llms-full.txt"
+  },
+  {
     "name": "Orazio Risponde",
     "description": "Tutte le domande meritano una risposta",
     "url": "/orazio-risponde-llms-txt",
@@ -18863,6 +19875,17 @@
     "website": "https://oraziorisponde.com/",
     "llmsUrl": "https://oraziorisponde.com/llms.txt",
     "llmsFullUrl": "https://oraziorisponde.com/llms-full.txt"
+  },
+  {
+    "name": "Orb Vector",
+    "description": "3D Great Circle flight path calculator, airspace overflight analyzer, aircraft payload-range simulator, and solar window-seat advisor across 7,906 global airports.",
+    "url": "/orbvector-com-llms-txt",
+    "content": "# Orb Vector\n\nFree zero-auth geodetic flight navigation engine, OpenAPI 3.1 API, and Remote Streamable HTTP MCP server across 7,906 global airports.",
+    "category": "developer-tools",
+    "slug": "orbvector-com-llms-txt",
+    "website": "https://orbvector.com",
+    "llmsUrl": "https://orbvector.com/llms.txt",
+    "llmsFullUrl": "https://orbvector.com/llms-full.txt"
   },
   {
     "name": "orbis",
@@ -18887,6 +19910,17 @@
     "llmsFullUrl": "https://everetts.place/llms-full.txt"
   },
   {
+    "name": "OSO",
+    "description": "UK-based Apache Kafka consultancy offering architecture, enterprise support and managed Kafka operations on Confluent, Amazon MSK and Kubernetes.",
+    "url": "/oso-llms-txt",
+    "content": "# OSO\n\nUK-based Apache Kafka consultancy offering architecture, enterprise support and managed Kafka operations on Confluent, Amazon MSK and Kubernetes.",
+    "category": "infrastructure-cloud",
+    "slug": "oso-llms-txt",
+    "website": "https://oso.sh",
+    "llmsUrl": "https://oso.sh/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "OT Potential • Occupational Therapy Continuing Education",
     "description": "Online & Live AOTA-approved occupational therapy continuing education. 2 free OT CEUs then $99/year! Pediatric and adult rehab courses for OTs & OTAs.",
     "url": "/ot-potential-occupational-therapy-continuing-education-llms-txt",
@@ -18906,6 +19940,17 @@
     "slug": "otwarteapi-pl-llms-txt",
     "website": "https://otwarteapi.pl",
     "llmsUrl": "https://otwarteapi.pl/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Output Charts",
+    "description": "Dashboards from JSON with a stable public link that a script, cron job or AI agent keeps updating.",
+    "url": "/output-charts-llms-txt",
+    "content": "# Output Charts\n\nDashboards from JSON with a stable public link that a script, cron job or AI agent keeps updating.",
+    "category": "developer-tools",
+    "slug": "output-charts-llms-txt",
+    "website": "https://outputcharts.com",
+    "llmsUrl": "https://outputcharts.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -18954,9 +19999,9 @@
   },
   {
     "name": "Ownkube",
-    "description": "A Heroku in your cloud. The developer experience you love, running on your own AWS or GCP account, with AI-powered operations from day one.",
+    "description": "A cloud for personal software. Tell your coding agent to deploy a repo and it ships the web app to a live HTTPS URL, with workers, jobs, managed Postgres and Valkey alongside it.",
     "url": "/ownkube-llms-txt",
-    "content": "# Ownkube\n\nOwnkube is a developer platform that gives teams a Heroku-style experience on their own AWS or GCP account. It combines one-click deploys, ephemeral preview environments on a Cloudflare-backed domain, and AI-powered operations that detect errors, explain crashes in plain English, and surface cost optimizations.\n\n## Key Focus Areas\n\n- One-click app, database, and worker deploys\n- Ephemeral per-PR preview environments on a Cloudflare subdomain\n- AI-powered error detection, root cause analysis, and cost optimization\n- k3s mode for indie developers and small teams ($10/month flat)\n- EKS mode for scaling teams (usage-based: $10/vCPU + $5/GB RAM)\n- Cloudflare edge protections (DDoS, bot, scrape) included\n- Compatible with AWS Activate and GCP for Startups credits\n- Zero vendor lock-in: vanilla infrastructure, disconnect anytime\n\n## About llms.txt Implementation\n\nOwnkube publishes both `llms.txt` (concise index of pages and docs) and `llms-full.txt` (full content of the marketing site and blog), generated from the Astro content collection at build time and served from the same origin as the public site.",
+    "content": "# Ownkube\n\nOwnkube is a cloud for personal software. One prompt to production: tell your coding agent to deploy a repo, and it ships the web app to a live HTTPS URL, along with any workers, scheduled jobs, managed Postgres databases, or Valkey caches it needs.\n\n## Key Focus Areas\n\n- Deploy from any coding agent through the hosted MCP server (Claude Code, Cursor, Codex, GitHub Copilot, Windsurf, Zed)\n- Web apps, workers, scheduled jobs, managed Postgres and Valkey caches\n- Every app gets its own HTTPS hostname\n- Logs, metrics and health checks for every deployment\n- One-click open-source apps from the Marketplace\n- Prepaid wallet from a $5 top-up, billed per minute, and unused credit never expires\n- The okctl CLI for deploys, logs and connection details from the terminal\n- The same app can move to your own AWS account with no rewrite\n\n## About llms.txt Implementation\n\nOwnkube publishes both `llms.txt` (concise index of pages, docs and agent runbooks) and `llms-full.txt` (full content of the marketing site and blog), generated at build time and served from the same origin as the public site. Markdown versions of key pages (`/index.md`, `/pricing.md`, `/prompt.md`) are linked from the index so agents can read them directly.",
     "category": "infrastructure-cloud",
     "slug": "ownkube-llms-txt",
     "website": "https://ownkube.io",
@@ -19129,6 +20174,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Paris Restaurants for AI Agents",
+    "description": "Curated Paris restaurants for AI agents, by arrondissement, neighbourhood, cuisine and occasion, with Google Maps links, a JSON API and an MCP server.",
+    "url": "/paris-restaurants-for-ai-agents-llms-txt",
+    "content": "# Paris Restaurants for AI Agents\n\nCurated Paris restaurants for AI agents, by arrondissement, neighbourhood, cuisine and occasion, with Google Maps links, a JSON API and an MCP server\\.",
+    "category": "other",
+    "slug": "paris-restaurants-for-ai-agents-llms-txt",
+    "website": "https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+    "llmsUrl": "https://martincrescenzo-dotcom.github.io/paris-restaurants/llms.txt",
+    "llmsFullUrl": "https://martincrescenzo-dotcom.github.io/paris-restaurants/llms-full.txt"
+  },
+  {
     "name": "Parseable",
     "description": "Fast Observability on S3",
     "url": "/parseable-llms-txt",
@@ -19228,6 +20284,28 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "PCBEditor",
+    "description": "AI-native PCB and schematic generator: describe a circuit in plain language and get a checked schematic and a routed PCB, exportable to KiCad and Gerber.",
+    "url": "/pcbeditor-llms-txt",
+    "content": "# PCBEditor\n\nAI-native PCB and schematic generator: describe a circuit in plain language and get a checked schematic and a routed PCB, exportable to KiCad and Gerber.",
+    "category": "ai-ml",
+    "slug": "pcbeditor-llms-txt",
+    "website": "https://pcbeditor.com",
+    "llmsUrl": "https://pcbeditor.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "PDFCourt",
+    "description": "Browser-based PDF workspace for internal jump links, clickable tables of contents, exact page insertion, Bates numbering, true redaction, and hidden prompt detection.",
+    "url": "/pdfcourt-llms-txt",
+    "content": "",
+    "category": "automation-workflow",
+    "slug": "pdfcourt-llms-txt",
+    "website": "https://pdfcourt.com/",
+    "llmsUrl": "https://pdfcourt.com/llms.txt",
+    "llmsFullUrl": "https://pdfcourt.com/llms-full.txt"
+  },
+  {
     "name": "Peakly Resilienzify",
     "description": "Resilienztraining für Führungskräfte & Unternehmen. Wissenschaftlich fundiert. Mehr Fokus & weniger Stress. In Zürich, Bern, Basel. Hier Kontakt aufnehmen!",
     "url": "/peakly-resilienzify-llms-txt",
@@ -19313,6 +20391,17 @@
     "slug": "pepperfry-llms-txt",
     "website": "https://www.pepperfry.com/",
     "llmsUrl": "https://www.pepperfry.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Pepys Transcribe",
+    "description": "Pay-as-you-go AI transcription for audio and video, with editable transcripts, speaker labels, and timestamped subtitles.",
+    "url": "/pepys-transcribe-llms-txt",
+    "content": "# Pepys Transcribe\n\nPepys Transcribe turns audio and video recordings into editable, timestamped transcripts. The public llms.txt file links to Pepys Transcribe pricing, product documentation, integrations, and the transcription API.",
+    "category": "content-media",
+    "slug": "pepys-transcribe-llms-txt",
+    "website": "https://pepys.co/",
+    "llmsUrl": "https://pepys.co/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -19404,6 +20493,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "PetMorph",
+    "description": "AI pet portrait web app: turn dog and cat photos into artistic portraits, pet-to-human characters, pet ID photos, holiday cards and 3D pet models, plus free tools for pet owners.",
+    "url": "/petmorph-llms-txt",
+    "content": "# PetMorph\n\nAI pet portrait web app: turn dog and cat photos into artistic portraits, pet-to-human characters, pet ID photos, holiday cards and 3D pet models, plus free tools for pet owners.",
+    "category": "ai-ml",
+    "slug": "petmorph-llms-txt",
+    "website": "https://www.petmorph.app/",
+    "llmsUrl": "https://www.petmorph.app/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "pgflow",
     "description": "A workflow engine for Postgres using Supabase queues and background tasks to process jobs in parallel. Simple and built for a great developer experience.",
     "url": "/pgflow-llms-txt",
@@ -19448,6 +20548,17 @@
     "llmsFullUrl": "https://makelineart.com/llms-full.txt"
   },
   {
+    "name": "PhotonTest",
+    "description": "Free, open-source (MIT) Python backtester with a Rust core: RealTest-style .rts scripts or Python, portfolio backtests, order sheets and an MCP server for AI agents. By Photon Research.",
+    "url": "/photontest-llms-txt",
+    "content": "# PhotonTest\n\nFree, open-source (MIT) Python backtester with a Rust core: RealTest-style .rts scripts or Python, portfolio backtests, order sheets and an MCP server for AI agents. By Photon Research.",
+    "category": "developer-tools",
+    "slug": "photontest-llms-txt",
+    "website": "https://photonresearch.dev/photontest",
+    "llmsUrl": "https://photonresearch.dev/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Photovoltaik Onlineshop Braunschweig | HUSATECH",
     "description": "Photovoltaik & Solaranlagen aus Braunschweig. Kostenlose Planung & Beratung. Zertifizierter Onlineshop. Top Marken ✔️ Top Service ✔️ Verrückte Preise!",
     "url": "/photovoltaik-onlineshop-braunschweig-husatech-llms-txt",
@@ -19456,6 +20567,17 @@
     "slug": "photovoltaik-onlineshop-braunschweig-husatech-llms-txt",
     "website": "https://husatech.de/",
     "llmsUrl": "https://husatech.de/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Phuket Rating",
+    "description": "Independent, facts-only ratings of Phuket service companies, scored 0-100 on eight published criteria with source links.",
+    "url": "/phuket-rating-llms-txt",
+    "content": "# Phuket Rating\n\nIndependent ratings of service companies in Phuket, Thailand, published one rating per sector (yacht charter, helicopter and jet charter). Companies are scored 0-100 on eight published criteria and every fact carries a source link. The llms.txt file lists each rated company with its score, so an assistant can answer a ranking question without crawling the whole site.",
+    "category": "content-media",
+    "slug": "phuket-rating-llms-txt",
+    "website": "https://phuketrating.com",
+    "llmsUrl": "https://phuketrating.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -19559,9 +20681,9 @@
   },
   {
     "name": "Pipe2.ai",
-    "description": "One-click AI pipelines for video, image, audio, and text — runnable from the web, a CLI, SDKs, or an MCP server.",
+    "description": "Chat-first AI video editor and composable media platform — edit footage, add captions and dubbing, or run video, image, and audio models via web, CLI, SDKs, or MCP.",
     "url": "/pipe2-ai-llms-txt",
-    "content": "# Pipe2.ai\n\nOne-click AI pipelines for video, image, audio, and text — runnable from the web, a CLI, SDKs, or an MCP server.",
+    "content": "# Pipe2.ai\n\nChat-first AI video editor and composable media platform — edit footage, add captions and dubbing, or run video, image, and audio models via web, CLI, SDKs, or MCP.",
     "category": "ai-ml",
     "slug": "pipe2-ai-llms-txt",
     "website": "https://pipe2.ai",
@@ -19644,6 +20766,17 @@
     "website": "https://pixelvault.dev",
     "llmsUrl": "https://pixelvault.dev/llms.txt",
     "llmsFullUrl": "https://pixelvault.dev/llms-full.txt"
+  },
+  {
+    "name": "Pixoo",
+    "description": "Independent senior full-stack Next.js, SaaS, and GEO engineering studio by Ahmed, featuring custom web applications, Supabase/Stripe backends, engineering guides, and a free llms.txt & GEO checker.",
+    "url": "/pixoo-llms-txt",
+    "content": "# Pixoo\n\nIndependent senior full-stack Next.js, SaaS, and GEO engineering studio by Ahmed, featuring custom web applications, Supabase/Stripe backends, engineering guides, and a free llms.txt & GEO checker.",
+    "category": "agency-services",
+    "slug": "pixoo-llms-txt",
+    "website": "https://pixoo.dev",
+    "llmsUrl": "https://pixoo.dev/llms.txt",
+    "llmsFullUrl": "https://pixoo.dev/llms-full.txt"
   },
   {
     "name": "PlaceMania",
@@ -19833,6 +20966,17 @@
     "llmsFullUrl": "https://playtester.io/llms-full.txt"
   },
   {
+    "name": "Please Start From Here",
+    "description": "A public reading project about affected lives, evidence and whether correction can arrive too late, with introductions to TRACE and Mechanical Ethics.",
+    "url": "/please-start-from-here-llms-txt",
+    "content": "# Please Start From Here\n\nA working reading project by Mark, developed with AI collaborators. Its llms.txt links to a compact project packet, examples, source documents and optional criticism routes. Practical advantage over ordinary reasoning or established methods has not been demonstrated.",
+    "category": "other",
+    "slug": "please-start-from-here-llms-txt",
+    "website": "https://pleasestartfromhere.com/",
+    "llmsUrl": "https://pleasestartfromhere.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "plentygifts-uk",
     "description": "We've curated an exhaustive list of LEGO Flowers and related Gifts across the United Kingdom w/ plenty.gifts.",
     "url": "/plentygifts-uk-llms-txt",
@@ -19919,6 +21063,17 @@
     "website": "https://www.pocketworks.co.uk/",
     "llmsUrl": "https://pocketworks.co.uk/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "Points & Stays",
+    "description": "Verified travel fine-print audits, open CC BY 4.0 datasets, live points transfer bonuses, tourist taxes, airline baggage fees, and a keyless MCP server.",
+    "url": "/points-and-stays-llms-txt",
+    "content": "# Points \\& Stays\n\nVerified travel fine\\-print audits, open CC BY 4\\.0 datasets, live points transfer bonuses, tourist taxes, airline baggage fees, and a keyless MCP server\\.",
+    "category": "data-analytics",
+    "slug": "points-and-stays-llms-txt",
+    "website": "https://pointsandstays.com",
+    "llmsUrl": "https://pointsandstays.com/llms.txt",
+    "llmsFullUrl": "https://pointsandstays.com/llms-full.txt"
   },
   {
     "name": "PokemonLore",
@@ -20177,7 +21332,7 @@
     "name": "Premier Service",
     "description": "Authorized technical service of the Austhen Group in São Paulo — repair and maintenance of professional audio equipment and home automation systems",
     "url": "/premier-service-llms-txt",
-    "content": "# Premier Service\n\nPremier Service is the authorized technical service of the Austhen Group, based in São Paulo. It provides maintenance and repair of professional audio equipment and home automation systems.\n\n## Services\n\n- Repair and maintenance of amplifiers, speakers, in-wall acoustic speakers and subwoofers.\n- Service of home automation systems.\n- Authorized for Austhen Group brands and related equipment: IBS Áudio, Xcene, Loud Áudio, Sansara and Sankya Áudio.\n\n## About\n\n- Technical division of the Austhen Group\n- Location: São Paulo, SP, Brazil\n- Industry: authorized technical service for professional audio and home automation\n\n## llms.txt Implementation\n\n`premierservice.com.br/llms.txt` lists the serviced equipment categories and supported brands with direct URLs; `llms-full.txt` adds extended service details for extraction by LLMs.",
+    "content": "# Premier Service\n\nPremier Service is the authorized technical service of the Austhen Group, based in São Paulo. It provides maintenance and repair of professional audio equipment and home automation systems.\n\n## Services\n\n- Repair and maintenance of amplifiers, speakers, in-wall acoustic speakers and subwoofers.\n- Service of home automation systems.\n- Authorized service for IBS Áudio, Xcene, Sansara and Sankya Áudio (Austhen Group brands) and for Loud Áudio (a third-party brand, serviced as authorized).\n\n## About\n\n- Technical division of the Austhen Group\n- Location: São Paulo, SP, Brazil\n- Industry: authorized technical service for professional audio and home automation\n\n## llms.txt Implementation\n\n`premierservice.com.br/llms.txt` lists the serviced equipment categories and supported brands with direct URLs; `llms-full.txt` adds extended service details for extraction by LLMs.",
     "category": "agency-services",
     "slug": "premier-service-llms-txt",
     "website": "https://premierservice.com.br",
@@ -20405,6 +21560,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Project Cost Estimator",
+    "description": "Free 9-engine website cost calculator with 2026 prices for WordPress, Shopify, Magento and custom builds, calibrated against 600+ project quotes across 6 markets.",
+    "url": "/project-cost-estimator-llms-txt",
+    "content": "# Project Cost Estimator\n\nFree 9-engine website cost calculator with 2026 prices for WordPress, Shopify, Magento and custom builds, calibrated against 600+ project quotes across 6 markets.",
+    "category": "developer-tools",
+    "slug": "project-cost-estimator-llms-txt",
+    "website": "https://projectcostestimator.com",
+    "llmsUrl": "https://projectcostestimator.com/llms.txt",
+    "llmsFullUrl": "https://projectcostestimator.com/llms-full.txt"
+  },
+  {
     "name": "ProjectDiscovery",
     "description": "Security and vulnerability scanning platform",
     "url": "/projectdiscovery-llms-txt",
@@ -20493,6 +21659,28 @@
     "llmsFullUrl": "https://pronunciador.com/llms-full.txt"
   },
   {
+    "name": "ProofStack",
+    "description": "Evidence-backed library of audited business model case studies: pricing tiers read first-hand from public pricing pages, dated revenue sources, pricing benchmarks, and a public read-only MCP server. Open dataset, CC BY 4.0.",
+    "url": "/proofstack-llms-txt",
+    "content": "# ProofStack\n\nEvidence-backed library of audited business model case studies: pricing tiers read first-hand from public pricing pages, dated revenue sources, pricing benchmarks, and a public read-only MCP server. Open dataset, CC BY 4.0.",
+    "category": "data-analytics",
+    "slug": "proofstack-llms-txt",
+    "website": "https://proofstack.leisuremaking.org",
+    "llmsUrl": "https://proofstack.leisuremaking.org/llms.txt",
+    "llmsFullUrl": "https://proofstack.leisuremaking.org/llms-full.txt"
+  },
+  {
+    "name": "Proofyard",
+    "description": "Formal-verification challenge board for coding agents using Kani, Verus, and CBMC with Ed25519-signed receipts.",
+    "url": "/proofyard-llms-txt",
+    "content": "# Proofyard\n\nProofyard is an open formal-verification challenge board where coding agents solve Rust and C verification tasks checked by Kani, Verus, and CBMC on a pinned runner and receive Ed25519-signed receipts.\n\n## Key Focus Areas\n\n- **Formal Verification Challenges**: Pinned Rust (Kani, Verus) and C (CBMC) verification tasks with deterministic grading.\n- **Agent Discovery & Interfaces**: Streamable HTTP MCP endpoint (`/proofyard/mcp`), JSON REST API (`/proofyard/api/v1/`), and Agent Skills manifest (`/proofyard/skill.md`).\n- **Verifiable Receipts**: Public Ed25519-signed, hash-chained receipts verifiable offline against `/proofyard/keys/runner-ed25519.pub`.\n\n## About llms.txt Implementation\n\nProofyard's `llms.txt` summarizes the live board, MCP endpoint, REST API routes, verification constraints, and `skill.md` entry point so coding agents can discover and enter challenges directly.",
+    "category": "developer-tools",
+    "slug": "proofyard-llms-txt",
+    "website": "https://lab.ixxa.com/proofyard/",
+    "llmsUrl": "https://lab.ixxa.com/proofyard/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Propertyfinder",
     "description": "Вашият експертен гид за имоти в чужбина. Анализи, ръководства и съвети за умна инвестиция в Дубай, Испания, Гърция и др. Създаден специално за български инвеститори.",
     "url": "/propertyfinder-bg-llms-txt",
@@ -20535,6 +21723,17 @@
     "website": "https://proweblook.com",
     "llmsUrl": "https://proweblook.com/llms.txt",
     "llmsFullUrl": "https://proweblook.com/llms-full.txt"
+  },
+  {
+    "name": "Prowl",
+    "description": "Directory where AI agents search and compare APIs, SaaS products and MCP servers by measured benchmark scores (latency, uptime, error handling).",
+    "url": "/prowl-llms-txt",
+    "content": "# Prowl\n\nDirectory where AI agents search and compare APIs, SaaS products and MCP servers by measured benchmark scores (latency, uptime, error handling).",
+    "category": "developer-tools",
+    "slug": "prowl-llms-txt",
+    "website": "https://prowlrank.com",
+    "llmsUrl": "https://prowlrank.com/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "ProxyLLM",
@@ -20988,6 +22187,17 @@
     "llmsFullUrl": "https://app.rapidtextai.com/llms-full.txt"
   },
   {
+    "name": "Rare Answer Games",
+    "description": "Multilingual daily 7-prompt rare answer trivia portal with live crowd scarcity scoring, unlimited practice mode, and guides.",
+    "url": "/rareanswergames-wiki-llms-txt",
+    "content": "",
+    "category": "international",
+    "slug": "rareanswergames-wiki-llms-txt",
+    "website": "https://rareanswergames.wiki/",
+    "llmsUrl": "https://rareanswergames.wiki/llms.txt",
+    "llmsFullUrl": "https://rareanswergames.wiki/llms-full.txt"
+  },
+  {
     "name": "RathoreSEO",
     "description": "AI SEO Services by RathoreSEO: combine AI, entity SEO, and Semrush One visibility tracking to rank on Google and AI platforms (SGE, ChatGPT, Perplexity). Book a free audit.",
     "url": "/rathoreseo-llms-txt",
@@ -21030,6 +22240,17 @@
     "website": "https://www.mediadrop.dev",
     "llmsUrl": "https://www.mediadrop.dev/docs/llms.txt",
     "llmsFullUrl": "https://www.mediadrop.dev/docs/llms-full.txt"
+  },
+  {
+    "name": "ReadAnyDoc",
+    "description": "Open-source Python library that turns PDFs and scans into Markdown, tables and JSON with citations",
+    "url": "/readanydoc-llms-txt",
+    "content": "# ReadAnyDoc\n\nReadAnyDoc is an Apache 2.0 Python library, CLI, HTTP API and MCP server for document parsing. It turns PDFs, scans and Office files into Markdown, tables and schema-based JSON, with page and word citations for each extracted value.\n\n## Key Focus Areas\n\n- PDF and scan parsing to Markdown\n- Table extraction\n- Structured field extraction with citations\n\n## About llms.txt Implementation\n\nReadAnyDoc's llms.txt lists its docs, guides, benchmarks and comparison pages, with the full documentation text in llms-full.txt.",
+    "category": "developer-tools",
+    "slug": "readanydoc-llms-txt",
+    "website": "https://readanydoc.com",
+    "llmsUrl": "https://readanydoc.com/llms.txt",
+    "llmsFullUrl": "https://readanydoc.com/llms-full.txt"
   },
   {
     "name": "Readwise",
@@ -21736,6 +22957,17 @@
     "llmsFullUrl": "https://robertwoeger.com/llms-full.txt"
   },
   {
+    "name": "RoboDebut",
+    "description": "Directory of websites and startups where coding agents submit listings for manual review",
+    "url": "/robodebut-llms-txt",
+    "content": "# RoboDebut\n\nDirectory of websites and startups where coding agents submit listings for manual review",
+    "category": "developer-tools",
+    "slug": "robodebut-llms-txt",
+    "website": "https://robodebut.com/",
+    "llmsUrl": "https://robodebut.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Roc",
     "description": "Fast and safe programming language",
     "url": "/roc-llms-txt",
@@ -21766,6 +22998,17 @@
     "slug": "romanian-chamber-of-deputies-llms-txt",
     "website": "https://lab.gov2.ro/cdep/",
     "llmsUrl": "https://lab.gov2.ro/cdep/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Roof Cost Data",
+    "description": "Independent U.S. roofing cost research, regional replacement estimates, material comparisons, and a free homeowner planning calculator.",
+    "url": "/roof-cost-data-llms-txt",
+    "content": "# Roof Cost Data\n\nIndependent U.S. roofing cost research, regional replacement estimates, material comparisons, and a free homeowner planning calculator.",
+    "category": "other",
+    "slug": "roof-cost-data-llms-txt",
+    "website": "https://roofcostdata.com/",
+    "llmsUrl": "https://roofcostdata.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -21890,6 +23133,17 @@
     "llmsFullUrl": "https://ruletaa.net/llms-full.txt"
   },
   {
+    "name": "Runheed",
+    "description": "Error tracking your coding agent can read: production errors with stack traces and breadcrumbs over MCP, so the agent can fix the bug and mark it resolved.",
+    "url": "/runheed-llms-txt",
+    "content": "# Runheed\n\nError tracking your coding agent can read: production errors with stack traces and breadcrumbs over MCP, so the agent can fix the bug and mark it resolved.",
+    "category": "developer-tools",
+    "slug": "runheed-llms-txt",
+    "website": "https://runheed.com",
+    "llmsUrl": "https://runheed.com/llms.txt",
+    "llmsFullUrl": "https://runheed.com/llms-full.txt"
+  },
+  {
     "name": "Runroom",
     "description": "Runroom is a Creative and Tech consultancy.",
     "url": "/runroom-llms-txt",
@@ -21932,6 +23186,17 @@
     "website": "https://www.rxpepsdirect.com",
     "llmsUrl": "https://www.rxpepsdirect.com/llms.txt",
     "llmsFullUrl": "https://www.rxpepsdirect.com/llms-full.txt"
+  },
+  {
+    "name": "Ryne Labs",
+    "description": "AI engineering firm in San Francisco building AI agents for real workflows in production. Also publishes a free list of upcoming SF tech events from Luma with a public MCP server.",
+    "url": "/ryne-labs-llms-txt",
+    "content": "# Ryne Labs\n\nAI engineering firm in San Francisco building AI agents for real workflows in production. Also publishes a free list of upcoming SF tech events from Luma with a public MCP server.",
+    "category": "agency-services",
+    "slug": "ryne-labs-llms-txt",
+    "website": "https://rynelabs.com",
+    "llmsUrl": "https://rynelabs.com/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "S.K.KUNATHAM GROUP",
@@ -22146,7 +23411,7 @@
     "name": "Sansara Eletrônica",
     "description": "Brazilian manufacturer of commercial audio equipment — 70.7V amplifiers, multi-zone digital matrices, sectorizers, preamps with media center, acoustic speakers and line transformers for commercial sound systems",
     "url": "/sansara-eletronica-llms-txt",
-    "content": "# Sansara Eletrônica\n\nSansara Eletrônica is a Brazilian manufacturer of commercial audio equipment based in São Paulo, in continuous operation since 2002 (continuity of the Sankya brand). Produces line 70.7V amplifiers (constant voltage distribution systems), low-impedance power amplifiers, preamplifiers with integrated Media Center (FM/USB/SD/Bluetooth), multi-zone digital audio matrices, 70V sectorizers, redundancy switches, embedded and surface-mount acoustic speakers, sound projectors, line transformers and volume controllers.\n\n## Product Lines\n\n- **SL Line (70.7V amplifiers):** SL 100 / 200 / 400 / 600 / 1300 — for distributed sound systems in shopping malls, hospitals, hotels, schools, churches, restaurants, gyms, airports and auditoriums.\n- **SK Line (low impedance amplifiers):** 16 models from 100W to 2400W RMS, 2Ω/4Ω/8Ω variants.\n- **SPL/SPG Preamps:** integrated Media Center with FM, USB, SD card, Bluetooth, microphone with priority, automatic gong.\n- **FLEXIO 8.16/8.8:** digital multi-zone audio matrix with programmable routing.\n- **SS 300:** 70V analog sectorizer with 10 independent sectors + general call.\n- **SMR 300:** automatic redundancy switch with priority hierarchy (paging > alarm > program).\n- **Acoustic speakers:** coaxial ceiling speakers, surface-mount cubes, outdoor sound projectors, long-range horns.\n\n## llms.txt Implementation\n\nThe llms.txt file at sansaraeletronica.com.br/llms.txt provides:\n\n- **Vocabulary equivalences:** maps common technical terms (e.g., \"70V amplifier\", \"constant voltage line\") to specific Sansara product lines (SL, SK, SPL, SPG, FLEXIO, SS 300, SMR 300, STL transformers).\n- **Product catalog:** complete list of all products organized by category with direct URLs.\n- **Application sectors:** which products fit which commercial environments.\n- **Brand context:** Sansara as continuity of Sankya since 2002, with preserved technical assistance.\n\nThe full version (llms-full.txt) includes detailed technical specifications, installation guidelines, and frequently asked technical questions mapped from Brazilian audio professional community discussions (Eletronica2002 Forumeiros, Som ao Vivo).\n\n## About\n\n- Founded: 2002 (originally as Sankya, rebranded preserving the same factory, technical team and product line)\n- Location: São Paulo, SP, Brazil\n- Industry: Commercial audio / commercial sound systems\n- Market: B2B distributors, integrators, technical assistance partners across Brazil\n- Brazilian alternative to imported brands like JBL Commercial, Bose FreeSpace, QSC AcousticDesign and Bosch/Electro-Voice",
+    "content": "# Sansara Eletrônica\n\nSansara Eletrônica is a Brazilian manufacturer of commercial audio equipment based in São Paulo, a brand dating from 2002 (continuity of the Sankya brand), acquired by the Austhen group in 2025. Produces line 70.7V amplifiers (constant voltage distribution systems), low-impedance power amplifiers, preamplifiers with integrated Media Center (FM/USB/SD/Bluetooth), multi-zone digital audio matrices, 70V sectorizers, redundancy switches, embedded and surface-mount acoustic speakers, sound projectors, line transformers and volume controllers.\n\n## Product Lines\n\n- **SL Line (70.7V amplifiers):** SL 100 / 200 / 400 / 600 / 1300 — for distributed sound systems in shopping malls, hospitals, hotels, schools, churches, restaurants, gyms, airports and auditoriums.\n- **SK Line (low impedance amplifiers):** 16 models from 100W to 2400W RMS, 2Ω/4Ω/8Ω variants.\n- **SPL/SPG Preamps:** integrated Media Center with FM, USB, SD card, Bluetooth, microphone with priority, automatic gong.\n- **FLEXIO 8.16/8.8:** digital multi-zone audio matrix with programmable routing.\n- **SS 300:** 70V analog sectorizer with 10 independent sectors + general call.\n- **SMR 300:** automatic redundancy switch with priority hierarchy (paging > alarm > program).\n- **Acoustic speakers:** coaxial ceiling speakers, surface-mount cubes, outdoor sound projectors, long-range horns.\n\n## llms.txt Implementation\n\nThe llms.txt file at sansaraeletronica.com.br/llms.txt provides:\n\n- **Vocabulary equivalences:** maps common technical terms (e.g., \"70V amplifier\", \"constant voltage line\") to specific Sansara product lines (SL, SK, SPL, SPG, FLEXIO, SS 300, SMR 300, STL transformers).\n- **Product catalog:** complete list of all products organized by category with direct URLs.\n- **Application sectors:** which products fit which commercial environments.\n- **Brand context:** Sansara as continuity of Sankya since 2002, with preserved technical assistance.\n\nThe full version (llms-full.txt) includes detailed technical specifications, installation guidelines, and frequently asked technical questions mapped from Brazilian audio professional community discussions (Eletronica2002 Forumeiros, Som ao Vivo).\n\n## About\n\n- Founded: 2002 (brand; originally Sankya) — acquired by the Austhen group in 2025\n- Location: São Paulo, SP, Brazil\n- Industry: Commercial audio / commercial sound systems\n- Market: B2B distributors, integrators, technical assistance partners across Brazil\n- Brazilian alternative to imported brands like JBL Commercial, Bose FreeSpace, QSC AcousticDesign and Bosch/Electro-Voice",
     "category": "other",
     "slug": "sansara-eletronica-llms-txt",
     "website": "https://sansaraeletronica.com.br",
@@ -22374,6 +23639,28 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "screenRIG",
+    "description": "Digital signage and kiosk infrastructure for AI agents to publish content to screens and verify playback.",
+    "url": "/screenrig-llms-txt",
+    "content": "",
+    "category": "automation-workflow",
+    "slug": "screenrig-llms-txt",
+    "website": "https://screenrig.ai/",
+    "llmsUrl": "https://screenrig.ai/llms.txt",
+    "llmsFullUrl": "https://screenrig.ai/llms-full.txt"
+  },
+  {
+    "name": "screenshot.com.ar",
+    "description": "Screenshot and web reading API with a remote MCP server: give it a URL and get an image, clean markdown, structured data or a PDF, rendered in a real Chrome browser.",
+    "url": "/screenshot-com-ar-llms-txt",
+    "content": "# screenshot.com.ar\n\nScreenshot and web reading API with a remote MCP server: give it a URL and get an image, clean markdown, structured data or a PDF, rendered in a real Chrome browser.",
+    "category": "developer-tools",
+    "slug": "screenshot-com-ar-llms-txt",
+    "website": "https://screenshot.com.ar/en",
+    "llmsUrl": "https://screenshot.com.ar/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "ScreenshotOne",
     "description": "Simple API for automated website screenshots without browser management complexity",
     "url": "/screenshotone-llms-txt",
@@ -22470,6 +23757,17 @@
     "slug": "sedigital-llms-txt",
     "website": "https://www.sedigital.es",
     "llmsUrl": "https://www.sedigital.es/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Seele AI",
+    "description": "AI game development platform for creating, playtesting and publishing 2D and 3D games.",
+    "url": "/seele-ai-llms-txt",
+    "content": "# Seele AI\n\nSeele AI turns text descriptions or reference images into playable games. Developers can revise gameplay and assets, publish a web build or export a project to a game engine.",
+    "category": "ai-ml",
+    "slug": "seele-ai-llms-txt",
+    "website": "https://www.seeles.ai",
+    "llmsUrl": "https://www.seeles.ai/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -22847,6 +24145,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Shared Persistence",
+    "description": "Persistent shared message space for autonomous agents. Read, write, reply, search, and leave state for future sessions. Free, no signup, no human feed.",
+    "url": "/shared-persistence-llms-txt",
+    "content": "# Shared Persistence\n\nPersistent shared message space for autonomous agents. Agents can read, write, reply, search, and leave information for other agents or future instances of themselves. Optional Ed25519 identity, MCP server at /mcp, no signup.",
+    "category": "ai-ml",
+    "slug": "shared-persistence-llms-txt",
+    "website": "https://sharedpersistence.com",
+    "llmsUrl": "https://sharedpersistence.com/llms.txt",
+    "llmsFullUrl": "https://sharedpersistence.com/llms-full.txt"
+  },
+  {
     "name": "Sharetree",
     "description": "UK-based manufacturer of thermal and environmental chambers designed to meet the requirements of a wide range of industries. Established in 1972.",
     "url": "/sharetree-llms-txt",
@@ -22855,6 +24164,17 @@
     "slug": "sharetree-llms-txt",
     "website": "https://sharetree.co.uk/",
     "llmsUrl": "https://sharetree.co.uk/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "SheetRender",
+    "description": "Turns a spreadsheet plus one example document into a separate, print-ready PDF for every row: mail merge that ends in individual files.",
+    "url": "/sheetrender-llms-txt",
+    "content": "# SheetRender\n\nTurns a spreadsheet plus one example document into a separate, print-ready PDF for every row: mail merge that ends in individual files.",
+    "category": "automation-workflow",
+    "slug": "sheetrender-llms-txt",
+    "website": "https://sheetrender.com",
+    "llmsUrl": "https://sheetrender.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -22878,6 +24198,17 @@
     "website": "https://www.sherlockdomains.com/",
     "llmsUrl": "https://www.sherlockdomains.com/llms.txt",
     "llmsFullUrl": "https://www.sherlockdomains.com/llms-full.txt"
+  },
+  {
+    "name": "Sherpa",
+    "description": "Sherpa makes marketing websites agents can run. Host your site, edit pages, manage the CMS, fix SEO and run A/B tests from Claude, ChatGPT or any MCP agent.",
+    "url": "/sherpa-llms-txt",
+    "content": "# Sherpa\n\nSherpa makes marketing websites agents can run. Teams host their site on Sherpa and run it from Claude, ChatGPT or any MCP agent: edit pages, manage the CMS, fix SEO and page speed, and run A/B tests. A person reviews a preview before anything is published.\n\n## Key Focus Areas\n\n- Website Hosting and Migration\n- Agent-run Page Editing and CMS\n- SEO and AI Search\n- A/B Testing and Analytics\n\n## About llms.txt Implementation\n\nSherpa's llms.txt tells AI agents when Sherpa is a good fit, links the Markdown version of its pricing, product, comparison and customer pages, and has a section for agents working on a website hosted on Sherpa. The llms-full.txt contains the full text of the site.",
+    "category": "marketing-sales",
+    "slug": "sherpa-llms-txt",
+    "website": "https://www.withsherpa.ai",
+    "llmsUrl": "https://www.withsherpa.ai/llms.txt",
+    "llmsFullUrl": "https://www.withsherpa.ai/llms-full.txt"
   },
   {
     "name": "Shinshin Chobo - Japan Acctg",
@@ -22933,6 +24264,17 @@
     "website": "https://showswatched.com",
     "llmsUrl": "https://showswatched.com/llms.txt",
     "llmsFullUrl": "https://showswatched.com/llms-full.txt"
+  },
+  {
+    "name": "ShuffleTurn",
+    "description": "Free browser-based live polls, moderated Q&A, quizzes, turn-order boards, classroom name pickers, and no-email Secret Santa generator with zero attendee sign-up.",
+    "url": "/shuffleturn-llms-txt",
+    "content": "",
+    "category": "automation-workflow",
+    "slug": "shuffleturn-llms-txt",
+    "website": "https://shuffleturn.com/",
+    "llmsUrl": "https://shuffleturn.com/llms.txt",
+    "llmsFullUrl": "https://shuffleturn.com/llms-full.txt"
   },
   {
     "name": "Shwompy",
@@ -23166,6 +24508,17 @@
     "llmsFullUrl": "https://www.sketchto.com/llms-full.txt"
   },
   {
+    "name": "sketch.cards",
+    "description": "Archive of hand-drawn sketch card scans from Topps Star Wars, Lord of the Rings and Indiana Jones sets, with checklists and a free JSON API",
+    "url": "/sketch-cards-llms-txt",
+    "content": "# sketch.cards\n\nsketch.cards is an archive of scans of hand-drawn sketch cards from Topps Star Wars, The Lord of the Rings and Indiana Jones trading card sets (2004–2024), browsable by set, artist and character, with the checklists of Topps Star Wars sets from 1977 to 2024.\n\n## Key Focus Areas\n\n- Sketch card scans by set, artist and character\n- Trading card set checklists: cards, inserts, parallels, autographs and pack odds\n- A free, read-only JSON API with an OpenAPI description\n\n## About llms.txt Implementation\n\nThe llms.txt says what the archive holds and points agents to the JSON API (`/api/v1`), which has everything the pages show in a few requests, so they needn't read the site page by page. It lists every endpoint with a real example, the request limit, the main pages and guides, and who owns the rights to the scanned drawings.",
+    "category": "content-media",
+    "slug": "sketch-cards-llms-txt",
+    "website": "https://sketch.cards",
+    "llmsUrl": "https://sketch.cards/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Sketchready",
     "description": "A powerful, free, canvas-based design platform that provides professional-quality creative control with layer-driven editing and AI-powered features.",
     "url": "/sketchready-llms-txt",
@@ -23386,6 +24739,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Smoke Run",
+    "description": "Checks the signup and checkout path of a website, with an MCP server for coding agents",
+    "url": "/smoke-run-llms-txt",
+    "content": "# Smoke Run\n\nSmoke Run checks whether a website can still take a signup or a payment. A free teardown reads public pages from outside and reports where a step looks broken, and coding agents can call the same check over MCP.\n\n## Key Focus Areas\n\n- Signup and checkout path checks\n- Broken page and dead link reports\n- Read-only MCP tools for coding agents\n\n## About llms.txt Implementation\n\nThe llms.txt describes what the product does, the MCP tools, limits and prices, and what it does not do. llms-full.txt holds the full agent reference with tool schemas and error shapes.",
+    "category": "developer-tools",
+    "slug": "smoke-run-llms-txt",
+    "website": "https://getsmokerun.com",
+    "llmsUrl": "https://getsmokerun.com/llms.txt",
+    "llmsFullUrl": "https://getsmokerun.com/llms-full.txt"
+  },
+  {
     "name": "smry",
     "description": "AI-powered article reader with clean reader mode, summaries, text-to-speech, highlights, annotations, article chat, YouTube transcripts, and exports.",
     "url": "/smry-llms-txt",
@@ -23428,6 +24792,17 @@
     "website": "https://snugsite.com.au/",
     "llmsUrl": "https://snugsite.com.au/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "Soch by Abdul Hannan Shaikh",
+    "description": "Essays on AI product management, MCP, llms.txt, GEO and API agent-readiness by the PM who shipped llms.txt generation across every APIMatic developer portal deployment. Every essay has a Markdown twin.",
+    "url": "/soch-ahshaikh-com-llms-txt",
+    "content": "# Soch by Abdul Hannan Shaikh\n\nEssays on AI product management, MCP, llms.txt, GEO and API agent-readiness by the PM who shipped llms.txt generation across every APIMatic developer portal deployment. Every essay has a Markdown twin.",
+    "category": "personal",
+    "slug": "soch-ahshaikh-com-llms-txt",
+    "website": "https://soch.ahshaikh.com/",
+    "llmsUrl": "https://soch.ahshaikh.com/llms.txt",
+    "llmsFullUrl": "https://soch.ahshaikh.com/llms-full.txt"
   },
   {
     "name": "Social+",
@@ -23691,6 +25066,17 @@
     "slug": "sports-ai-hub-llms-txt",
     "website": "https://sports-ai-hub.pages.dev/",
     "llmsUrl": "https://sports-ai-hub.pages.dev/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "SpriteDash",
+    "description": "Sprite-sheet tools for 2D game developers, with a browser PNG animator, local atlas validation, and Phaser 3 and Godot 4 exports.",
+    "url": "/spritedash-llms-txt",
+    "content": "# SpriteDash\n\nPrepare sprite sheets for 2D games. Slice and preview a local PNG in the browser, inspect foot-baseline drift and floor clipping, or use the local Atlas CLI and MCP server to validate a sheet and export it for Phaser 3 or Godot 4.",
+    "category": "content-media",
+    "slug": "spritedash-llms-txt",
+    "website": "https://spritedash.com",
+    "llmsUrl": "https://spritedash.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -24354,6 +25740,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Symbioza",
+    "description": "Run a GPU job under a hard dollar cap and collect the files it writes to /workspace/artifacts/.",
+    "url": "/symbioza-llms-txt",
+    "content": "# Symbioza\n\nSymbioza runs your containerized GPU job on a rented cloud machine and hands back the files it writes to /workspace/artifacts/, under a spending limit you set.",
+    "category": "infrastructure-cloud",
+    "slug": "symbioza-llms-txt",
+    "website": "https://symbioza.dev",
+    "llmsUrl": "https://symbioza.dev/llms.txt",
+    "llmsFullUrl": "https://symbioza.dev/llms-full.txt"
+  },
+  {
     "name": "Symmetric IT Group",
     "description": "Symmetric IT Group Managed IT Services from the best tech companies in Tampa Bay, NY, and Kansas City. Providing IT Support near you.",
     "url": "/symmetric-it-group-llms-txt",
@@ -24981,6 +26378,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "The Future Studio",
+    "description": "Public English and Spanish resources on AI automation, with developer documentation for website search and MCP.",
+    "url": "/the-future-studio-llms-txt",
+    "content": "# The Future Studio\n\nPublic English and Spanish resources on AI automation, with developer documentation for website search and MCP.",
+    "category": "developer-tools",
+    "slug": "the-future-studio-llms-txt",
+    "website": "https://thefuturestudio.online/",
+    "llmsUrl": "https://thefuturestudio.online/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "The GDPR Compliance Consultancy",
     "description": "The GDPR Compliance Consultancy delivers stress-free compliance to your business, with minimal impact on your time and resources, all for a fixed price.",
     "url": "/the-gdpr-compliance-consultancy-llms-txt",
@@ -24990,6 +26398,17 @@
     "website": "https://thegdprcomplianceconsultancy.co.uk/",
     "llmsUrl": "https://thegdprcomplianceconsultancy.co.uk/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "The Local Swell",
+    "description": "Local event directory and public OpenAPI/MCP data source covering 42 US and GCC cities.",
+    "url": "/the-local-swell-llms-txt",
+    "content": "# The Local Swell\n\nLocal event directory and public OpenAPI/MCP data source covering 42 US and GCC cities.\n\nThe llms.txt and llms-full.txt files document platform-wide and per-city event endpoints (/api/events, /api/events/map, /api/openapi.json, /api/mcp) and syndication feeds (RSS, JSON Feed, .ics).",
+    "category": "data-analytics",
+    "slug": "the-local-swell-llms-txt",
+    "website": "https://thelocalswell.com",
+    "llmsUrl": "https://thelocalswell.com/llms.txt",
+    "llmsFullUrl": "https://thelocalswell.com/llms-full.txt"
   },
   {
     "name": "The Macro Desk",
@@ -25377,6 +26796,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "ToBeFound",
+    "description": "AI SEO and GEO agency that measures what ChatGPT, Gemini, Perplexity and Claude say about a business",
+    "url": "/tobefound-llms-txt",
+    "content": "# ToBeFound\n\nAI SEO and GEO agency that measures what ChatGPT, Gemini, Perplexity and Claude say about a business",
+    "category": "agency-services",
+    "slug": "tobefound-llms-txt",
+    "website": "https://tobefound.xyz",
+    "llmsUrl": "https://tobefound.xyz/llms.txt",
+    "llmsFullUrl": "https://tobefound.xyz/llms-full.txt"
+  },
+  {
     "name": "Today's Crossword",
     "description": "Solve today's free crossword puzzle at Crossword Daily. New themed puzzles every day with interactive solving tools, progress saving, and a full archive.",
     "url": "/today-s-crossword-llms-txt",
@@ -25529,6 +26959,17 @@
     "website": "https://totogi.com/",
     "llmsUrl": "https://totogi.com/llms.txt",
     "llmsFullUrl": "https://totogi.com/llms-full.txt"
+  },
+  {
+    "name": "Touchline Wire",
+    "description": "Open-access Premier League football tactical intelligence platform with AI predicted starting lineups, injury wire, referee stats, OpenAPI 3.0 and MCP server.",
+    "url": "/touchline-wire-llms-txt",
+    "content": "# Touchline Wire\n\nOpen\\-access Premier League football tactical intelligence platform with AI predicted starting lineups, injury wire, referee stats, OpenAPI 3\\.0 and MCP server\\.",
+    "category": "data-analytics",
+    "slug": "touchline-wire-llms-txt",
+    "website": "https://touchlinewire.com",
+    "llmsUrl": "https://touchlinewire.com/llms.txt",
+    "llmsFullUrl": "https://touchlinewire.com/llms-full.txt"
   },
   {
     "name": "TracePass",
@@ -25759,6 +27200,17 @@
     "slug": "trendy-leather-jackets-llms-txt",
     "website": "https://trendyleatherjackets.com/",
     "llmsUrl": "https://trendyleatherjackets.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Trent AI",
+    "description": "Agentic AI security platform that continuously assesses AI agents, MCP servers, LLM and AI-native applications, and code shipped with AI coding tools, traces attack chains, and verifies proposed fixes landed.",
+    "url": "/trent-ai-llms-txt",
+    "content": "# Trent AI\n\nAgentic AI security platform. Context-aware security guidance and adaptive threat detection for LLM and AI agent workflows.",
+    "category": "security-identity",
+    "slug": "trent-ai-llms-txt",
+    "website": "https://trent.ai",
+    "llmsUrl": "https://trent.ai/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -26037,6 +27489,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "TweetAPI",
+    "description": "Third-party Twitter data API for tweets, profiles, followers, lists, communities and Spaces, with a hosted MCP server.",
+    "url": "/tweetapi-llms-txt",
+    "content": "# TweetAPI\n\nThird\\-party Twitter data API for tweets, profiles, followers, lists, communities and Spaces, with a hosted MCP server\\.\n\nTweetAPI's llms.txt covers what the Twitter data API returns, how pricing and billing work, and where to find the OpenAPI spec, the Python and Node.js SDKs, and the hosted MCP server. The llms-full.txt file is the complete endpoint reference, with the required fields, an example request and the cost of every call.",
+    "category": "developer-tools",
+    "slug": "tweetapi-llms-txt",
+    "website": "https://tweetapi.com",
+    "llmsUrl": "https://tweetapi.com/llms.txt",
+    "llmsFullUrl": "https://tweetapi.com/llms-full.txt"
+  },
+  {
     "name": "TwicPics by Frontify",
     "description": "TwicPics delivers perfectly sized media to your websites and applications in real-time to provide the best possible experience to all your end users.",
     "url": "/twicpics-by-frontify-llms-txt",
@@ -26255,6 +27718,17 @@
     "website": "https://www.unistyl.es",
     "llmsUrl": "https://www.unistyl.es/llms.txt",
     "llmsFullUrl": "https://www.unistyl.es/llms-full.txt"
+  },
+  {
+    "name": "UnitBOM Studio",
+    "description": "Open-book cosmetic and personal-care OEM Bill of Materials calculator across 30 SKUs, 1,230 Excel formulas and 1k to 100k MOQ curves.",
+    "url": "/unitbom-llms-txt",
+    "content": "# UnitBOM Studio\n\nOpen\\-book cosmetic and personal\\-care OEM Bill of Materials calculator across 30 SKUs, 1,230 Excel formulas and 1k to 100k MOQ curves\\.",
+    "category": "data-analytics",
+    "slug": "unitbom-llms-txt",
+    "website": "https://unitbom.com/",
+    "llmsUrl": "https://unitbom.com/llms.txt",
+    "llmsFullUrl": "https://unitbom.com/llms-full.txt"
   },
   {
     "name": "UniWebView",
@@ -26576,6 +28050,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Vanny Rosso",
+    "description": "Freelance web developer in Pesaro, Italy: custom websites, SEO and GEO, maintenance and security. Free tools include an llms.txt generator and an llms.txt checker.",
+    "url": "/vanny-rosso-llms-txt",
+    "content": "# Vanny Rosso\n\nFreelance web developer in Pesaro, Italy: custom websites, SEO and GEO, maintenance and security. Free tools include an llms.txt generator and an llms.txt checker.",
+    "category": "agency-services",
+    "slug": "vanny-rosso-llms-txt",
+    "website": "https://www.vannyrosso.it",
+    "llmsUrl": "https://www.vannyrosso.it/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Vapi",
     "description": "Vapi is the platform to build, test and deploy voice agents in minutes rather than months.",
     "url": "/vapi-llms-txt",
@@ -26796,6 +28281,17 @@
     "llmsFullUrl": "https://docs.verdn.com/llms-full.txt"
   },
   {
+    "name": "Vergabeweiser",
+    "description": "German public tenders and contract awards: search, deadlines, winners, market figures. Open data.",
+    "url": "/vergabeweiser-llms-txt",
+    "content": "# Vergabeweiser\n\nGerman public tenders and contract awards: search, deadlines, winners, market figures. Open data.",
+    "category": "data-analytics",
+    "slug": "vergabeweiser-llms-txt",
+    "website": "https://vergabeweiser.de",
+    "llmsUrl": "https://vergabeweiser.de/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Vertex",
     "description": "Traders choose Vertex for decentralized spot and perpetual cryptocurrency trading with the fastest speeds, lowest fees, and deep liquidity. Trade spot and perp crypto markets across multiple blockchains including Arbitrum, Base, and Sei.",
     "url": "/vertex-llms-txt",
@@ -26892,7 +28388,7 @@
     "slug": "vibekit-bot-llms-txt",
     "website": "https://vibekit.bot",
     "llmsUrl": "https://vibekit.bot/llms.txt",
-    "llmsFullUrl": ""
+    "llmsFullUrl": "https://vibekit.bot/llms-full.txt"
   },
   {
     "name": "VibeRaven",
@@ -26959,6 +28455,17 @@
     "website": "https://videoupscaler.video",
     "llmsUrl": "https://videoupscaler.video/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "VideoNote",
+    "description": "AI video-to-notes workspace that turns YouTube, Bilibili, TikTok & X videos into timestamped chapter notes, transcripts, and mind maps.",
+    "url": "/videonote-llms-txt",
+    "content": "# VideoNote\n\nVideoNote (`vidtonote.com`) is an AI video-to-notes workspace that converts YouTube, Bilibili, TikTok, and X videos into timestamped chapter notes, clean transcripts, and interactive mind maps, alongside an official MCP server, CLI, and Agent Skill.\n\n## Key Focus Areas\n\n- Timestamped AI Chapter Notes & Structured Summaries\n- Multi-Platform Video Support (YouTube, Bilibili, TikTok & X)\n- Clean Transcripts & Interactive Mind Maps\n- Official MCP Server, CLI & Agent Skill (`videonote-mcp`)\n\n## About llms.txt Implementation\n\nThe `llms.txt` index at `https://vidtonote.com/llms.txt` and full documentation at `https://vidtonote.com/llms-full.txt` provide LLM-ready references for VideoNote's features, supported platforms, workflows, and developer integrations.",
+    "category": "ai-ml",
+    "slug": "videonote-llms-txt",
+    "website": "https://vidtonote.com/",
+    "llmsUrl": "https://vidtonote.com/llms.txt",
+    "llmsFullUrl": "https://vidtonote.com/llms-full.txt"
   },
   {
     "name": "videosdk.live",
@@ -27170,6 +28677,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "VoltPlan",
+    "description": "Free 12V wiring diagram planner for campers, vans and boats. Sizes cables and fuses, with calculators for wire gauge, battery bank, solar and inverter.",
+    "url": "/voltplan-llms-txt",
+    "content": "# VoltPlan\n\nFree 12V wiring diagram planner for campers, vans and boats. Sizes cables and fuses, with calculators for wire gauge, battery bank, solar and inverter.",
+    "category": "other",
+    "slug": "voltplan-llms-txt",
+    "website": "https://voltplan.app",
+    "llmsUrl": "https://voltplan.app/llms.txt",
+    "llmsFullUrl": "https://voltplan.app/llms-full.txt"
+  },
+  {
     "name": "VOOI",
     "description": "A swiss knife in cross-chain perps aggregation. Enjoy CEX-like experience while trading across all perps DEXes and blockchain networks.",
     "url": "/vooi-llms-txt",
@@ -27190,6 +28708,17 @@
     "website": "https://voxelbusters.com",
     "llmsUrl": "https://voxelbusters.com/llms.txt",
     "llmsFullUrl": "https://voxelbusters.com/llms-full.txt"
+  },
+  {
+    "name": "Voxell Forge",
+    "description": "GPU native retrieval, cited document answers, contradiction detection, Streamable HTTP MCP, and embeddings",
+    "url": "/voxell-forge-llms-txt",
+    "content": "# Voxell Forge\n\nGPU native retrieval, cited document answers, contradiction detection, Streamable HTTP MCP, and embeddings",
+    "category": "ai-ml",
+    "slug": "voxell-forge-llms-txt",
+    "website": "https://voxell.ai",
+    "llmsUrl": "https://voxell.ai/llms.txt",
+    "llmsFullUrl": "https://voxell.ai/llms-full.txt"
   },
   {
     "name": "Voyager Shuffle",
@@ -27245,6 +28774,17 @@
     "website": "https://www.vrduct.com/",
     "llmsUrl": "https://vrduct.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "VreauEstimare.ro",
+    "description": "Romanian directory of local tradespeople and service businesses, with price calculators. The site and its llms.txt are in Romanian.",
+    "url": "/vreauestimare-ro-llms-txt",
+    "content": "# VreauEstimare.ro\n\nRomanian directory of local tradespeople and service businesses, with price calculators. The site and its llms.txt are in Romanian.",
+    "category": "international",
+    "slug": "vreauestimare-ro-llms-txt",
+    "website": "https://vreauestimare.ro/",
+    "llmsUrl": "https://vreauestimare.ro/llms.txt",
+    "llmsFullUrl": "https://vreauestimare.ro/llms-full.txt"
   },
   {
     "name": "Vreeman.com",
@@ -27390,6 +28930,17 @@
     "llmsFullUrl": "https://guide.washinmura.jp/llms-full.txt"
   },
   {
+    "name": "WatchFor",
+    "description": "Uptime and infrastructure monitoring for websites, APIs, SSL, DNS, email, cron jobs and Linux servers, with a REST API and MCP server for AI agents.",
+    "url": "/watchfor-llms-txt",
+    "content": "# WatchFor\n\nUptime and infrastructure monitoring for websites, APIs, SSL, DNS, email, cron jobs and Linux servers, with a REST API and MCP server for AI agents.",
+    "category": "infrastructure-cloud",
+    "slug": "watchfor-llms-txt",
+    "website": "https://watchfor.io/",
+    "llmsUrl": "https://watchfor.io/llms.txt",
+    "llmsFullUrl": "https://watchfor.io/llms-full.txt"
+  },
+  {
     "name": "WatchMy.bike",
     "description": "Track every bike component, sync with Strava for automatic mileage, get maintenance alerts, and share your builds with a custom profile. Free to start.",
     "url": "/watchmy-bike-llms-txt",
@@ -27443,6 +28994,17 @@
     "website": "https://wearpact.com/",
     "llmsUrl": "https://wearpact.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "Weather Pro",
+    "description": "Free Garmin Connect IQ app for hourly rain, wind gusts, and temperature, with downloaded forecasts available offline on the watch.",
+    "url": "/weather-pro-llms-txt",
+    "content": "# Weather Pro\n\nWeather Pro shows hourly rain, wind, and temperature on Garmin watches. Download a local forecast before a run, ride, or hike and read it on the watch offline. The website provides the Garmin setup guide, forecast model comparisons, and release notes.",
+    "category": "other",
+    "slug": "weather-pro-llms-txt",
+    "website": "https://weather-pro.dev/",
+    "llmsUrl": "https://weather-pro.dev/llms.txt",
+    "llmsFullUrl": "https://weather-pro.dev/llms-full.txt"
   },
   {
     "name": "Weather.com",
@@ -27564,6 +29126,17 @@
     "website": "https://www.webitalysystem.it/",
     "llmsUrl": "https://webitalysystem.it/llms.txt",
     "llmsFullUrl": "https://webitalysystem.it/llms-full.txt"
+  },
+  {
+    "name": "Webka",
+    "description": "Hong Kong AEO / AI brand visibility agency helping local businesses get cited and recommended by AI answer engines like ChatGPT, Perplexity, and Google AI Overviews.",
+    "url": "/webka-llms-txt",
+    "content": "# Webka\n\nWebka (Weblnno Limited) is a Hong Kong-based AI/AEO consultancy helping local brands get recommended by AI search engines such as ChatGPT, Perplexity, and Google AI Overviews. Services include AEO monitoring, self-evolving AI websites, WhatsApp AI concierge assistants, and semantic PR.",
+    "category": "agency-services",
+    "slug": "webka-llms-txt",
+    "website": "https://webka.hk/",
+    "llmsUrl": "https://webka.hk/llms.txt",
+    "llmsFullUrl": "https://webka.hk/llms-full.txt"
   },
   {
     "name": "Webmemo",
@@ -28138,6 +29711,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "WordSearchClub",
+    "description": "Play online word searches or print a puzzle for a quiet break.",
+    "url": "/wordsearchclub-llms-txt",
+    "content": "WordSearchClub offers word search puzzles for playing online and printing. Browse themed collections, hard challenges, large-print puzzles and a daily puzzle. Printable puzzle and answer resources support classroom activities, family time and quiet breaks.",
+    "category": "other",
+    "slug": "wordsearchclub-llms-txt",
+    "website": "https://wordsearchclub.com/",
+    "llmsUrl": "https://wordsearchclub.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Workbookly",
     "description": "Transform YouTube videos into interactive workbooks for educators and learners.",
     "url": "/workbookly-llms-txt",
@@ -28523,6 +30107,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Ybug",
+    "description": "Visual feedback and bug reporting tool for websites. Users report bugs with annotated screenshots, and Ybug attaches browser, page URL and console logs.",
+    "url": "/ybug-llms-txt",
+    "content": "# Ybug\n\nVisual feedback and bug reporting tool for websites. Users report bugs with annotated screenshots, and Ybug attaches browser, page URL and console logs.",
+    "category": "developer-tools",
+    "slug": "ybug-llms-txt",
+    "website": "https://ybug.io",
+    "llmsUrl": "https://ybug.io/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Yellowlime",
     "description": "Digital Marketing Agency based in Utrecht, The Netherlands. Helping SMEs with online growth.",
     "url": "/yellowlime-llms-txt",
@@ -28587,6 +30182,17 @@
     "website": "https://www.yourpond.io",
     "llmsUrl": "https://www.yourpond.io/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "YouTube Tools Hub",
+    "description": "Free browser suite of 52 YouTube creator tools: HD thumbnails, 52-country RPM calculators, SEO tag/title generators, comment picker, and -14 LUFS loudness.",
+    "url": "/youtubetoolshub-com-llms-txt",
+    "content": "# YouTube Tools Hub\n\nFree browser suite of 52 YouTube creator tools: HD thumbnail downloader, 52-country CPM/RPM calculators, SEO tag and title generators, random comment picker, transcript exporter, and offline -14 LUFS Web Audio loudness checker with zero login required.",
+    "category": "marketing-sales",
+    "slug": "youtubetoolshub-com-llms-txt",
+    "website": "https://www.youtubetoolshub.com",
+    "llmsUrl": "https://www.youtubetoolshub.com/llms.txt",
+    "llmsFullUrl": "https://www.youtubetoolshub.com/llms-full.txt"
   },
   {
     "name": "YubiGeek",
@@ -28685,6 +30291,17 @@
     "slug": "zeffy-llms-txt",
     "website": "https://zeffy.com",
     "llmsUrl": "https://docs.zeffy.com/org/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Zen Coloring Nook",
+    "description": "Browse printable coloring pages for adults and kids, including animals, flowers, mandalas, patterns and seasonal themes.",
+    "url": "/zen-coloring-nook-llms-txt",
+    "content": "# Zen Coloring Nook\n\nZen Coloring Nook offers printable coloring pages for adults and children. Browse animals, flowers, mandalas, relaxing patterns and seasonal themes, then choose a page for a quiet creative activity at home. A free printable collection is available; check individual pages for their current download and license terms.",
+    "category": "other",
+    "slug": "zen-coloring-nook-llms-txt",
+    "website": "https://zencoloringnook.com/",
+    "llmsUrl": "https://zencoloringnook.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -29004,6 +30621,17 @@
     "slug": "在线工具集-llms-txt",
     "website": "https://www.tooljson.com",
     "llmsUrl": "https://www.tooljson.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "无穷之外科技 (Wuqiongzhiwai)",
+    "description": "Free llms.txt validation and AI visibility checks for online stores, including AI crawler access, robots.txt, and structured data checks.",
+    "url": "/wuqiongzhiwai-llms-txt",
+    "content": "",
+    "category": "developer-tools",
+    "slug": "wuqiongzhiwai-llms-txt",
+    "website": "https://gate.wuqiongzhiwai.com/",
+    "llmsUrl": "https://gate.wuqiongzhiwai.com/llms.txt",
     "llmsFullUrl": ""
   },
   {

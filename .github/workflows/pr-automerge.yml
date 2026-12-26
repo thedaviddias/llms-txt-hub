@@ -1,11 +1,8 @@
 name: Auto-merge MDX Entry PRs
 
 on:
-  pull_request_target:
-    branches: ['main']
-    types: [opened, reopened, synchronize, edited, labeled, unlabeled, ready_for_review]
   workflow_run:
-    workflows: ['PR Review']
+    workflows: ['PR Review', 'PR Metadata']
     types: [completed]
   workflow_dispatch:
     inputs:
@@ -14,14 +11,34 @@ on:
         required: false
         type: string
 
-concurrency:
-  group: auto-merge-mdx-${{ github.event.pull_request.number || github.event.workflow_run.pull_requests[0].number || inputs.pr_number || github.run_id }}
-  cancel-in-progress: true
-
 jobs:
+  context:
+    if: github.repository == 'thedaviddias/llms-txt-hub' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      number: ${{ steps.resolve.outputs.number || inputs.pr_number }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          ref: main
+          persist-credentials: false
+      - id: resolve
+        if: github.event_name == 'workflow_run'
+        uses: ./.github/actions/resolve-pr
+
   automerge:
     name: Auto-merge
-    if: github.repository_owner == 'thedaviddias'
+    needs: context
+    if: github.event_name == 'workflow_dispatch' || needs.context.outputs.number != ''
+    concurrency:
+      # A manual full scan can update any individual PR's review card.
+      group: auto-merge-mdx-writes
+      queue: max
+      cancel-in-progress: false
     permissions:
       actions: read
       contents: write
@@ -52,9 +69,17 @@ jobs:
       - name: Resolve trusted event context
         id: context
         env:
+          RESOLVED_PR: ${{ needs.context.outputs.number }}
           EVENT_NAME: ${{ github.event_name }}
           EVENT_PATH: ${{ github.event_path }}
         run: |
+          if [ "$EVENT_NAME" = workflow_run ]; then
+            if [[ "$RESOLVED_PR" =~ ^[1-9][0-9]*$ ]]; then
+              echo "pr_number=$RESOLVED_PR" >> "$GITHUB_OUTPUT"
+              echo "should_process=true" >> "$GITHUB_OUTPUT"
+            fi
+            exit 0
+          fi
           pnpm exec tsx scripts/pr-backfill-dry-run.ts \
             --derive-event-context "$EVENT_PATH" "$EVENT_NAME" >> "$GITHUB_OUTPUT"
 
@@ -91,5 +116,7 @@ jobs:
               repo: context.repo.repo,
               issue_number: prNumber,
               body:
-                'Trusted PR automation failed while validating, labeling, or merging this PR. Check the Auto-merge MDX Entry PRs workflow logs for the exact failure.'
+                'Review of #' + prNumber + ' stopped before the workflow could confirm the outcome. ' +
+                '[Check run ' + context.runId + '](' + process.env.GITHUB_SERVER_URL + '/' +
+                process.env.GITHUB_REPOSITORY + '/actions/runs/' + context.runId + ') for details.'
             })

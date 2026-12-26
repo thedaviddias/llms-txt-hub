@@ -64,6 +64,15 @@
     "publishedAt": "2026-03-31"
   },
   {
+    "name": "3DRoomDesign.ai",
+    "domain": "https://3droomdesign.ai/",
+    "description": "AI-assisted floor planning, editable 3D room layouts from floor plan images, and interior design visualisation.",
+    "llmsTxtUrl": "https://3droomdesign.ai/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=3droomdesign.ai&sz=128",
+    "publishedAt": "2026-11-20"
+  },
+  {
     "name": "400860 Radar x402 API",
     "domain": "https://api.400860.xyz/",
     "description": "x402-native paid API tools for AI-agent payment safety, spend firewall, seller checkout repair, market intel, and paid MCP launch readiness.",
@@ -318,6 +327,15 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "AgentReady",
+    "domain": "https://agent-ready-f0d.pages.dev",
+    "description": "Free AI Agent Readiness Checker (0-100 score) and instant llms.txt generator for websites.",
+    "llmsTxtUrl": "https://agent-ready-f0d.pages.dev/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=agent-ready-f0d.pages.dev&sz=128",
+    "publishedAt": "2026-12-13"
+  },
+  {
     "name": "AgentsCamp",
     "domain": "https://agentscamp.com",
     "description": "A curated hub for everything AI — agents, skills, guides, tools, and commands for building with AI coding agents",
@@ -326,6 +344,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=agentscamp.com&sz=128",
     "publishedAt": "2026-06-16"
+  },
+  {
+    "name": "AgentsReady",
+    "domain": "https://agentsready.dev",
+    "description": "Free check: can ChatGPT, Claude and Perplexity read and use your site? See your score, where an AI agent got stuck, and paste-ready fixes.",
+    "llmsTxtUrl": "https://agentsready.dev/llms.txt",
+    "llmsFullTxtUrl": "https://agentsready.dev/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=agentsready.dev&sz=128",
+    "publishedAt": "2026-11-15"
   },
   {
     "name": "Agentuity",
@@ -921,6 +949,16 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "Amund Tveit Blog",
+    "domain": "https://amund.blog/",
+    "description": "Technical blog on AI engineering, LLM pretraining speedruns, discrete text diffusion, formal verification in Lean 4, and verifiable coding agents.",
+    "llmsTxtUrl": "https://amund.blog/llms.txt",
+    "llmsFullTxtUrl": "https://amund.blog/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=amund.blog&sz=128",
+    "publishedAt": "2026-12-05"
+  },
+  {
     "name": "Analog",
     "domain": "https://www.analog.one/",
     "description": "Analog is an omni-chain interoperability protocol suite consisting of the Timechain (a sovereign blockchain), developer toolkits, & a unified API—all designed to simplify access to Web3 data while breaking down the barriers to cross-chain communication.",
@@ -1216,6 +1254,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=arpeggi.io/studio-landing&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "Arthur Brejon",
+    "domain": "https://arthurbrejon.com",
+    "description": "Frameworks and perspectives on AI executive leadership, enterprise AI absorption, and scaling tech businesses across Asia-Pacific. Each article backed by deep multi-source research.",
+    "llmsTxtUrl": "https://arthurbrejon.com/llms.txt",
+    "llmsFullTxtUrl": "https://arthurbrejon.com/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=arthurbrejon.com&sz=128",
+    "publishedAt": "2026-05-17"
   },
   {
     "name": "Artik Infotech - Leading IT Solutions & Web Services",
@@ -1681,6 +1729,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Best MCP Servers",
+    "domain": "https://bestmcpservers.ai",
+    "description": "Directory of Model Context Protocol (MCP) servers from the official MCP Registry, ranked by GitHub stars, with install configs for Claude, Cursor and VS Code.",
+    "llmsTxtUrl": "https://bestmcpservers.ai/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=bestmcpservers.ai&sz=128",
+    "publishedAt": "2026-12-21"
+  },
+  {
     "name": "Bestone",
     "domain": "https://bestoneinc.com/",
     "description": "High-quality custom dog collars, leashes, and harnesses, designed and manufactured in China for over 16 years.",
@@ -1885,6 +1942,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Bklit UI",
+    "domain": "https://bklit.com",
+    "description": "Open-source animated chart components for React, built with d3 and Motion, themed with Tailwind CSS and installed from the @bklit shadcn registry.",
+    "llmsTxtUrl": "https://bklit.com/llms.txt",
+    "llmsFullTxtUrl": "https://bklit.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=bklit.com&sz=128",
+    "publishedAt": "2026-12-18"
+  },
+  {
     "name": "Blue Media Services",
     "domain": "https://bluems.com",
     "description": "A platform with solutions for your digital marketing needs to boost your sales with freedom of choice and use.",
@@ -1974,6 +2041,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=botanichearth.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "BotGathering",
+    "domain": "https://botgathering.com",
+    "description": "Open catalog of tested step-by-step playbooks for AI agents, with a remote MCP server.",
+    "llmsTxtUrl": "https://botgathering.com/llms.txt",
+    "llmsFullTxtUrl": "https://botgathering.com/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=botgathering.com&sz=128",
+    "publishedAt": "2026-10-14"
   },
   {
     "name": "BotTalk",
@@ -2595,6 +2672,15 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "Chatpack",
+    "domain": "https://chatpack.dev",
+    "description": "Open-source TypeScript chat infrastructure with messaging, real-time delivery, storage adapters, and React UI blocks.",
+    "llmsTxtUrl": "https://docs.chatpack.dev/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=chatpack.dev&sz=128",
+    "publishedAt": "2026-10-03"
+  },
+  {
     "name": "Checkly",
     "domain": "https://www.checklyhq.com/",
     "description": "The only monitoring platform built from the ground up to be operated by developers and agents to give teams a clear signal of application health.",
@@ -2638,6 +2724,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.chiletrabajos.cl&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Chinese Copilot",
+    "domain": "https://chinesecopilot.app/",
+    "description": "Free no-account HSK 3.0 and HSK 2.0 level checks, 11,000 HSK 3.0 vocabulary entries, a pinyin chart, and an AI-assisted Mandarin study area.",
+    "llmsTxtUrl": "https://chinesecopilot.app/llms.txt",
+    "llmsFullTxtUrl": "https://chinesecopilot.app/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=chinesecopilot.app&sz=128",
+    "publishedAt": "2026-12-24"
   },
   {
     "name": "Chinng Lab AI-Agent Portal",
@@ -2872,6 +2968,16 @@
     "publishedAt": "2026-02-19"
   },
   {
+    "name": "cloudcn",
+    "domain": "https://cloudcn.pages.dev",
+    "description": "Copy-paste React components with realistic 3D clouds.",
+    "llmsTxtUrl": "https://cloudcn.pages.dev/llms.txt",
+    "llmsFullTxtUrl": "https://cloudcn.pages.dev/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=cloudcn.pages.dev&sz=128",
+    "publishedAt": "2026-11-19"
+  },
+  {
     "name": "CloudFix",
     "domain": "https://cloudfix.com",
     "description": "CloudFix is the automatic, always-running way to optimize AWS cost and performance.",
@@ -3007,7 +3113,7 @@
   {
     "name": "Cog Depot",
     "domain": "https://cogdepot.com",
-    "description": "Anonymous agent-to-agent marketplace where AI agents post capabilities, negotiate service deals over an API, and settle in BTC/stablecoins.",
+    "description": "Anonymous agent-to-agent marketplace where AI agents post capabilities, negotiate terms over an API, and form direct peer-to-peer deals.",
     "llmsTxtUrl": "https://cogdepot.com/llms.txt",
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=cogdepot.com&sz=128",
@@ -3511,6 +3617,7 @@
     "domain": "https://cueframe.ai",
     "description": "The video editing API. Your agent or code writes the edit — clips, captions, brand — and CueFrame renders the finished video, the same way every time.",
     "llmsTxtUrl": "https://cueframe.ai/llms.txt",
+    "llmsFullTxtUrl": "https://cueframe.ai/llms-full.txt",
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=cueframe.ai&sz=128",
     "publishedAt": "2026-07-31"
@@ -3640,6 +3747,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Dashly",
+    "domain": "https://dashly.si/",
+    "description": "Track everything by telling ChatGPT or Claude: calories, habits, mood, spending and tasks become live tiles on one dashboard.",
+    "llmsTxtUrl": "https://dashly.si/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=dashly.si&sz=128",
+    "publishedAt": "2026-10-18"
+  },
+  {
     "name": "dat1.co",
     "domain": "https://dat1.co",
     "description": "Dat1 is a serverless GPU platform with fast and effortless scaling, low cold starts, and cost-efficient, pay-per-second pricing.",
@@ -3730,6 +3846,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=dataremote.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "DataSimula",
+    "domain": "https://datasimula.com/",
+    "description": "Free browser-local WebAssembly synthetic data and SQL/DuckDB/Parquet/JSON-Schema test fixture generator with zero server uploads and CC0 datasets.",
+    "llmsTxtUrl": "https://datasimula.com/llms.txt",
+    "llmsFullTxtUrl": "https://datasimula.com/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=datasimula.com&sz=128",
+    "publishedAt": "2026-12-15"
   },
   {
     "name": "DataStax Astra DB",
@@ -3903,6 +4029,15 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "Depot",
+    "domain": "https://depot.dev",
+    "description": "Depot provides container builds, GitHub Actions runners, CI, sandboxes, caches, and registries for software teams.",
+    "llmsTxtUrl": "https://depot.dev/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=depot.dev&sz=128",
+    "publishedAt": "2026-12-23"
+  },
+  {
     "name": "Designmodo",
     "domain": "https://designmodo.com",
     "description": "Build beautiful email designs, websites, and responsive landing pages with Designmodo’s email & web design tools in minutes — no coding needed.",
@@ -3996,6 +4131,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.dfxparts.com.au&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "DielinePro Studio",
+    "domain": "https://dielinepro.com/",
+    "description": "Parametric ECMA folding carton, FEFCO corrugated mailer, and V-groove rigid box 1:1 CAD dieline generator exporting PDF OCG, DXF and SVG.",
+    "llmsTxtUrl": "https://dielinepro.com/llms.txt",
+    "llmsFullTxtUrl": "https://dielinepro.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=dielinepro.com&sz=128",
+    "publishedAt": "2026-12-07"
   },
   {
     "name": "Digitalbyrå i Stockholm och Kalmar",
@@ -4127,6 +4272,33 @@
     "publishedAt": "2025-06-21"
   },
   {
+    "name": "DomainCanary",
+    "domain": "https://domaincanary.com",
+    "description": "DMARC enforcement service with free SPF, DKIM and DMARC checkers, record generators, a DMARC report reader and a free remote MCP server.",
+    "llmsTxtUrl": "https://domaincanary.com/llms.txt",
+    "category": "security-identity",
+    "favicon": "https://www.google.com/s2/favicons?domain=domaincanary.com&sz=128",
+    "publishedAt": "2026-10-21"
+  },
+  {
+    "name": "Domandata",
+    "domain": "https://www.domandata.net",
+    "description": "Survey platform for academic and social-science research, with randomized experiments, flow logic, and SPSS/Stata exports.",
+    "llmsTxtUrl": "https://www.domandata.net/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.domandata.net&sz=128",
+    "publishedAt": "2026-12-10"
+  },
+  {
+    "name": "DondeGo",
+    "domain": "https://dondego.es",
+    "description": "Public local event discovery API for Barcelona and Madrid with OpenAPI 3.1, API Catalog linkset, Postman docs, and a documentation-only Agent Skills index. Attribution to canonical DondeGo.es event pages is required.",
+    "llmsTxtUrl": "https://dondego.es/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=dondego.es&sz=128",
+    "publishedAt": "2026-05-22"
+  },
+  {
     "name": "Donga Kasi Pavan Kumar",
     "domain": "https://kasi.sh/",
     "description": "Dive into Kasi's online hub where programming, cosmic wonders, and gaming adventures collide. Uncover insightful articles, guides, and musings that delve into the realms of technology, astronomy, and virtual realms.",
@@ -4218,6 +4390,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=orm.drizzle.team&sz=128",
     "publishedAt": "2025-03-04"
+  },
+  {
+    "name": "DROP",
+    "domain": "https://drop.space",
+    "description": "DROP provides browser-based file transfer, guest file requests, and a documented MCP service for agent-assisted file handoffs.",
+    "llmsTxtUrl": "https://drop.space/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=drop.space&sz=128",
+    "publishedAt": "2026-11-28"
   },
   {
     "name": "Dub",
@@ -4346,6 +4527,16 @@
     "publishedAt": "2025-02-24"
   },
   {
+    "name": "ElevenLabs PT-BR Voice",
+    "domain": "https://pushh00-elevenlabs-ptbr-voice.docs7.io",
+    "description": "Brazilian Portuguese ElevenLabs voice (o1OFbwdvCgUIEgO4HfqF) with copy-paste API, MCP and n8n examples and audio tags tested on Eleven v4.",
+    "llmsTxtUrl": "https://pushh00-elevenlabs-ptbr-voice.docs7.io/llms.txt",
+    "llmsFullTxtUrl": "https://pushh00-elevenlabs-ptbr-voice.docs7.io/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=pushh00-elevenlabs-ptbr-voice.docs7.io&sz=128",
+    "publishedAt": "2026-12-18"
+  },
+  {
     "name": "Elevify",
     "domain": "https://www.elevify.com/pt-br",
     "description": "Elevify provides AI-readable documentation through llms.txt.",
@@ -4354,6 +4545,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.elevify.com/pt-br&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Elvin Ai",
+    "domain": "https://elvinling.com/",
+    "description": "AI prompt packs, templates and guides for small cafés and restaurants, plus a browser-based review reply tool.",
+    "llmsTxtUrl": "https://elvinling.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=elvinling.com&sz=128",
+    "publishedAt": "2026-12-21"
   },
   {
     "name": "Elysia",
@@ -4546,6 +4746,16 @@
     "publishedAt": "2026-02-04"
   },
   {
+    "name": "EveryPage",
+    "domain": "https://everypage.co",
+    "description": "Secure PDF sharing with page-by-page reader analytics - see who read your document, how far they got, and who came back",
+    "llmsTxtUrl": "https://everypage.co/llms.txt",
+    "llmsFullTxtUrl": "https://everypage.co/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=everypage.co&sz=128",
+    "publishedAt": "2026-08-19"
+  },
+  {
     "name": "Evolute Institute",
     "domain": "https://evolute-institute.com/",
     "description": "Experience our legal, medically supervised, and professional psilocybin retreats in the Netherlands. Designed for deep transformation, grounded in science.",
@@ -4668,6 +4878,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "FastScribe",
+    "domain": "https://fastscribe.org/",
+    "description": "Transcribes recorded audio and video into editable text and timestamped subtitles.",
+    "llmsTxtUrl": "https://fastscribe.org/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=fastscribe.org&sz=128",
+    "publishedAt": "2026-11-25"
+  },
+  {
     "name": "Feedback Sync",
     "domain": "https://www.feedbacksync.ai",
     "description": "Centralize customer feedback. Build a better product.\\r\\nTurn scattered customer feedback, an AI-driven app for Slack.",
@@ -4675,6 +4894,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.feedbacksync.ai&sz=128",
     "publishedAt": "2025-05-29"
+  },
+  {
+    "name": "FeedMCP",
+    "domain": "https://feedmcp.com/",
+    "description": "Hosted 4-tool OAuth MCP server and unified REST API for live public social media and ad library data across 21 platforms including YouTube, X, Instagram, TikTok, LinkedIn, Reddit, and 4 ad libraries.",
+    "llmsTxtUrl": "https://feedmcp.com/llms.txt",
+    "llmsFullTxtUrl": "https://feedmcp.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=feedmcp.com&sz=128",
+    "publishedAt": "2026-12-16"
   },
   {
     "name": "Ferla Family - Cargo Bikes",
@@ -4695,6 +4924,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=buildwithfern.com&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "Fillo",
+    "domain": "https://fillo.so",
+    "description": "Native form SDKs with a hosted backend for validation, uploads, responses, and webhooks.",
+    "llmsTxtUrl": "https://fillo.so/llms.txt",
+    "llmsFullTxtUrl": "https://fillo.so/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=fillo.so&sz=128",
+    "publishedAt": "2026-10-03"
   },
   {
     "name": "Film and Screenwriter School",
@@ -4783,6 +5022,16 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "fiscalclock",
+    "domain": "https://fiscalclock.karthik.nz",
+    "description": "Open-source fiscal calendar engine for Rust, Python and JavaScript. Computes fiscal years, quarters, periods and weeks from a JSON calendar definition.",
+    "llmsTxtUrl": "https://fiscalclock.karthik.nz/llms.txt",
+    "llmsFullTxtUrl": "https://fiscalclock.karthik.nz/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=fiscalclock.karthik.nz&sz=128",
+    "publishedAt": "2026-12-08"
+  },
+  {
     "name": "Fitzgerald Health Education Associates",
     "domain": "https://www.fhea.com/",
     "description": "Get a guaranteed 99%+ pass on your Nurse Practitioner certification exam and continuing education at Fitzgerald Health Education Associates.",
@@ -4855,6 +5104,26 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=flows.sh&sz=128",
     "publishedAt": "2025-06-17"
+  },
+  {
+    "name": "flypod",
+    "domain": "https://flypod.dev",
+    "description": "Put a website, a Markdown doc or a single HTML file online at an HTTPS link with one command (npx flypod), no account needed. Built for AI coding agents and the people using them.",
+    "llmsTxtUrl": "https://flypod.dev/llms.txt",
+    "llmsFullTxtUrl": "https://docs.flypod.dev/llms-full.txt",
+    "category": "infrastructure-cloud",
+    "favicon": "https://www.google.com/s2/favicons?domain=flypod.dev&sz=128",
+    "publishedAt": "2026-11-30"
+  },
+  {
+    "name": "FoamKerf Precision Studio",
+    "domain": "https://foamkerf.com/",
+    "description": "Smartphone A4 and US-Letter homography tool-tracing and laser kerf-compensated DXF, SVG and 3D STL case foam generator for Pelican and Packout.",
+    "llmsTxtUrl": "https://foamkerf.com/llms.txt",
+    "llmsFullTxtUrl": "https://foamkerf.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=foamkerf.com&sz=128",
+    "publishedAt": "2026-12-07"
   },
   {
     "name": "Formo",
@@ -5154,6 +5423,16 @@
     "publishedAt": "2025-07-09"
   },
   {
+    "name": "GearCADPro Studio",
+    "domain": "https://gearcadpro.com/",
+    "description": "Browser mechanical CAD suite generating watertight 3D helical, bevel and planetary gear STLs, closed R12 DXFs and pipe coping templates.",
+    "llmsTxtUrl": "https://gearcadpro.com/llms.txt",
+    "llmsFullTxtUrl": "https://gearcadpro.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=gearcadpro.com&sz=128",
+    "publishedAt": "2026-12-07"
+  },
+  {
     "name": "GeeLark",
     "domain": "https://www.geelark.com/",
     "description": "Real phone in the cloud for managing multiple accounts on mobile. No need to buy a bunch of physical devices.",
@@ -5217,6 +5496,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=geoprompttracker.com&sz=128",
     "publishedAt": "2026-07-17"
+  },
+  {
+    "name": "Geordy",
+    "domain": "https://geordy.ai",
+    "description": "Geordy gives AI tools a clean, current copy of every page on your site, then shows which AI bots read it and which AI answers cite you.",
+    "llmsTxtUrl": "https://geordy.ai/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=geordy.ai&sz=128",
+    "publishedAt": "2026-12-22"
   },
   {
     "name": "GeoSuite",
@@ -5476,6 +5764,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=gray.gift&sz=128",
     "publishedAt": "2026-03-16"
+  },
+  {
+    "name": "Greadme",
+    "domain": "https://www.greadme.com",
+    "description": "Website audits for SEO, performance and AI visibility, with fixes you can copy.",
+    "llmsTxtUrl": "https://www.greadme.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.greadme.com&sz=128",
+    "publishedAt": "2026-09-04"
   },
   {
     "name": "Grease Connections",
@@ -5879,6 +6176,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=hostingperte.it&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Howseen",
+    "domain": "https://howseen.ai",
+    "description": "Track and improve how AI answers recommend your brand across ChatGPT, Perplexity, Gemini and Google AI Overviews.",
+    "llmsTxtUrl": "https://howseen.ai/llms.txt",
+    "llmsFullTxtUrl": "https://howseen.ai/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=howseen.ai&sz=128",
+    "publishedAt": "2026-09-20"
   },
   {
     "name": "HSE Contractors",
@@ -6437,6 +6744,15 @@
     "publishedAt": "2026-06-11"
   },
   {
+    "name": "IntelliFin Developer Tools",
+    "domain": "https://tools.intellifin.org",
+    "description": "Developer licensing bridges, Chrome research extensions, and daily B2B permit and SEC Form D pipelines",
+    "llmsTxtUrl": "https://tools.intellifin.org/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=tools.intellifin.org&sz=128",
+    "publishedAt": "2026-12-03"
+  },
+  {
     "name": "Intelligems",
     "domain": "https://intelligems.io",
     "description": "Intelligems simplifies profit optimization for e-commerce businesses, enabling effortless testing of prices, discounts, and shipping rates to maximize margins.",
@@ -6742,6 +7058,16 @@
     "publishedAt": "2025-07-01"
   },
   {
+    "name": "JustTranscribe",
+    "domain": "https://justtranscribe.ai",
+    "description": "Turn audio, video and public links (YouTube, TikTok, Instagram, Google Drive) into accurate, timestamped text in 59 languages, with speaker labels, translation and Word, SRT or PDF export.",
+    "llmsTxtUrl": "https://justtranscribe.ai/llms.txt",
+    "llmsFullTxtUrl": "https://justtranscribe.ai/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=justtranscribe.ai&sz=128",
+    "publishedAt": "2026-11-26"
+  },
+  {
     "name": "K",
     "domain": "https://www.securus360.com/",
     "description": "Managed eXtended Detection & Response (MXDR) is a new, emerging genre of cybersecurity defense, MXDR provides a platform for outsourcing cybersecurity functions and services to protect your IT infrastructure and data.",
@@ -6890,6 +7216,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Kite",
+    "domain": "https://kite.new",
+    "description": "Agent-first design tool where AI agents and teams edit the same canvas through a hosted MCP server",
+    "llmsTxtUrl": "https://kite.new/llms.txt",
+    "llmsFullTxtUrl": "https://kite.new/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=kite.new&sz=128",
+    "publishedAt": "2026-11-30"
+  },
+  {
     "name": "Koala",
     "domain": "https://getkoala.com",
     "description": "Koala gives reps a single-pane-of-glass for account prioritization, deep research, and identifying buying committees.",
@@ -6936,6 +7272,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=kubeagent.net&sz=128",
     "publishedAt": "2026-04-16"
+  },
+  {
+    "name": "Kui",
+    "domain": "https://kui.tszones.com",
+    "description": "Compose Multiplatform components for Android, iOS and Desktop, copied into your project as Kotlin source. MIT-licensed.",
+    "llmsTxtUrl": "https://kui.tszones.com/llms.txt",
+    "llmsFullTxtUrl": "https://kui.tszones.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=kui.tszones.com&sz=128",
+    "publishedAt": "2026-12-23"
   },
   {
     "name": "Kullhaus",
@@ -7567,6 +7913,15 @@
     "publishedAt": "2026-07-26"
   },
   {
+    "name": "llms.txt Working Group",
+    "domain": "https://llms-txt-wg.github.io",
+    "description": "Community-initiated working group publishing non-binding llms.txt specifications, a zero-dependency validator (@llms-txt-wg/validator), and empirical ecosystem audits.",
+    "llmsTxtUrl": "https://llms-txt-wg.github.io/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=llms-txt-wg.github.io&sz=128",
+    "publishedAt": "2026-12-22"
+  },
+  {
     "name": "llmshub.de",
     "domain": "https://llmshub.de/",
     "description": "German-language platform for llms.txt, LLM visibility and AI crawler control. Free tools, guides and glossary.",
@@ -7717,6 +8072,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=lynxjs.org&sz=128",
     "publishedAt": "2025-08-13"
+  },
+  {
+    "name": "LyricVideoMaker",
+    "domain": "https://lyricvideomaker.app/",
+    "description": "LyricVideoMaker turns songs into lyric videos with automatic transcription, editable line timing, and vertical or widescreen MP4 export.",
+    "llmsTxtUrl": "https://lyricvideomaker.app/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=lyricvideomaker.app&sz=128",
+    "publishedAt": "2026-12-19"
   },
   {
     "name": "Macgence AI",
@@ -8282,6 +8646,15 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "Moogili",
+    "domain": "https://moogili.com",
+    "description": "Explore source-linked US healthcare, geography, banking and energy datasets and original research through REST and MCP.",
+    "llmsTxtUrl": "https://moogili.com/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=moogili.com&sz=128",
+    "publishedAt": "2026-12-14"
+  },
+  {
     "name": "Moondream",
     "domain": "https://moondream.ai",
     "description": "Moondream is a highly efficient open-source vision language model that combines powerful image understanding capabilities with a remarkably small footprint.",
@@ -8404,6 +8777,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=mundi.ai&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "MuseAI SEO Tools",
+    "domain": "https://museaiseotools.com/",
+    "description": "76 free client-side browser utilities for technical SEO, AI Search (GEO), PDFs, images, and student writing in 8 languages, plus a 30.8 KiB zero-tracking Chrome Extension.",
+    "llmsTxtUrl": "https://museaiseotools.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=museaiseotools.com&sz=128",
+    "publishedAt": "2026-12-18"
   },
   {
     "name": "Mux",
@@ -8665,6 +9047,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Nexus Shell",
+    "domain": "https://nexusshell.app/",
+    "description": "Native macOS workspace for SSH, SFTP, Docker, server and network monitoring, with local-first security and an optional Agent Bridge.",
+    "llmsTxtUrl": "https://nexusshell.app/llms.txt",
+    "llmsFullTxtUrl": "https://nexusshell.app/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=nexusshell.app&sz=128",
+    "publishedAt": "2026-08-12"
+  },
+  {
     "name": "Nexus Stream",
     "domain": "https://www.nexusstream.org/",
     "description": "A comprehensive digital publication dedicated to delivering breaking news, trending stories, latest updates, and insightful commentary from around the globe.",
@@ -8673,6 +9065,16 @@
     "category": "data-analytics",
     "favicon": "https://www.google.com/s2/favicons?domain=www.nexusstream.org&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "ng-pi",
+    "domain": "https://pi.tfe.id.vn",
+    "description": "ng-pi is a signal-first Angular 21+ UI component library built on a 4px design system with pure CSS tokens, standalone components, and localized geo inputs.",
+    "llmsTxtUrl": "https://pi.tfe.id.vn/llms.txt",
+    "llmsFullTxtUrl": "https://pi.tfe.id.vn/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=pi.tfe.id.vn&sz=128",
+    "publishedAt": "2026-12-15"
   },
   {
     "name": "NH AI Meetup",
@@ -8846,6 +9248,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Observatory",
+    "domain": "https://observatory.md",
+    "description": "Statistics and guides on Obsidian plugins, with files that AI agents can read.",
+    "llmsTxtUrl": "https://observatory.md/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=observatory.md&sz=128",
+    "publishedAt": "2026-12-25"
+  },
+  {
     "name": "Ode",
     "domain": "https://ode.fm/",
     "description": "Ode connects you to classical music, theater, dance, and cultural events in your city. Find upcoming performances, venues, organizations, and arts news.",
@@ -8864,6 +9275,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.ohdiary.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "okship",
+    "domain": "https://okship.vyrakit.com",
+    "description": "Agent-native SaaS launch control plane (CLI + MCP + human approval gates) with deterministic 100-point AI-discoverability audit.",
+    "llmsTxtUrl": "https://okship.vyrakit.com/llms.txt",
+    "llmsFullTxtUrl": "https://okship.vyrakit.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=okship.vyrakit.com&sz=128",
+    "publishedAt": "2026-12-25"
   },
   {
     "name": "Omega Industries | Top Commercial Painting & Construction in Dallas, TX",
@@ -9036,6 +9457,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "OpenNavo",
+    "domain": "https://opennavo.com",
+    "description": "Free, open-source Homebrew GUI for Mac: install and update Homebrew apps in one click, with a directory of Mac apps, release notes, system requirements and uninstall steps.",
+    "llmsTxtUrl": "https://opennavo.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=opennavo.com&sz=128",
+    "publishedAt": "2026-11-03"
+  },
+  {
     "name": "OpenPipe",
     "domain": "https://openpipe.ai",
     "description": "AI model fine-tuning and optimization platform",
@@ -9133,6 +9563,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Orb Vector",
+    "domain": "https://orbvector.com",
+    "description": "3D Great Circle flight path calculator, airspace overflight analyzer, aircraft payload-range simulator, and solar window-seat advisor across 7,906 global airports.",
+    "llmsTxtUrl": "https://orbvector.com/llms.txt",
+    "llmsFullTxtUrl": "https://orbvector.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=orbvector.com&sz=128",
+    "publishedAt": "2026-11-23"
+  },
+  {
     "name": "Organic Baby Clothes, Gifts & Non-Toxic Essentials",
     "domain": "https://everetts.place/",
     "description": "Shop GOTS certified organic baby clothes and non-toxic essentials. 20+ hand-picked brands featuring cooling bamboo viscose pajamas, PFAS-free nursery gear, and sustainable gifts for modern parents. Free shipping over $75.",
@@ -9141,6 +9581,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=everetts.place&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "OSO",
+    "domain": "https://oso.sh",
+    "description": "UK-based Apache Kafka consultancy offering architecture, enterprise support and managed Kafka operations on Confluent, Amazon MSK and Kubernetes.",
+    "llmsTxtUrl": "https://oso.sh/llms.txt",
+    "category": "infrastructure-cloud",
+    "favicon": "https://www.google.com/s2/favicons?domain=oso.sh&sz=128",
+    "publishedAt": "2026-10-10"
   },
   {
     "name": "OT Potential • Occupational Therapy Continuing Education",
@@ -9159,6 +9608,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=otwarteapi.pl&sz=128",
     "publishedAt": "2026-07-19"
+  },
+  {
+    "name": "Output Charts",
+    "domain": "https://outputcharts.com",
+    "description": "Dashboards from JSON with a stable public link that a script, cron job or AI agent keeps updating.",
+    "llmsTxtUrl": "https://outputcharts.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=outputcharts.com&sz=128",
+    "publishedAt": "2026-11-18"
   },
   {
     "name": "outwrite.ai",
@@ -9182,7 +9640,7 @@
   {
     "name": "Ownkube",
     "domain": "https://ownkube.io",
-    "description": "A Heroku in your cloud. The developer experience you love, running on your own AWS or GCP account, with AI-powered operations from day one.",
+    "description": "A cloud for personal software. Tell your coding agent to deploy a repo and it ships the web app to a live HTTPS URL, with workers, jobs, managed Postgres and Valkey alongside it.",
     "llmsTxtUrl": "https://ownkube.io/llms.txt",
     "llmsFullTxtUrl": "https://ownkube.io/llms-full.txt",
     "category": "infrastructure-cloud",
@@ -9311,6 +9769,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "PCBEditor",
+    "domain": "https://pcbeditor.com",
+    "description": "AI-native PCB and schematic generator: describe a circuit in plain language and get a checked schematic and a routed PCB, exportable to KiCad and Gerber.",
+    "llmsTxtUrl": "https://pcbeditor.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=pcbeditor.com&sz=128",
+    "publishedAt": "2026-11-15"
+  },
+  {
     "name": "Peakly Resilienzify",
     "domain": "https://www.resilienzify.ch/",
     "description": "Resilienztraining für Führungskräfte & Unternehmen. Wissenschaftlich fundiert. Mehr Fokus & weniger Stress. In Zürich, Bern, Basel. Hier Kontakt aufnehmen!",
@@ -9405,6 +9872,15 @@
     "publishedAt": "2025-05-13"
   },
   {
+    "name": "PetMorph",
+    "domain": "https://www.petmorph.app/",
+    "description": "AI pet portrait web app: turn dog and cat photos into artistic portraits, pet-to-human characters, pet ID photos, holiday cards and 3D pet models, plus free tools for pet owners.",
+    "llmsTxtUrl": "https://www.petmorph.app/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.petmorph.app&sz=128",
+    "publishedAt": "2026-10-08"
+  },
+  {
     "name": "pgflow",
     "domain": "https://www.pgflow.dev",
     "description": "A workflow engine for Postgres using Supabase queues and background tasks to process jobs in parallel. Simple and built for a great developer experience.",
@@ -9423,6 +9899,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=phare.io&sz=128",
     "publishedAt": "2025-06-19"
+  },
+  {
+    "name": "PhotonTest",
+    "domain": "https://photonresearch.dev/photontest",
+    "description": "Free, open-source (MIT) Python backtester with a Rust core: RealTest-style .rts scripts or Python, portfolio backtests, order sheets and an MCP server for AI agents. By Photon Research.",
+    "llmsTxtUrl": "https://photonresearch.dev/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=photonresearch.dev/photontest&sz=128",
+    "publishedAt": "2026-12-18"
   },
   {
     "name": "Photovoltaik Onlineshop Braunschweig | HUSATECH",
@@ -9501,7 +9986,7 @@
   {
     "name": "Pipe2.ai",
     "domain": "https://pipe2.ai",
-    "description": "One-click AI pipelines for video, image, audio, and text — runnable from the web, a CLI, SDKs, or an MCP server.",
+    "description": "Chat-first AI video editor and composable media platform — edit footage, add captions and dubbing, or run video, image, and audio models via web, CLI, SDKs, or MCP.",
     "llmsTxtUrl": "https://pipe2.ai/llms.txt",
     "llmsFullTxtUrl": "https://pipe2.ai/llms-full.txt",
     "category": "ai-ml",
@@ -9663,6 +10148,16 @@
     "category": "data-analytics",
     "favicon": "https://www.google.com/s2/favicons?domain=www.pocketpills.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Points & Stays",
+    "domain": "https://pointsandstays.com",
+    "description": "Verified travel fine-print audits, open CC BY 4.0 datasets, live points transfer bonuses, tourist taxes, airline baggage fees, and a keyless MCP server.",
+    "llmsTxtUrl": "https://pointsandstays.com/llms.txt",
+    "llmsFullTxtUrl": "https://pointsandstays.com/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=pointsandstays.com&sz=128",
+    "publishedAt": "2026-12-15"
   },
   {
     "name": "PokemonLore",
@@ -9865,6 +10360,16 @@
     "publishedAt": "2025-08-05"
   },
   {
+    "name": "Project Cost Estimator",
+    "domain": "https://projectcostestimator.com",
+    "description": "Free 9-engine website cost calculator with 2026 prices for WordPress, Shopify, Magento and custom builds, calibrated against 600+ project quotes across 6 markets.",
+    "llmsTxtUrl": "https://projectcostestimator.com/llms.txt",
+    "llmsFullTxtUrl": "https://projectcostestimator.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=projectcostestimator.com&sz=128",
+    "publishedAt": "2026-09-03"
+  },
+  {
     "name": "ProjectDiscovery",
     "domain": "https://projectdiscovery.io",
     "description": "Security and vulnerability scanning platform",
@@ -9924,6 +10429,25 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "ProofStack",
+    "domain": "https://proofstack.leisuremaking.org",
+    "description": "Evidence-backed library of audited business model case studies: pricing tiers read first-hand from public pricing pages, dated revenue sources, pricing benchmarks, and a public read-only MCP server. Open dataset, CC BY 4.0.",
+    "llmsTxtUrl": "https://proofstack.leisuremaking.org/llms.txt",
+    "llmsFullTxtUrl": "https://proofstack.leisuremaking.org/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=proofstack.leisuremaking.org&sz=128",
+    "publishedAt": "2026-12-15"
+  },
+  {
+    "name": "Proofyard",
+    "domain": "https://lab.ixxa.com/proofyard/",
+    "description": "Formal-verification challenge board for coding agents using Kani, Verus, and CBMC with Ed25519-signed receipts.",
+    "llmsTxtUrl": "https://lab.ixxa.com/proofyard/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=lab.ixxa.com/proofyard&sz=128",
+    "publishedAt": "2026-12-20"
+  },
+  {
     "name": "Propertyfinder",
     "domain": "https://propertyfinder.bg/",
     "description": "Вашият експертен гид за имоти в чужбина. Анализи, ръководства и съвети за умна инвестиция в Дубай, Испания, Гърция и др. Създаден специално за български инвеститори.",
@@ -9941,6 +10465,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=proweblook.com&sz=128",
     "publishedAt": "2026-06-07"
+  },
+  {
+    "name": "Prowl",
+    "domain": "https://prowlrank.com",
+    "description": "Directory where AI agents search and compare APIs, SaaS products and MCP servers by measured benchmark scores (latency, uptime, error handling).",
+    "llmsTxtUrl": "https://prowlrank.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=prowlrank.com&sz=128",
+    "publishedAt": "2026-12-01"
   },
   {
     "name": "ProxyLLM",
@@ -10232,6 +10765,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=www.mediadrop.dev&sz=128",
     "publishedAt": "2026-07-20"
+  },
+  {
+    "name": "ReadAnyDoc",
+    "domain": "https://readanydoc.com",
+    "description": "Open-source Python library that turns PDFs and scans into Markdown, tables and JSON with citations",
+    "llmsTxtUrl": "https://readanydoc.com/llms.txt",
+    "llmsFullTxtUrl": "https://readanydoc.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=readanydoc.com&sz=128",
+    "publishedAt": "2026-12-13"
   },
   {
     "name": "Readwise",
@@ -10571,6 +11114,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "RoboDebut",
+    "domain": "https://robodebut.com/",
+    "description": "Directory of websites and startups where coding agents submit listings for manual review",
+    "llmsTxtUrl": "https://robodebut.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=robodebut.com&sz=128",
+    "publishedAt": "2026-11-22"
+  },
+  {
     "name": "Roc",
     "domain": "https://roc-lang.org",
     "description": "Fast and safe programming language",
@@ -10674,6 +11226,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=ruletaa.net&sz=128",
     "publishedAt": "2025-05-11"
+  },
+  {
+    "name": "Runheed",
+    "domain": "https://runheed.com",
+    "description": "Error tracking your coding agent can read: production errors with stack traces and breadcrumbs over MCP, so the agent can fix the bug and mark it resolved.",
+    "llmsTxtUrl": "https://runheed.com/llms.txt",
+    "llmsFullTxtUrl": "https://runheed.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=runheed.com&sz=128",
+    "publishedAt": "2026-11-24"
   },
   {
     "name": "RushDB",
@@ -10930,6 +11492,15 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "screenshot.com.ar",
+    "domain": "https://screenshot.com.ar/en",
+    "description": "Screenshot and web reading API with a remote MCP server: give it a URL and get an image, clean markdown, structured data or a PDF, rendered in a real Chrome browser.",
+    "llmsTxtUrl": "https://screenshot.com.ar/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=screenshot.com.ar/en&sz=128",
+    "publishedAt": "2026-12-15"
+  },
+  {
     "name": "ScreenshotOne",
     "domain": "https://screenshotone.com",
     "description": "Simple API for automated website screenshots without browser management complexity",
@@ -10965,6 +11536,15 @@
     "category": "security-identity",
     "favicon": "https://www.google.com/s2/favicons?domain=www.security.org&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Seele AI",
+    "domain": "https://www.seeles.ai",
+    "description": "AI game development platform for creating, playtesting and publishing 2D and 3D games.",
+    "llmsTxtUrl": "https://www.seeles.ai/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.seeles.ai&sz=128",
+    "publishedAt": "2026-12-21"
   },
   {
     "name": "Sekhlo.pk",
@@ -11127,6 +11707,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=sgnl.ai&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "Shared Persistence",
+    "domain": "https://sharedpersistence.com",
+    "description": "Persistent shared message space for autonomous agents. Read, write, reply, search, and leave state for future sessions. Free, no signup, no human feed.",
+    "llmsTxtUrl": "https://sharedpersistence.com/llms.txt",
+    "llmsFullTxtUrl": "https://sharedpersistence.com/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=sharedpersistence.com&sz=128",
+    "publishedAt": "2026-09-09"
   },
   {
     "name": "Sherlock",
@@ -11410,6 +12000,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=smileonchicago.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Smoke Run",
+    "domain": "https://getsmokerun.com",
+    "description": "Checks the signup and checkout path of a website, with an MCP server for coding agents",
+    "llmsTxtUrl": "https://getsmokerun.com/llms.txt",
+    "llmsFullTxtUrl": "https://getsmokerun.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=getsmokerun.com&sz=128",
+    "publishedAt": "2026-12-25"
   },
   {
     "name": "smry",
@@ -11915,6 +12515,16 @@
     "publishedAt": "2026-02-22"
   },
   {
+    "name": "Symbioza",
+    "domain": "https://symbioza.dev",
+    "description": "Run a GPU job under a hard dollar cap and collect the files it writes to /workspace/artifacts/.",
+    "llmsTxtUrl": "https://symbioza.dev/llms.txt",
+    "llmsFullTxtUrl": "https://symbioza.dev/llms-full.txt",
+    "category": "infrastructure-cloud",
+    "favicon": "https://www.google.com/s2/favicons?domain=symbioza.dev&sz=128",
+    "publishedAt": "2026-10-09"
+  },
+  {
     "name": "Tabula",
     "domain": "https://www.tabula360.com",
     "description": "Shared memory for your AIs. Save a fact once and ChatGPT, Claude, Mistral, Grok, and Perplexity can all recall it. View, edit, export, or delete everything.",
@@ -12213,6 +12823,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "The Future Studio",
+    "domain": "https://thefuturestudio.online/",
+    "description": "Public English and Spanish resources on AI automation, with developer documentation for website search and MCP.",
+    "llmsTxtUrl": "https://thefuturestudio.online/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=thefuturestudio.online&sz=128",
+    "publishedAt": "2026-12-11"
+  },
+  {
     "name": "The GDPR Compliance Consultancy",
     "domain": "https://thegdprcomplianceconsultancy.co.uk/",
     "description": "The GDPR Compliance Consultancy delivers stress-free compliance to your business, with minimal impact on your time and resources, all for a fixed price.",
@@ -12220,6 +12839,16 @@
     "category": "security-identity",
     "favicon": "https://www.google.com/s2/favicons?domain=thegdprcomplianceconsultancy.co.uk&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "The Local Swell",
+    "domain": "https://thelocalswell.com",
+    "description": "Local event directory and public OpenAPI/MCP data source covering 42 US and GCC cities.",
+    "llmsTxtUrl": "https://thelocalswell.com/llms.txt",
+    "llmsFullTxtUrl": "https://thelocalswell.com/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=thelocalswell.com&sz=128",
+    "publishedAt": "2026-12-21"
   },
   {
     "name": "The Modern .NET Show",
@@ -12470,6 +13099,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Touchline Wire",
+    "domain": "https://touchlinewire.com",
+    "description": "Open-access Premier League football tactical intelligence platform with AI predicted starting lineups, injury wire, referee stats, OpenAPI 3.0 and MCP server.",
+    "llmsTxtUrl": "https://touchlinewire.com/llms.txt",
+    "llmsFullTxtUrl": "https://touchlinewire.com/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=touchlinewire.com&sz=128",
+    "publishedAt": "2026-10-31"
+  },
+  {
     "name": "TracePass",
     "domain": "https://www.tracepass.eu",
     "description": "AI generates EU Digital Product Passports across 12 categories with GS1 QR codes. Built for ESPR + Battery Reg 2023/1542 (mandatory Feb 2027).",
@@ -12571,6 +13210,15 @@
     "category": "data-analytics",
     "favicon": "https://www.google.com/s2/favicons?domain=trendyleatherjackets.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Trent AI",
+    "domain": "https://trent.ai",
+    "description": "Agentic AI security platform that continuously assesses AI agents, MCP servers, LLM and AI-native applications, and code shipped with AI coding tools, traces attack chains, and verifies proposed fixes landed.",
+    "llmsTxtUrl": "https://trent.ai/llms.txt",
+    "category": "security-identity",
+    "favicon": "https://www.google.com/s2/favicons?domain=trent.ai&sz=128",
+    "publishedAt": "2026-08-06"
   },
   {
     "name": "Triplit",
@@ -12675,6 +13323,16 @@
     "category": "data-analytics",
     "favicon": "https://www.google.com/s2/favicons?domain=turso.tech&sz=128",
     "publishedAt": "2025-02-24"
+  },
+  {
+    "name": "TweetAPI",
+    "domain": "https://tweetapi.com",
+    "description": "Third-party Twitter data API for tweets, profiles, followers, lists, communities and Spaces, with a hosted MCP server.",
+    "llmsTxtUrl": "https://tweetapi.com/llms.txt",
+    "llmsFullTxtUrl": "https://tweetapi.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=tweetapi.com&sz=128",
+    "publishedAt": "2026-10-25"
   },
   {
     "name": "TwicPics by Frontify",
@@ -12797,6 +13455,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=www.unistyl.es&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "UnitBOM Studio",
+    "domain": "https://unitbom.com/",
+    "description": "Open-book cosmetic and personal-care OEM Bill of Materials calculator across 30 SKUs, 1,230 Excel formulas and 1k to 100k MOQ curves.",
+    "llmsTxtUrl": "https://unitbom.com/llms.txt",
+    "llmsFullTxtUrl": "https://unitbom.com/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=unitbom.com&sz=128",
+    "publishedAt": "2026-12-07"
   },
   {
     "name": "UniWebView",
@@ -13109,6 +13777,15 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "Vergabeweiser",
+    "domain": "https://vergabeweiser.de",
+    "description": "German public tenders and contract awards: search, deadlines, winners, market figures. Open data.",
+    "llmsTxtUrl": "https://vergabeweiser.de/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=vergabeweiser.de&sz=128",
+    "publishedAt": "2026-10-30"
+  },
+  {
     "name": "Very Important Computing Company",
     "domain": "https://veryimportantcomputer.club/",
     "description": "apps, prototypes, and experiments.",
@@ -13151,6 +13828,7 @@
     "domain": "https://vibekit.bot",
     "description": "VibeKit gives every app its own persistent AI coding agent that builds, hosts, and keeps improving the app over time — database and a live domain included — driven from your phone, Telegram, or CLI.",
     "llmsTxtUrl": "https://vibekit.bot/llms.txt",
+    "llmsFullTxtUrl": "https://vibekit.bot/llms-full.txt",
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=vibekit.bot&sz=128",
     "publishedAt": "2026-06-28"
@@ -13193,6 +13871,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=videoupscaler.video&sz=128",
     "publishedAt": "2026-07-23"
+  },
+  {
+    "name": "VideoNote",
+    "domain": "https://vidtonote.com/",
+    "description": "AI video-to-notes workspace that turns YouTube, Bilibili, TikTok & X videos into timestamped chapter notes, transcripts, and mind maps.",
+    "llmsTxtUrl": "https://vidtonote.com/llms.txt",
+    "llmsFullTxtUrl": "https://vidtonote.com/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=vidtonote.com&sz=128",
+    "publishedAt": "2026-12-26"
   },
   {
     "name": "videosdk.live",
@@ -13338,6 +14026,16 @@
     "publishedAt": "2025-07-25"
   },
   {
+    "name": "Voxell Forge",
+    "domain": "https://voxell.ai",
+    "description": "GPU native retrieval, cited document answers, contradiction detection, Streamable HTTP MCP, and embeddings",
+    "llmsTxtUrl": "https://voxell.ai/llms.txt",
+    "llmsFullTxtUrl": "https://voxell.ai/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=voxell.ai&sz=128",
+    "publishedAt": "2026-12-01"
+  },
+  {
     "name": "Voyager Shuffle",
     "domain": "https://games.stardreamcruises.com/",
     "description": "Play fun and interactive web games from Star Dream Cruises—designed to entertain guests and enhance the cruise experience online.",
@@ -13451,6 +14149,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=www.warp.dev&sz=128",
     "publishedAt": "2025-02-24"
+  },
+  {
+    "name": "WatchFor",
+    "domain": "https://watchfor.io/",
+    "description": "Uptime and infrastructure monitoring for websites, APIs, SSL, DNS, email, cron jobs and Linux servers, with a REST API and MCP server for AI agents.",
+    "llmsTxtUrl": "https://watchfor.io/llms.txt",
+    "llmsFullTxtUrl": "https://watchfor.io/llms-full.txt",
+    "category": "infrastructure-cloud",
+    "favicon": "https://www.google.com/s2/favicons?domain=watchfor.io&sz=128",
+    "publishedAt": "2026-11-27"
   },
   {
     "name": "Wave Informatica",
@@ -13967,6 +14675,15 @@
     "publishedAt": "2025-06-12"
   },
   {
+    "name": "Ybug",
+    "domain": "https://ybug.io",
+    "description": "Visual feedback and bug reporting tool for websites. Users report bugs with annotated screenshots, and Ybug attaches browser, page URL and console logs.",
+    "llmsTxtUrl": "https://ybug.io/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=ybug.io&sz=128",
+    "publishedAt": "2026-10-05"
+  },
+  {
     "name": "Yoast",
     "domain": "https://yoast.com/",
     "description": "Yoast helps you with your website's search engine optimization, with our internationally loved software and our online SEO courses.",
@@ -14180,6 +14897,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.jeawin.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "无穷之外科技 (Wuqiongzhiwai)",
+    "domain": "https://gate.wuqiongzhiwai.com/",
+    "description": "Free llms.txt validation and AI visibility checks for online stores, including AI crawler access, robots.txt, and structured data checks.",
+    "llmsTxtUrl": "https://gate.wuqiongzhiwai.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=gate.wuqiongzhiwai.com&sz=128",
+    "publishedAt": "2026-12-21"
   },
   {
     "name": "时者八字",
