@@ -550,6 +550,17 @@
     "llmsFullUrl": "https://www.adiacent.com/llms-full.txt"
   },
   {
+    "name": "AdMakeAI",
+    "description": "AI ad creative for Facebook, Instagram and TikTok: ad images and UGC video ads from a product photo, Meta Ad Library competitor research, and an MCP server.",
+    "url": "/admakeai-llms-txt",
+    "content": "# AdMakeAI\n\n> AI ad creative for Facebook, Instagram and TikTok: ad images and UGC video ads from a product photo, Meta Ad Library competitor research, and an MCP server.",
+    "category": "marketing-sales",
+    "slug": "admakeai-llms-txt",
+    "website": "https://admakeai.com",
+    "llmsUrl": "https://admakeai.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "admintoolkit.io",
     "description": "Browser-based, read-only infrastructure diagnostics for DNS, email authentication, TLS, HTTP headers, certificates, subnets, and agent-readiness checks.",
     "url": "/admintoolkit-io-llms-txt",
@@ -2792,6 +2803,17 @@
     "website": "https://asapp.com",
     "llmsUrl": "https://docs.asapp.com/llms.txt",
     "llmsFullUrl": "https://docs.asapp.com/llms-full.txt"
+  },
+  {
+    "name": "AshuTeacher",
+    "description": "Interactive AI Voice Blackboard, 195-country cascading syllabus explorer, exam paper solver, and viva defense lab in 100+ languages.",
+    "url": "/ashuteacher-llms-txt",
+    "content": "# AshuTeacher\n\nInteractive AI Voice Blackboard, 195-country cascading syllabus & competitive exam explorer (KG to Doctoral/MIT, IGNOU, UPSC, CBSE), step-by-step PDF/photo exam paper solver, and live AI viva voce defense simulator across 100+ languages.",
+    "category": "ai-ml",
+    "slug": "ashuteacher-llms-txt",
+    "website": "https://ashuteacher.vercel.app",
+    "llmsUrl": "https://ashuteacher.vercel.app/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "AskMOA",
@@ -8017,6 +8039,17 @@
     "website": "https://cubeyay.com/",
     "llmsUrl": "https://cubeyay.com/llms.txt",
     "llmsFullUrl": "https://cubeyay.com/llms-full.txt"
+  },
+  {
+    "name": "CueCheck",
+    "description": "Free browser-based subtitle quality control suite for SRT and WebVTT files with Netflix, BBC, and DCMP presets and CSV report export.",
+    "url": "/cuecheck-llms-txt",
+    "content": "# CueCheck\n\nCueCheck is a free, client-side subtitle quality control (QC) suite for SRT and WebVTT files that audits reading speed (CPS and WPM), characters per line, cue duration, 2-frame inter-cue gaps, and overlapping timings directly in the browser without uploading files to a server.\n\n## Key Focus Areas\n\n- Built-in broadcast and streaming presets verified against Netflix English Timed Text (20/17 CPS, 42 chars/line, 2-frame gap), BBC Subtitle Guidelines (160–180 WPM, 37 chars/line), and DCMP Open Captions (32 chars/line)\n- Interactive SRT/WebVTT QC workbench, CPS/WPM calculators, and YouTube caption checker\n- NDA-safe client-side parsing with cue-by-cue CSV QC report export and zero registration required\n\n## About llms.txt Implementation\n\nCueCheck's `llms.txt` indexes all interactive subtitle checkers, CPS/duration calculators, verified Netflix/BBC/DCMP timing specifications, and localization QC workflow guides.",
+    "category": "content-media",
+    "slug": "cuecheck-llms-txt",
+    "website": "https://cuecheck.app",
+    "llmsUrl": "https://cuecheck.app/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "CueFrame",
@@ -15213,6 +15246,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Ironflow",
+    "description": "Hyperliquid data API, SQL and hosted MCP server from Ironflow's own nodes: perps, spot and HIP-3 markets, fills, funding, open interest, liquidations and the liquidation map, and wallet analytics.",
+    "url": "/ironflow-llms-txt",
+    "content": "# Ironflow\n\nHyperliquid data API, SQL and hosted MCP server from Ironflow's own nodes: perps, spot and HIP-3 markets, fills, funding, open interest, liquidations and the liquidation map, and wallet analytics.",
+    "category": "data-analytics",
+    "slug": "ironflow-llms-txt",
+    "website": "https://ironflow.sh",
+    "llmsUrl": "https://ironflow.sh/llms.txt",
+    "llmsFullUrl": "https://docs.ironflow.sh/llms-full.txt"
+  },
+  {
     "name": "iSimplifyMe",
     "description": "AI orchestration infrastructure and answer-engine optimization for regulated and mid-market enterprises — production AI on AWS Bedrock, publisher of The AEO Standard.",
     "url": "/isimplifyme-llms-txt",
@@ -18238,6 +18282,17 @@
     "llmsFullUrl": "https://magyarkaszinooldalak.com/llms-full.txt"
   },
   {
+    "name": "mailfloss",
+    "description": "Email verification that cleans lists inside your email platform, plus a real-time REST API for developers and AI agents.",
+    "url": "/mailfloss-llms-txt",
+    "content": "# mailfloss\n\nmailfloss is an email verification service. It connects to 40+ email platforms, including Mailchimp, Klaviyo and HubSpot, and automatically verifies addresses, fixes typos and removes bounces. Developers and AI agents use the same verification through a REST API with an OpenAPI 3.0 spec.\n\n## Key Focus Areas\n\n- Email verification and list cleaning\n- Typo correction and bounce removal\n- Native email platform integrations\n- Email verification REST API for developers and AI agents\n\n## About llms.txt Implementation\n\nmailfloss's llms.txt summarizes the product and links the main product, API, integration, use-case and comparison pages, the OpenAPI spec, and the llms.txt files for the API docs and help center.",
+    "category": "marketing-sales",
+    "slug": "mailfloss-llms-txt",
+    "website": "https://mailfloss.com",
+    "llmsUrl": "https://mailfloss.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Mailmodo",
     "description": "Mailmodo is an AI email marketing platform that offers a complete engagement suite comprising automations, a modern AI-powered email editor, and interactive emails that boost conversions and engagement.",
     "url": "/mailmodo-llms-txt",
@@ -20526,6 +20581,17 @@
     "llmsFullUrl": "https://nittenmkt.cl/llms-full.txt"
   },
   {
+    "name": "Nivana AI",
+    "description": "AI model router: one chat app and OpenAI-compatible API that sends each request to the best model across Claude, GPT, Gemini, DeepSeek and more.",
+    "url": "/nivana-llms-txt",
+    "content": "# Nivana AI\n\nAI model router: one chat app and OpenAI-compatible API that sends each request to the best model across Claude, GPT, Gemini, DeepSeek and more.",
+    "category": "ai-ml",
+    "slug": "nivana-llms-txt",
+    "website": "https://nivana.one",
+    "llmsUrl": "https://nivana.one/llms.txt",
+    "llmsFullUrl": "https://nivana.one/llms-full.txt"
+  },
+  {
     "name": "nlcasinospace.com",
     "description": "Speel bij de beste Nederlandse online casinoʼs 🎰 met topbonussen, snelle uitbetalingen & veilige betalingen! Ontdek licentie-casinoʼs en geniet van een top 🚀 gokervaring!",
     "url": "/nlcasinospace-com-llms-txt",
@@ -22240,6 +22306,17 @@
     "website": "https://phuketrating.com",
     "llmsUrl": "https://phuketrating.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "Pictograph",
+    "description": "Real-time vision tools for agents and developers: label with SAM3, train detectors, deploy GPU endpoints that stream live video.",
+    "url": "/pictograph-llms-txt",
+    "content": "# Pictograph\n\nPictograph is a computer vision platform for AI agents and developers. SAM3 drafts image labels from a point, a box or a text prompt; you review them, then train a small task-specific model (RF-DETR, YOLOX, Segformer) on managed GPUs and deploy it as a TensorRT endpoint that takes single images or live RTSP and WebRTC video, with results for every frame. A CLI where every command takes `--json`, a Python SDK and a Claude Code skill let coding agents run the whole loop and call trained models as tools. Every docs page has a markdown twin at its URL plus `.md`.",
+    "category": "ai-ml",
+    "slug": "pictograph-llms-txt",
+    "website": "https://pictograph.io",
+    "llmsUrl": "https://pictograph.io/llms.txt",
+    "llmsFullUrl": "https://pictograph.io/docs/llms-full.txt"
   },
   {
     "name": "Pictory",
@@ -24508,6 +24585,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "RESULTY",
+    "description": "Marketing agency from Bratislava, Slovakia: websites, SEO, AI visibility (GEO/AEO), AI chatbots, social media and paid ads for small and medium-sized businesses.",
+    "url": "/resulty-llms-txt",
+    "content": "# RESULTY\n\nMarketing agency from Bratislava, Slovakia: websites, SEO, AI visibility (GEO/AEO), AI chatbots, social media and paid ads for small and medium-sized businesses.\n\n## Key Focus Areas\n\n- Websites and online stores\n- SEO and AI visibility (GEO/AEO)\n- AI chatbots and social media\n\n## About llms.txt Implementation\n\nRESULTY publishes `llms.txt` and `llms-full.txt` with its services, prices, FAQ and contact details in Slovak.",
+    "category": "agency-services",
+    "slug": "resulty-llms-txt",
+    "website": "https://resulty.sk",
+    "llmsUrl": "https://resulty.sk/llms.txt",
+    "llmsFullUrl": "https://resulty.sk/llms-full.txt"
+  },
+  {
     "name": "Retainful",
     "description": "Acquire, nuture and retain customers with the most easy-to-use email marketing software for Ecommerce - Retainful.",
     "url": "/retainful-llms-txt",
@@ -25331,6 +25419,17 @@
     "website": "https://www.sashido.io/en/",
     "llmsUrl": "https://www.sashido.io/llms.txt",
     "llmsFullUrl": "https://www.sashido.io/llms-full.txt"
+  },
+  {
+    "name": "SatBotly",
+    "description": "Free, source-checked directory of what AI agents can pay for: x402, L402 and MPP pay-per-call APIs priced from their unpaid HTTP 402 challenge, plus agent wallets, payment services and Bitcoin acceptance.",
+    "url": "/satbotly-llms-txt",
+    "content": "# SatBotly\n\nFree, source-checked directory of what AI agents can pay for: x402, L402 and MPP pay-per-call APIs priced from their unpaid HTTP 402 challenge, plus agent wallets, payment services and Bitcoin acceptance.",
+    "category": "developer-tools",
+    "slug": "satbotly-llms-txt",
+    "website": "https://satbotly.com",
+    "llmsUrl": "https://satbotly.com/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "SATER repair Riga",
@@ -26818,6 +26917,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Sofya",
+    "description": "Web search, fetch, extract and research API for AI agents. Clean markdown out, over REST or a remote MCP server.",
+    "url": "/sofya-llms-txt",
+    "content": "# Sofya\n\nSofya is a web API for AI agents. One API key gives an agent live web search, any page or document as clean markdown, AI extraction of specific facts from a page, and multi-source research with a cited report. It works over a REST API or a remote MCP server, with pay-as-you-go credits.\n\n## Key Focus Areas\n\n- Web Search API\n- Page and Document Fetching to Markdown\n- AI Extraction and Cited Research\n- MCP Server for AI Agents\n\n## About llms.txt Implementation\n\nSofya's llms.txt summarizes the four tools, their parameters and credit costs, and links the API docs, OpenAPI spec and MCP setup. The llms-full.txt contains the full API reference in markdown.",
+    "category": "ai-ml",
+    "slug": "sofya-llms-txt",
+    "website": "https://sofya.co",
+    "llmsUrl": "https://sofya.co/llms.txt",
+    "llmsFullUrl": "https://sofya.co/llms-full.txt"
+  },
+  {
     "name": "Sogolytics Logo",
     "description": "Manage CX and EX at enterprise scale or create free AI surveys in minutes. Sogolytics is a HIPAA & GDPR compliant experience management platform. Book a free demo.",
     "url": "/sogolytics-logo-llms-txt",
@@ -26926,6 +27036,17 @@
     "website": "https://sourcegraph.com",
     "llmsUrl": "https://docs.sourcegraph.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "SovaTalk",
+    "description": "Talk to a real person, live on video. Friendly listeners stream from their webcams: free to watch and chat, private 1-on-1 video calls per minute. Peer support, 18+.",
+    "url": "/sovatalk-llms-txt",
+    "content": "# SovaTalk\n\nTalk to a real person, live on video. Friendly listeners stream from their webcams: free to watch and chat, private 1-on-1 video calls per minute. People come to just talk, get a second opinion, vent, or for company late at night. Peer support (not therapy), 18+.",
+    "category": "other",
+    "slug": "sovatalk-llms-txt",
+    "website": "https://sovatalk.com/",
+    "llmsUrl": "https://sovatalk.com/llms.txt",
+    "llmsFullUrl": "https://sovatalk.com/llms-full.txt"
   },
   {
     "name": "Space Mushroom",
@@ -28402,6 +28523,17 @@
     "llmsFullUrl": "https://thaispa.bg/llms-full.txt"
   },
   {
+    "name": "Thally",
+    "description": "Open-source docs engine (Next.js, MDX) that publishes each page as HTML, Markdown and JSON",
+    "url": "/thally-llms-txt",
+    "content": "# Thally\n\n> Thally is an MIT-licensed documentation engine built on Next.js and MDX. Every page is published as HTML, Markdown and JSON, alongside llms.txt, llms-full.txt and a read-only MCP endpoint.\n\n## Key Focus Areas\n\n- Documentation sites\n- Agent-readable docs\n- MCP server for documentation\n\n## About llms.txt Implementation\n\nThally's llms.txt indexes its documentation pages with short summaries and lists agent-facing resources: per-page Markdown and JSON via content negotiation, a search API, an OpenAPI spec and an MCP endpoint. The llms-full.txt contains the full Markdown content of the documentation.",
+    "category": "developer-tools",
+    "slug": "thally-llms-txt",
+    "website": "https://docs.thally.io",
+    "llmsUrl": "https://docs.thally.io/llms.txt",
+    "llmsFullUrl": "https://docs.thally.io/llms-full.txt"
+  },
+  {
     "name": "The #1 Field Sales Software for Reps & Managers using Salesforce",
     "description": "> The Best AI-Powered Field Sales Software for Salesforce Users. Purpose: Provide actionable insights, tools, and resources for field sales and Salesforce CRM users.",
     "url": "/the-1-field-sales-software-for-reps-and-managers-using-salesforce-llms-txt",
@@ -28686,6 +28818,17 @@
     "website": "https://theirstack.com",
     "llmsUrl": "https://theirstack.com/docs/llms.txt",
     "llmsFullUrl": "https://theirstack.com/docs/llms-full.txt"
+  },
+  {
+    "name": "ThemisReviews",
+    "description": "Smart home product rankings by protocol and platform (Z-Wave, Zigbee, Thread, Matter, Wi-Fi), scored 0-100 from live Amazon data.",
+    "url": "/themisreviews-llms-txt",
+    "content": "# ThemisReviews\n\nThemisReviews ranks smart home gear by the system it has to work with. Readers pick their platform (Home Assistant, SmartThings, Hubitat, Apple Home, Alexa, Google Home) and protocol, then compare switches, sensors, locks and hubs that work on it. Each of the 162 review pages scores ten products 0-100 on published weights, names award picks, lists which systems each product works with, and flags one listing to avoid. Prices, ratings and review counts come from the live Amazon listing on the date shown for each page.\n\n## Key Focus Areas\n\n- Smart home device rankings by protocol (Z-Wave, Zigbee, Thread, Matter, Wi-Fi, Bluetooth, Lutron)\n- Platform compatibility (Home Assistant, SmartThings, Hubitat, Apple Home, Alexa, Google Home)\n- Transparent 0-100 scoring with published weights\n- Dated price, rating and review data\n\n## About llms.txt Implementation\n\nThe llms.txt lists every review page grouped by protocol, with its award picks, prices and capture date. llms-full.txt holds every review page as markdown. Each page also has a markdown twin (`.md`) and a JSON twin (`.json`) at the same path, and the site publishes products.json (one row per product across the site), changes.json, an Atom feed, openapi.json and a `/.well-known/api-catalog`.",
+    "category": "content-media",
+    "slug": "themisreviews-llms-txt",
+    "website": "https://themisreviews.com",
+    "llmsUrl": "https://themisreviews.com/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "TherapyDave - Dave Lechnyr, LCSW",
@@ -29018,6 +29161,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "ToolboxTop10",
+    "description": "Top 10 rankings of power tools, hand tools and garage gear, scored 0-100 from live Amazon data with a Best Overall, Best Budget and one listing to avoid.",
+    "url": "/toolboxtop10-llms-txt",
+    "content": "# ToolboxTop10\n\nToolboxTop10 ranks tools and DIY gear: cordless and corded power tools, hand tools, air tools, automotive and garage equipment. Each of the 178 ranking pages lists ten products scored 0-100 on published weights, names a Best Overall and (when one fits the budget cap) a Best Budget pick, and flags one listing to avoid. Prices, ratings and review counts come from the live Amazon listing on the date shown for each page.\n\n## Key Focus Areas\n\n- Power tool and hand tool rankings across 178 tool types\n- Battery platform coverage (DEWALT, Milwaukee, Makita, Ryobi and others)\n- Transparent 0-100 scoring with published weights\n- Dated price, rating and review data\n\n## About llms.txt Implementation\n\nThe llms.txt lists every ranking page with its Best Overall and Best Budget picks, prices and capture date. llms-full.txt holds every ranking page as markdown. Each page also has a markdown twin (`.md`) and a JSON twin (`.json`) at the same path, and the site publishes products.json (one row per product across the site), changes.json, an Atom feed, openapi.json and a `/.well-known/api-catalog`.",
+    "category": "content-media",
+    "slug": "toolboxtop10-llms-txt",
+    "website": "https://toolboxtop10.com",
+    "llmsUrl": "https://toolboxtop10.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Top Caribbean Medical School",
     "description": "Enroll today at Texila American University, a top accredited Caribbean medical school that produces the next generation of accomplished physicians.",
     "url": "/top-caribbean-medical-school-llms-txt",
@@ -29159,6 +29313,17 @@
     "website": "https://touchlinewire.com",
     "llmsUrl": "https://touchlinewire.com/llms.txt",
     "llmsFullUrl": "https://touchlinewire.com/llms-full.txt"
+  },
+  {
+    "name": "ToyCarToReal",
+    "description": "Turn one car photo into a ~10s or ~15s Toy Car to Real Car AI transition video in native 9:16 vertical MP4 with audio.",
+    "url": "/toycartoreal-llms-txt",
+    "content": "# ToyCarToReal\n\nToyCarToReal turns a single photo of any car into a seamless single-take 9:16 vertical \"Toy Car to Real Car\" AI transition video (~10s or ~15s MP4 with native engine and road audio) for TikTok, Instagram Reels, and YouTube Shorts.\n\n## Key Focus Areas\n\n- Single-photo miniature train-window to full-size highway AI video generation\n- Three transformation scenes (Wet Night Expressway, Sunset Race Circuit, Coastal Cliff Highway)\n- Native 9:16 vertical MP4 output in 480p and 768p HD with one-time credit packs and automatic failed-render refunds\n\n## About llms.txt Implementation\n\nToyCarToReal's `llms.txt` summarizes input/output specifications, credit-pack pricing, privacy retention rules, and links to step-by-step guides and prompt references.",
+    "category": "ai-ml",
+    "slug": "toycartoreal-llms-txt",
+    "website": "https://toycartoreal.com",
+    "llmsUrl": "https://toycartoreal.com/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "TracePass",
@@ -29665,6 +29830,17 @@
     "website": "https://turbodocx.com",
     "llmsUrl": "https://docs.turbodocx.com/llms.txt",
     "llmsFullUrl": "https://docs.turbodocx.com/llms-full.txt"
+  },
+  {
+    "name": "Turion",
+    "description": "Train task-specific language models on your own examples and serve them on dedicated GPUs.",
+    "url": "/turion-llms-txt",
+    "content": "# Turion\n\nTurion trains task-specific language models on your own examples and serves them on dedicated GPUs, behind an OpenAI-compatible API or a decision API. It also hosts two open models of its own: Turion Jev 31B, a decision model that answers typed questions with a probability for every option, and Turion Extract alpha, which reads typed fields from a document.\n\n## Key Focus Areas\n\n- Model training and fine-tuning\n- Model serving on dedicated GPUs\n- Decision and extraction models\n- Agent hosting\n\n## About llms.txt Implementation\n\nTurion's llms.txt describes what the platform does and links the agent skill, the docs, the quickstart, the model pages and a markdown version of each industry use-case page.",
+    "category": "ai-ml",
+    "slug": "turion-llms-txt",
+    "website": "https://turion.ai",
+    "llmsUrl": "https://turion.ai/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "TuriVerde",
@@ -30611,6 +30787,17 @@
     "website": "https://vetathletics.ch/",
     "llmsUrl": "https://vetathletics.ch/llms.txt",
     "llmsFullUrl": "https://vetathletics.ch/llms-full.txt"
+  },
+  {
+    "name": "Vibe Manufacturing",
+    "description": "Playbook, open manufacturer directory and agent interfaces for turning an idea into a manufactured product with AI-written CAD.",
+    "url": "/vibe-manufacturing-llms-txt",
+    "content": "# Vibe Manufacturing\n\nPlaybook, open manufacturer directory and agent interfaces for turning an idea into a manufactured product with AI-written CAD.\n\n## Key Focus Areas\n\n- A 13-step playbook from measuring a part to scaling production, with guides, comparisons and business ideas\n- A directory of contract manufacturers by country, process and city, compiled from open data and company websites, also available as open JSON\n- A prototype planner: describe a hardware product, get the parts, make or buy, matched manufacturers and one quote request per part\n- A remote MCP server and REST API so AI agents can plan a prototype, match a part spec to manufacturers, estimate cost and request quotes\n\n## About llms.txt Implementation\n\nVibe Manufacturing publishes an `llms.txt` index and an `llms-full.txt` file containing the full editorial text, plus a methodology page that explains how the directory data is compiled and where its limits are.",
+    "category": "business-operations",
+    "slug": "vibe-manufacturing-llms-txt",
+    "website": "https://vibe-manufacturing.com",
+    "llmsUrl": "https://vibe-manufacturing.com/llms.txt",
+    "llmsFullUrl": "https://vibe-manufacturing.com/llms-full.txt"
   },
   {
     "name": "Vibe Musicing",

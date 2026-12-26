@@ -1464,6 +1464,15 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "AshuTeacher",
+    "domain": "https://ashuteacher.vercel.app",
+    "description": "Interactive AI Voice Blackboard, 195-country cascading syllabus explorer, exam paper solver, and viva defense lab in 100+ languages.",
+    "llmsTxtUrl": "https://ashuteacher.vercel.app/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=ashuteacher.vercel.app&sz=128",
+    "publishedAt": "2026-11-10"
+  },
+  {
     "name": "AskMOA",
     "domain": "https://askmoa.ai/",
     "description": "Use Agentic AI from AskMOA to effortlessly automate the process of proposal and lower your customer acquisition cost by 30%.",
@@ -7406,6 +7415,16 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "Ironflow",
+    "domain": "https://ironflow.sh",
+    "description": "Hyperliquid data API, SQL and hosted MCP server from Ironflow's own nodes: perps, spot and HIP-3 markets, fills, funding, open interest, liquidations and the liquidation map, and wallet analytics.",
+    "llmsTxtUrl": "https://ironflow.sh/llms.txt",
+    "llmsFullTxtUrl": "https://docs.ironflow.sh/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=ironflow.sh&sz=128",
+    "publishedAt": "2026-11-13"
+  },
+  {
     "name": "iSimplifyMe",
     "domain": "https://isimplifyme.com",
     "description": "AI orchestration infrastructure and answer-engine optimization for regulated and mid-market enterprises — production AI on AWS Bedrock, publisher of The AEO Standard.",
@@ -9840,6 +9859,16 @@
     "publishedAt": "2026-12-11"
   },
   {
+    "name": "Nivana AI",
+    "domain": "https://nivana.one",
+    "description": "AI model router: one chat app and OpenAI-compatible API that sends each request to the best model across Claude, GPT, Gemini, DeepSeek and more.",
+    "llmsTxtUrl": "https://nivana.one/llms.txt",
+    "llmsFullTxtUrl": "https://nivana.one/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=nivana.one&sz=128",
+    "publishedAt": "2026-11-10"
+  },
+  {
     "name": "nlcasinospace.com",
     "domain": "https://nlcasinospace.com/",
     "description": "Speel bij de beste Nederlandse online casinoʼs 🎰 met topbonussen, snelle uitbetalingen & veilige betalingen! Ontdek licentie-casinoʼs en geniet van een top 🚀 gokervaring!",
@@ -10698,6 +10727,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=husatech.de&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Pictograph",
+    "domain": "https://pictograph.io",
+    "description": "Real-time vision tools for agents and developers: label with SAM3, train detectors, deploy GPU endpoints that stream live video.",
+    "llmsTxtUrl": "https://pictograph.io/llms.txt",
+    "llmsFullTxtUrl": "https://pictograph.io/docs/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=pictograph.io&sz=128",
+    "publishedAt": "2026-10-27"
   },
   {
     "name": "Pictory",
@@ -12256,6 +12295,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "SatBotly",
+    "domain": "https://satbotly.com",
+    "description": "Free, source-checked directory of what AI agents can pay for: x402, L402 and MPP pay-per-call APIs priced from their unpaid HTTP 402 challenge, plus agent wallets, payment services and Bitcoin acceptance.",
+    "llmsTxtUrl": "https://satbotly.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=satbotly.com&sz=128",
+    "publishedAt": "2026-11-11"
+  },
+  {
     "name": "Sats for Bots",
     "domain": "https://satsforbots.com",
     "description": "Curated directory of Lightning tools that let AI agents pay and get paid in bitcoin: L402, wallets, MCP servers and paid APIs, each hand-checked.",
@@ -12952,6 +13000,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=www.netguru.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Sofya",
+    "domain": "https://sofya.co",
+    "description": "Web search, fetch, extract and research API for AI agents. Clean markdown out, over REST or a remote MCP server.",
+    "llmsTxtUrl": "https://sofya.co/llms.txt",
+    "llmsFullTxtUrl": "https://sofya.co/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=sofya.co&sz=128",
+    "publishedAt": "2026-11-04"
   },
   {
     "name": "Solar Panels, Integrated Solutions Made in Europe",
@@ -13698,6 +13756,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Thally",
+    "domain": "https://docs.thally.io",
+    "description": "Open-source docs engine (Next.js, MDX) that publishes each page as HTML, Markdown and JSON",
+    "llmsTxtUrl": "https://docs.thally.io/llms.txt",
+    "llmsFullTxtUrl": "https://docs.thally.io/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=docs.thally.io&sz=128",
+    "publishedAt": "2026-11-12"
+  },
+  {
     "name": "The AI Engineer’s Handbook",
     "domain": "https://handbook.exemplar.dev",
     "description": "Comprehensive guide for AI Engineers covering LLMs, Vector Databases, RAG Systems, AI Agents, Prompt Engineering, and System Design. Learn to build scalable AI applications.",
@@ -14069,6 +14137,15 @@
     "publishedAt": "2026-10-31"
   },
   {
+    "name": "ToyCarToReal",
+    "domain": "https://toycartoreal.com",
+    "description": "Turn one car photo into a ~10s or ~15s Toy Car to Real Car AI transition video in native 9:16 vertical MP4 with audio.",
+    "llmsTxtUrl": "https://toycartoreal.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=toycartoreal.com&sz=128",
+    "publishedAt": "2026-11-08"
+  },
+  {
     "name": "TracePass",
     "domain": "https://www.tracepass.eu",
     "description": "AI generates EU Digital Product Passports across 12 categories with GS1 QR codes. Built for ESPR + Battery Reg 2023/1542 (mandatory Feb 2027).",
@@ -14291,6 +14368,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=turbo.build&sz=128",
     "publishedAt": "2025-02-25"
+  },
+  {
+    "name": "Turion",
+    "domain": "https://turion.ai",
+    "description": "Train task-specific language models on your own examples and serve them on dedicated GPUs.",
+    "llmsTxtUrl": "https://turion.ai/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=turion.ai&sz=128",
+    "publishedAt": "2026-11-11"
   },
   {
     "name": "TuriVerde",
