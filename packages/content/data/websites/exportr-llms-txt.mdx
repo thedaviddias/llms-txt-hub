@@ -1,0 +1,23 @@
+---
+category: 'ai-ml'
+description: 'Local-first Chrome and Firefox extension to export ChatGPT, Claude, and Gemini conversations to Vector PDF, Word (.docx), Markdown, Obsidian, HTML, JSON, and ZIP with zero chat text uploaded.'
+llmsFullUrl: 'https://exportr.averixforge.com/llms-full.txt'
+llmsUrl: 'https://exportr.averixforge.com/llms.txt'
+name: 'Exportr'
+publishedAt: '2026-12-24'
+website: 'https://exportr.averixforge.com/'
+---
+
+# Exportr
+
+Exportr is a local-first Chrome and Firefox extension by AverixForge that exports conversations from ChatGPT, Claude, and Gemini into print-perfect Vector PDF, native Word (`.docx`), Markdown, Obsidian notes, offline HTML, JSON, and ZIP bundles.
+
+## Key Focus Areas
+
+- **Local-First Export**: Converts conversations directly in the browser side panel with 0 bytes of conversation text sent to any server and no account required.
+- **Formatting Fidelity**: Preserves LaTeX math, native editable Word tables, shaded code blocks, right-to-left (Arabic/Hebrew) layouts, and optional embedded chat images.
+- **Context Handoff**: One-click clean prompt handoff to move a long conversation between ChatGPT, Claude, and Gemini.
+
+## About llms.txt Implementation
+
+Exportr ships `/llms.txt`, `/llms-full.txt`, 24 static `.md` page twins with `Accept: text/markdown` content negotiation (`Vary: Accept` + `Content-Signal`), RFC 8288 `Link` headers, and guarded WebMCP on `/ai-token-counter`.
