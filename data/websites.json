@@ -898,6 +898,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "allthetables",
+    "domain": "https://allthetables.com",
+    "description": "One API for restaurant data and live table availability across 11 booking systems",
+    "llmsTxtUrl": "https://allthetables.com/llms.txt",
+    "llmsFullTxtUrl": "https://allthetables.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=allthetables.com&sz=128",
+    "publishedAt": "2026-12-20"
+  },
+  {
     "name": "Ally",
     "domain": "https://www.ally.me/",
     "description": "Ally is an accessible AI assistant that reads, describes, and supports daily tasks for blind, low vision, seniors, and the assistive tech community.",
@@ -3048,6 +3058,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Claude Certs",
+    "domain": "https://claudecerts.ai",
+    "description": "Independent study guides, domain weights and original practice questions for five Claude certifications.",
+    "llmsTxtUrl": "https://claudecerts.ai/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=claudecerts.ai&sz=128",
+    "publishedAt": "2026-12-21"
+  },
+  {
     "name": "Claude MCP Community",
     "domain": "https://www.claudemcp.com",
     "description": "Claude MCP is an open protocol standard for unified context interaction between AI models and development environments. claudemcp.com as the community website, providing documentation, example code, server listings, and best practices.",
@@ -4883,6 +4902,15 @@
     "publishedAt": "2026-04-30"
   },
   {
+    "name": "Engagemii",
+    "domain": "https://engagemii.com",
+    "description": "The Global Business Index: 85 million companies, what they do, where they are and how AI sees them.",
+    "llmsTxtUrl": "https://engagemii.com/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=engagemii.com&sz=128",
+    "publishedAt": "2026-09-23"
+  },
+  {
     "name": "English",
     "domain": "https://englishjobs.de/",
     "description": "Find job offers with no German required. The job board and search engine for English-speaking professionals looking for opportunities in Germany or locals looking to work in a purely international environment.",
@@ -5514,6 +5542,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=tdeechecker.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Free Transcript Generator",
+    "domain": "https://freetranscriptgenerator.pages.dev/",
+    "description": "Free YouTube transcript generator, video summarizer, audio to text, voice studio and creator tools with no sign up required.",
+    "llmsTxtUrl": "https://freetranscriptgenerator.pages.dev/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=freetranscriptgenerator.pages.dev&sz=128",
+    "publishedAt": "2026-12-19"
   },
   {
     "name": "French Rêve",
@@ -7480,6 +7517,15 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "Kelvarion Works",
+    "domain": "https://kelvarionworks.com/",
+    "description": "Free browser-based developer and SEO tools, including an llms.txt generator, plus browser extensions and an AI-search readiness auditor on Apify.",
+    "llmsTxtUrl": "https://kelvarionworks.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=kelvarionworks.com&sz=128",
+    "publishedAt": "2026-12-11"
+  },
+  {
     "name": "Ketch",
     "domain": "https://www.ketch.com/",
     "description": "Ketch''s privacy management software, with its Data Permissioning privacy platform, helps leverage data responsibly for deeper customer engagement and growth.",
@@ -8005,6 +8051,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "LiMiT",
+    "domain": "https://www.limit.ro",
+    "description": "Multilingual service documentation with Markdown pages, a public JSON API and read-only MCP search",
+    "llmsTxtUrl": "https://www.limit.ro/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.limit.ro&sz=128",
+    "publishedAt": "2026-12-22"
+  },
+  {
     "name": "Linear",
     "domain": "https://linear.app/",
     "description": "Purpose-built for planning and building products with AI agents.",
@@ -8107,6 +8162,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=livefaceswap.ai&sz=128",
     "publishedAt": "2026-07-31"
+  },
+  {
+    "name": "LiveGen",
+    "domain": "https://livegen.ai",
+    "description": "Browser-based real-time AI video studio for live face swap, outfit swap, style morph, and viewer-triggered live stream transformations via OBS.",
+    "llmsTxtUrl": "https://livegen.ai/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=livegen.ai&sz=128",
+    "publishedAt": "2026-12-24"
   },
   {
     "name": "LiveKit",
@@ -11680,6 +11744,16 @@
     "publishedAt": "2025-04-25"
   },
   {
+    "name": "Ruam AI",
+    "domain": "https://ruam.ai",
+    "description": "Automatic time tracking and invoicing for agencies and remote teams, with AI agent run logging over MCP. No screenshots, no keystroke logs.",
+    "llmsTxtUrl": "https://ruam.ai/llms.txt",
+    "llmsFullTxtUrl": "https://ruam.ai/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=ruam.ai&sz=128",
+    "publishedAt": "2026-12-21"
+  },
+  {
     "name": "Rubric",
     "domain": "https://rubric.com/",
     "description": "High-quality translation and localization services for your industry.",
@@ -13109,6 +13183,15 @@
     "publishedAt": "2025-04-10"
   },
   {
+    "name": "Tanod",
+    "domain": "https://tanod.dev",
+    "description": "Pay-per-call APIs and MCP tools for AI agents (PDF, image, document, web, DNS, chain and security checks), plus 150+ free browser tools.",
+    "llmsTxtUrl": "https://tanod.dev/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=tanod.dev&sz=128",
+    "publishedAt": "2026-10-09"
+  },
+  {
     "name": "TARTLE",
     "domain": "https://documentation.tartle.co/",
     "description": "Technical documentation for DataVault Connect, the Real Intelligence API, and more.",
@@ -13625,6 +13708,15 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "TOTARO",
+    "domain": "https://www.totaro.co.kr/",
+    "description": "Korean 0→1 development partner for government R&D projects and outsourced builds: custom AI agents, RAG, vision/sLLM, ERP, plus brand identity and web. Plans, builds, and hands over to real operations.",
+    "llmsTxtUrl": "https://www.totaro.co.kr/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.totaro.co.kr&sz=128",
+    "publishedAt": "2026-10-08"
+  },
+  {
     "name": "Totogi",
     "domain": "https://totogi.com/",
     "description": "Totogi gives AI one unified understanding of your entire BSS, OSS and network stack – so it can reason, decide, and act across your telco. Learn more.",
@@ -14057,6 +14149,16 @@
     "category": "data-analytics",
     "favicon": "https://www.google.com/s2/favicons?domain=unstructured.io&sz=128",
     "publishedAt": "2025-02-24"
+  },
+  {
+    "name": "Unterm",
+    "domain": "https://unterm.app",
+    "description": "Pure-Rust GPU terminal & local-first agent runtime for Claude Code, Codex & Agy CLI exposing 165 MCP methods, Git worktree fleets, OS-vault secret-isolated connectors, and LAN/Tailscale mobile approvals (MIT, $0).",
+    "llmsTxtUrl": "https://unterm.app/llms.txt",
+    "llmsFullTxtUrl": "https://unterm.app/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=unterm.app&sz=128",
+    "publishedAt": "2026-12-20"
   },
   {
     "name": "Uploadcare",
@@ -15112,6 +15214,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.bestparents.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "WorthTable",
+    "domain": "https://worthtable.com",
+    "description": "Source-verified bilingual buying guides, structured comparison tables, and a free GEO & AI search readiness checker",
+    "llmsTxtUrl": "https://worthtable.com/llms.txt",
+    "llmsFullTxtUrl": "https://worthtable.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=worthtable.com&sz=128",
+    "publishedAt": "2026-12-25"
   },
   {
     "name": "Wot Design Uni",
