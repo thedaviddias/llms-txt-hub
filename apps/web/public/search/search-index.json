@@ -132,6 +132,17 @@
     "llmsFullUrl": "https://docs.yotown.com/llms-full.txt"
   },
   {
+    "name": "3DRoomDesign.ai",
+    "description": "AI-assisted floor planning, editable 3D room layouts from floor plan images, and interior design visualisation.",
+    "url": "/3droomdesign-ai-llms-txt",
+    "content": "# 3DRoomDesign.ai\n\nAI-assisted floor planning, editable 3D room layouts from floor plan images, and interior design visualisation.",
+    "category": "ai-ml",
+    "slug": "3droomdesign-ai-llms-txt",
+    "website": "https://3droomdesign.ai/",
+    "llmsUrl": "https://3droomdesign.ai/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "400860 Radar x402 API",
     "description": "x402-native paid API tools for AI-agent payment safety, spend firewall, seller checkout repair, market intel, and paid MCP launch readiness.",
     "url": "/400860-radar-x402-api-llms-txt",
@@ -594,6 +605,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Aeneia",
+    "description": "Aeneia is a Warsaw-based studio providing website design, AI usage audits, and market research on Poland and East Asia.",
+    "url": "/aeneia-llms-txt",
+    "content": "# Aeneia\n\nAeneia is a Warsaw-based studio providing website design, AI usage audits, and market research on Poland and East Asia.",
+    "category": "agency-services",
+    "slug": "aeneia-llms-txt",
+    "website": "https://www.aeneia.pl/",
+    "llmsUrl": "https://www.aeneia.pl/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Aethir",
     "description": "aethir.com - Information and resources",
     "url": "/aethir-llms-txt",
@@ -801,6 +823,17 @@
     "website": "https://agentscamp.com",
     "llmsUrl": "https://agentscamp.com/llms.txt",
     "llmsFullUrl": "https://agentscamp.com/llms-full.txt"
+  },
+  {
+    "name": "AgentsReady",
+    "description": "Free check: can ChatGPT, Claude and Perplexity read and use your site? See your score, where an AI agent got stuck, and paste-ready fixes.",
+    "url": "/agentsready-llms-txt",
+    "content": "# AgentsReady\n\nFree check: can ChatGPT, Claude and Perplexity read and use your site? See your score, where an AI agent got stuck, and paste-ready fixes.",
+    "category": "developer-tools",
+    "slug": "agentsready-llms-txt",
+    "website": "https://agentsready.dev",
+    "llmsUrl": "https://agentsready.dev/llms.txt",
+    "llmsFullUrl": "https://agentsready.dev/llms-full.txt"
   },
   {
     "name": "Agentuity",
@@ -4796,6 +4829,17 @@
     "llmsFullUrl": "https://www.calashock.com/llms-full.txt"
   },
   {
+    "name": "Calculator for Grading",
+    "description": "Free grading calculator for teachers and students: percent and letter grade from questions wrong, grading charts, final grade, weighted grade, GPA and SAT, ACT and MCAT score calculators.",
+    "url": "/calculatorforgrading-llms-txt",
+    "content": "# Calculator for Grading\n\nFree grading calculator for teachers and students: percent and letter grade from questions wrong, grading charts, final grade, weighted grade, GPA and SAT, ACT and MCAT score calculators.",
+    "category": "other",
+    "slug": "calculatorforgrading-llms-txt",
+    "website": "https://calculatorforgrading.com/",
+    "llmsUrl": "https://calculatorforgrading.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Caldera",
     "description": "Caldera is a network of lightning fast, high-performance Ethereum rollups, unified by the Metalayer.",
     "url": "/caldera-llms-txt",
@@ -5247,6 +5291,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "CEO Stealth",
+    "description": "A free comedy stealth game in the browser: sneak the leather-jacketed CEO of a fictional chip company and his date past the paparazzi to the limo. No download.",
+    "url": "/ceo-stealth-llms-txt",
+    "content": "# CEO Stealth\n\nA free comedy stealth game that runs in a web browser. You play the elderly CEO of a fictional chip company in a brown leather jacket and walk your date to the limo without being seen by paparazzi, reporters, fans and cameras. Eight short missions, a daily mission, nothing to install. A parody: every person and company in it is fictional.",
+    "category": "other",
+    "slug": "ceo-stealth-llms-txt",
+    "website": "https://ceostealth.com/",
+    "llmsUrl": "https://ceostealth.com/llms.txt",
+    "llmsFullUrl": "https://ceostealth.com/llms-full.txt"
+  },
+  {
     "name": "Cerulea",
     "description": "No-code blockchain platform. Deploy public or private blockchain networks with governance, validators, and APIs, without writing any code.",
     "url": "/cerulea-llms-txt",
@@ -5443,6 +5498,17 @@
     "website": "https://chatling.ai",
     "llmsUrl": "https://docs.chatling.ai/llms.txt",
     "llmsFullUrl": "https://docs.chatling.ai/llms-full.txt"
+  },
+  {
+    "name": "CheckFitment",
+    "description": "Free wheel and tire fitment tools: bolt pattern, lug torque and wheel specs by vehicle, offset, backspacing, spacer, speedometer and gear ratio calculators, each spec sourced.",
+    "url": "/checkfitment-llms-txt",
+    "content": "# CheckFitment\n\nFree wheel and tire fitment tools: bolt pattern, lug torque and wheel specs by vehicle, offset, backspacing, spacer, speedometer and gear ratio calculators, each spec sourced.",
+    "category": "other",
+    "slug": "checkfitment-llms-txt",
+    "website": "https://checkfitment.com/",
+    "llmsUrl": "https://checkfitment.com/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "Checkly",
@@ -6004,6 +6070,17 @@
     "website": "https://cloudlatitude.io/",
     "llmsUrl": "https://cloudlatitude.io/llms.txt",
     "llmsFullUrl": "https://cloudlatitude.io/llms-full.txt"
+  },
+  {
+    "name": "cloudcn",
+    "description": "Copy-paste React components with realistic 3D clouds.",
+    "url": "/cloudcn-llms-txt",
+    "content": "# cloudcn\n\nCopy-paste React components with realistic 3D clouds.",
+    "category": "developer-tools",
+    "slug": "cloudcn-llms-txt",
+    "website": "https://cloudcn.pages.dev",
+    "llmsUrl": "https://cloudcn.pages.dev/llms.txt",
+    "llmsFullUrl": "https://cloudcn.pages.dev/llms-full.txt"
   },
   {
     "name": "CloudFix",
@@ -8280,6 +8357,17 @@
     "slug": "discord-do-llms-txt",
     "website": "https://discord.do/",
     "llmsUrl": "https://discord.do/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Dispola",
+    "description": "Open appointment spots today and this week at salons and clinics across Quebec: hair, nails, massage, physio and more.",
+    "url": "/dispola-llms-txt",
+    "content": "# Dispola\n\nOpen appointment spots today and this week at salons and clinics across Quebec: hair, nails, massage, physio and more.",
+    "category": "other",
+    "slug": "dispola-llms-txt",
+    "website": "https://dispola.ca",
+    "llmsUrl": "https://dispola.ca/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -11044,6 +11132,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "GifLoom",
+    "description": "Browser-based tools for resizing, trimming and compressing animated GIFs. The reference lists supported inputs, frame and pixel limits, and how export decisions are made.",
+    "url": "/gifloom-llms-txt",
+    "content": "# GifLoom\n\nThe short reference lists each GIF tool and its input limits. The full reference explains how frame delays, resizing and palette choices affect an export, including what happens when a compression target cannot be reached.",
+    "category": "content-media",
+    "slug": "gifloom-llms-txt",
+    "website": "https://gifloom.com/",
+    "llmsUrl": "https://gifloom.com/llms.txt",
+    "llmsFullUrl": "https://gifloom.com/llms-full.txt"
+  },
+  {
     "name": "Gift Shopie",
     "description": "Shop now at GiftShopie for personalized Christmas ornaments & Gifts. Discover unique, customized gifts with decorations to make your Christmas special.",
     "url": "/gift-shopie-llms-txt",
@@ -12980,6 +13079,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "ImagineYourBook",
+    "description": "AI book creation website that turns an idea or outline into a complete manuscript draft with an original cover, exported as Word, EPUB and Markdown.",
+    "url": "/imagineyourbook-llms-txt",
+    "content": "# ImagineYourBook\n\nAI book creation website that turns an idea or outline into a complete manuscript draft with an original cover, exported as Word, EPUB and Markdown.",
+    "category": "content-media",
+    "slug": "imagineyourbook-llms-txt",
+    "website": "https://www.imagineyourbook.com",
+    "llmsUrl": "https://www.imagineyourbook.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Imai Kinpaku Co., Ltd.",
     "description": "Kanazawa gold leaf manufacturer",
     "url": "/imai-kinpaku-co-ltd-llms-txt",
@@ -14584,6 +14694,17 @@
     "website": "https://kite.new",
     "llmsUrl": "https://kite.new/llms.txt",
     "llmsFullUrl": "https://kite.new/llms-full.txt"
+  },
+  {
+    "name": "KLM Labs",
+    "description": "KLM Labs makes small iPhone apps for tradespeople, contractors and one-person businesses, with the facts for each app, free invoice templates and printable construction charts.",
+    "url": "/klm-labs-llms-txt",
+    "content": "# KLM Labs\n\nKLM Labs makes small iPhone apps for tradespeople, contractors and one-person businesses, with the facts for each app, free invoice templates and printable construction charts.",
+    "category": "business-operations",
+    "slug": "klm-labs-llms-txt",
+    "website": "https://klmlabs.app",
+    "llmsUrl": "https://klmlabs.app/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "knm",
@@ -19129,6 +19250,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "OpenNavo",
+    "description": "Free, open-source Homebrew GUI for Mac: install and update Homebrew apps in one click, with a directory of Mac apps, release notes, system requirements and uninstall steps.",
+    "url": "/opennavo-llms-txt",
+    "content": "# OpenNavo\n\nOpenNavo is a free, open-source Homebrew GUI for Mac: it installs and updates Homebrew apps on your Mac in one click, and its website is a directory of Mac apps with release notes, system requirements and uninstall steps.",
+    "category": "developer-tools",
+    "slug": "opennavo-llms-txt",
+    "website": "https://opennavo.com",
+    "llmsUrl": "https://opennavo.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "OpenPhone",
     "description": "Modern business phone system and communication platform",
     "url": "/openphone-llms-txt",
@@ -19335,6 +19467,17 @@
     "slug": "otwarteapi-pl-llms-txt",
     "website": "https://otwarteapi.pl",
     "llmsUrl": "https://otwarteapi.pl/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Output Charts",
+    "description": "Dashboards from JSON with a stable public link that a script, cron job or AI agent keeps updating.",
+    "url": "/output-charts-llms-txt",
+    "content": "# Output Charts\n\nDashboards from JSON with a stable public link that a script, cron job or AI agent keeps updating.",
+    "category": "developer-tools",
+    "slug": "output-charts-llms-txt",
+    "website": "https://outputcharts.com",
+    "llmsUrl": "https://outputcharts.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -19654,6 +19797,17 @@
     "slug": "paysafe-developer-home-llms-txt",
     "website": "https://developer.paysafe.com/en/",
     "llmsUrl": "https://developer.paysafe.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "PCBEditor",
+    "description": "AI-native PCB and schematic generator: describe a circuit in plain language and get a checked schematic and a routed PCB, exportable to KiCad and Gerber.",
+    "url": "/pcbeditor-llms-txt",
+    "content": "# PCBEditor\n\nAI-native PCB and schematic generator: describe a circuit in plain language and get a checked schematic and a routed PCB, exportable to KiCad and Gerber.",
+    "category": "ai-ml",
+    "slug": "pcbeditor-llms-txt",
+    "website": "https://pcbeditor.com",
+    "llmsUrl": "https://pcbeditor.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -27368,6 +27522,17 @@
     "llmsFullUrl": "https://docs.verdn.com/llms-full.txt"
   },
   {
+    "name": "Vergabeweiser",
+    "description": "German public tenders and contract awards: search, deadlines, winners, market figures. Open data.",
+    "url": "/vergabeweiser-llms-txt",
+    "content": "# Vergabeweiser\n\nGerman public tenders and contract awards: search, deadlines, winners, market figures. Open data.",
+    "category": "data-analytics",
+    "slug": "vergabeweiser-llms-txt",
+    "website": "https://vergabeweiser.de",
+    "llmsUrl": "https://vergabeweiser.de/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Vertex",
     "description": "Traders choose Vertex for decentralized spot and perpetual cryptocurrency trading with the fastest speeds, lowest fees, and deep liquidity. Trade spot and perp crypto markets across multiple blockchains including Arbitrum, Base, and Sei.",
     "url": "/vertex-llms-txt",
@@ -27740,6 +27905,17 @@
     "website": "https://voltagent.dev/",
     "llmsUrl": "https://voltagent.dev/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "VoltPlan",
+    "description": "Free 12V wiring diagram planner for campers, vans and boats. Sizes cables and fuses, with calculators for wire gauge, battery bank, solar and inverter.",
+    "url": "/voltplan-llms-txt",
+    "content": "# VoltPlan\n\nFree 12V wiring diagram planner for campers, vans and boats. Sizes cables and fuses, with calculators for wire gauge, battery bank, solar and inverter.",
+    "category": "other",
+    "slug": "voltplan-llms-txt",
+    "website": "https://voltplan.app",
+    "llmsUrl": "https://voltplan.app/llms.txt",
+    "llmsFullUrl": "https://voltplan.app/llms-full.txt"
   },
   {
     "name": "VOOI",

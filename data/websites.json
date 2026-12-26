@@ -64,6 +64,15 @@
     "publishedAt": "2026-03-31"
   },
   {
+    "name": "3DRoomDesign.ai",
+    "domain": "https://3droomdesign.ai/",
+    "description": "AI-assisted floor planning, editable 3D room layouts from floor plan images, and interior design visualisation.",
+    "llmsTxtUrl": "https://3droomdesign.ai/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=3droomdesign.ai&sz=128",
+    "publishedAt": "2026-11-20"
+  },
+  {
     "name": "400860 Radar x402 API",
     "domain": "https://api.400860.xyz/",
     "description": "x402-native paid API tools for AI-agent payment safety, spend firewall, seller checkout repair, market intel, and paid MCP launch readiness.",
@@ -326,6 +335,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=agentscamp.com&sz=128",
     "publishedAt": "2026-06-16"
+  },
+  {
+    "name": "AgentsReady",
+    "domain": "https://agentsready.dev",
+    "description": "Free check: can ChatGPT, Claude and Perplexity read and use your site? See your score, where an AI agent got stuck, and paste-ready fixes.",
+    "llmsTxtUrl": "https://agentsready.dev/llms.txt",
+    "llmsFullTxtUrl": "https://agentsready.dev/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=agentsready.dev&sz=128",
+    "publishedAt": "2026-11-15"
   },
   {
     "name": "Agentuity",
@@ -2899,6 +2918,16 @@
     "category": "infrastructure-cloud",
     "favicon": "https://www.google.com/s2/favicons?domain=www.cloudstudioiot.com&sz=128",
     "publishedAt": "2026-02-19"
+  },
+  {
+    "name": "cloudcn",
+    "domain": "https://cloudcn.pages.dev",
+    "description": "Copy-paste React components with realistic 3D clouds.",
+    "llmsTxtUrl": "https://cloudcn.pages.dev/llms.txt",
+    "llmsFullTxtUrl": "https://cloudcn.pages.dev/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=cloudcn.pages.dev&sz=128",
+    "publishedAt": "2026-11-19"
   },
   {
     "name": "CloudFix",
@@ -9188,6 +9217,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "OpenNavo",
+    "domain": "https://opennavo.com",
+    "description": "Free, open-source Homebrew GUI for Mac: install and update Homebrew apps in one click, with a directory of Mac apps, release notes, system requirements and uninstall steps.",
+    "llmsTxtUrl": "https://opennavo.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=opennavo.com&sz=128",
+    "publishedAt": "2026-11-03"
+  },
+  {
     "name": "OpenPipe",
     "domain": "https://openpipe.ai",
     "description": "AI model fine-tuning and optimization platform",
@@ -9321,6 +9359,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=otwarteapi.pl&sz=128",
     "publishedAt": "2026-07-19"
+  },
+  {
+    "name": "Output Charts",
+    "domain": "https://outputcharts.com",
+    "description": "Dashboards from JSON with a stable public link that a script, cron job or AI agent keeps updating.",
+    "llmsTxtUrl": "https://outputcharts.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=outputcharts.com&sz=128",
+    "publishedAt": "2026-11-18"
   },
   {
     "name": "outwrite.ai",
@@ -9471,6 +9518,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=developer.paysafe.com/en&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "PCBEditor",
+    "domain": "https://pcbeditor.com",
+    "description": "AI-native PCB and schematic generator: describe a circuit in plain language and get a checked schematic and a routed PCB, exportable to KiCad and Gerber.",
+    "llmsTxtUrl": "https://pcbeditor.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=pcbeditor.com&sz=128",
+    "publishedAt": "2026-11-15"
   },
   {
     "name": "Peakly Resilienzify",
@@ -13318,6 +13374,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=verdn.com&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "Vergabeweiser",
+    "domain": "https://vergabeweiser.de",
+    "description": "German public tenders and contract awards: search, deadlines, winners, market figures. Open data.",
+    "llmsTxtUrl": "https://vergabeweiser.de/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=vergabeweiser.de&sz=128",
+    "publishedAt": "2026-10-30"
   },
   {
     "name": "Very Important Computing Company",
