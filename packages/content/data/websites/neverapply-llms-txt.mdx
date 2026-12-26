@@ -1,0 +1,26 @@
+---
+name: 'NeverApply'
+description: 'NeverApply is an AI job-search agent that matches jobs, tailors resumes and applies to jobs. On the web, Ask mode waits for approval of each job, while Send mode can dispatch eligible jobs automatically. Through the hosted MCP connector, each application needs approval of that job.'
+website: 'https://neverapply.co'
+llmsUrl: 'https://neverapply.co/llms.txt'
+category: 'ai-ml'
+publishedAt: '2026-10-20'
+---
+
+# NeverApply
+
+NeverApply is an AI job-search agent. It matches job seekers to roles, tailors resumes, answers screening questions, prepares candidates for interviews, and tracks applications.
+
+Web and apps: in Ask mode, each job waits for the member's approval before anything is sent. In Send mode, Otto can dispatch eligible jobs automatically, above the member's match bar. Source: https://neverapply.co/how-it-works and https://neverapply.co/features/auto-apply.
+
+MCP connector: the hosted server at https://neverapply.co/mcp lets guests search jobs without signing in. Signed-in applications need the member's approval of each job. A standing send grant for one connected assistant still requires approval of each job. Without that grant, a selected job stays held until the member separately approves it. Source: https://neverapply.co/features/mcp and https://neverapply.co/privacy.
+
+## Key Focus Areas
+
+- Hosted MCP server at https://neverapply.co/mcp (Streamable HTTP, OAuth 2.1 with PKCE)
+- MCP setup documentation for Claude, Cursor, Cline and other clients
+- Job matching, resume tailoring and application tracking
+
+## About llms.txt Implementation
+
+NeverApply provides an `llms.txt` file with AI-readable information about its product, MCP server and documentation.
