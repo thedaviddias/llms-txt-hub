@@ -1,15 +1,16 @@
 ---
 name: 'localmodel.run'
-description: 'Free API and site that tells you whether a device can run a given local AI model, and how much memory it needs, across 153 models and 40 devices.'
+description: 'Free API and site that tells you whether a device can run a given local AI model, and how much memory it needs.'
 website: 'https://localmodel.run'
 llmsUrl: 'https://localmodel.run/llms.txt'
+llmsFullUrl: 'https://localmodel.run/llms-full.txt'
 category: 'developer-tools'
 publishedAt: '2026-07-10'
 ---
 
 # localmodel.run
 
-localmodel.run is a free, no-auth reference for local AI model hardware fit. It covers 153 models (text, image, video, audio) across 40 devices, with every memory figure sourced against vendor specs, Ollama, and HuggingFace GGUF repos.
+localmodel.run is a free, no-auth reference for local AI model hardware fit. It covers text, image, video and audio models on Macs, PCs and phones, with every memory figure sourced against vendor specs, Ollama, and HuggingFace GGUF repos.
 
 ## Key Focus Areas
 
@@ -19,4 +20,4 @@ localmodel.run is a free, no-auth reference for local AI model hardware fit. It 
 
 ## About llms.txt Implementation
 
-localmodel.run publishes llms.txt listing all 153 models with sizes and context lengths, so agents can answer "can I run X locally" without scraping the site.
+localmodel.run publishes llms.txt listing every tracked model with sizes and context lengths, so agents can answer "can I run X locally" without scraping the site. llms-full.txt carries the full text-model dataset.
