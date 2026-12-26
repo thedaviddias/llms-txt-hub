@@ -4,6 +4,7 @@ import { fetchLlmsTxt } from '../lib/fetcher.js'
 import { addEntry, readLockfile } from '../lib/lockfile.js'
 import * as logger from '../lib/logger.js'
 import { getEntry as getRegistryEntry, loadRegistry } from '../lib/registry.js'
+import { findInstalledEntries, resolveRenamedEntry } from '../lib/renamed-slugs.js'
 import { installToAgents } from '../lib/storage.js'
 import { track } from '../lib/telemetry.js'
 
@@ -30,9 +31,7 @@ export async function update(name: string | undefined, options: UpdateOptions): 
   spin.stop()
 
   // Filter to specific entry if name provided
-  const entries = name
-    ? allEntries.filter(e => e.slug === name || e.name.toLowerCase() === name.toLowerCase())
-    : allEntries
+  const entries = name ? findInstalledEntries({ entries: allEntries, name }) : allEntries
 
   if (entries.length === 0) {
     logger.error(`"${name}" not found in installed files`)
@@ -44,7 +43,12 @@ export async function update(name: string | undefined, options: UpdateOptions): 
   let failed = 0
   const updatedSlugs: string[] = []
 
-  for (const entry of entries) {
+  for (const installed of entries) {
+    // An install saved under a renamed listing's old slug keeps its slug and files,
+    // and follows the renamed registry entry and its current URL
+    const renamed = resolveRenamedEntry({ entry: installed, getRegistryEntry })
+    const entry = renamed?.entry ?? installed
+
     const spin2 = logger.spinner(`Checking ${entry.name}...`)
     spin2.start()
 
@@ -58,7 +62,7 @@ export async function update(name: string | undefined, options: UpdateOptions): 
         continue
       }
 
-      const registryEntry = getRegistryEntry(entry.slug)
+      const registryEntry = renamed?.registryEntry ?? getRegistryEntry(entry.slug)
       if (registryEntry) {
         const { checksum, size } = installToAgents({
           projectDir,
