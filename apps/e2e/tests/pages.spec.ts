@@ -95,6 +95,13 @@ test.describe('Main Pages', () => {
     await expect(page).toHaveURL(/\/$/)
     await expect(page.getByRole('heading', { level: 1, name: /^llms\.txt hub$/i })).toBeVisible()
   })
+
+  test('old LambdaTest listing URL redirects to the TestMu AI listing', async ({ page }) => {
+    await page.goto('/websites/lambdatest-llms-txt')
+
+    await expect(page).toHaveURL(/\/websites\/testmu-ai-llms-txt$/)
+    await expect(page.getByRole('heading', { level: 1, name: /TestMu AI/ })).toBeVisible()
+  })
 })
 
 test.describe('Category Pages', () => {
