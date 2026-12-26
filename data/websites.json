@@ -4221,6 +4221,15 @@
     "publishedAt": "2025-03-04"
   },
   {
+    "name": "DROP",
+    "domain": "https://drop.space",
+    "description": "DROP provides browser-based file transfer, guest file requests, and a documented MCP service for agent-assisted file handoffs.",
+    "llmsTxtUrl": "https://drop.space/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=drop.space&sz=128",
+    "publishedAt": "2026-11-28"
+  },
+  {
     "name": "Dub",
     "domain": "https://dub.co",
     "description": "Link management and URL shortening platform",
@@ -10582,6 +10591,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "RoboDebut",
+    "domain": "https://robodebut.com/",
+    "description": "Directory of websites and startups where coding agents submit listings for manual review",
+    "llmsTxtUrl": "https://robodebut.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=robodebut.com&sz=128",
+    "publishedAt": "2026-11-22"
+  },
+  {
     "name": "Roc",
     "domain": "https://roc-lang.org",
     "description": "Fast and safe programming language",
@@ -10685,6 +10703,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=ruletaa.net&sz=128",
     "publishedAt": "2025-05-11"
+  },
+  {
+    "name": "Runheed",
+    "domain": "https://runheed.com",
+    "description": "Error tracking your coding agent can read: production errors with stack traces and breadcrumbs over MCP, so the agent can fix the bug and mark it resolved.",
+    "llmsTxtUrl": "https://runheed.com/llms.txt",
+    "llmsFullTxtUrl": "https://runheed.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=runheed.com&sz=128",
+    "publishedAt": "2026-11-24"
   },
   {
     "name": "RushDB",
@@ -12481,6 +12509,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Touchline Wire",
+    "domain": "https://touchlinewire.com",
+    "description": "Open-access Premier League football tactical intelligence platform with AI predicted starting lineups, injury wire, referee stats, OpenAPI 3.0 and MCP server.",
+    "llmsTxtUrl": "https://touchlinewire.com/llms.txt",
+    "llmsFullTxtUrl": "https://touchlinewire.com/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=touchlinewire.com&sz=128",
+    "publishedAt": "2026-10-31"
+  },
+  {
     "name": "TracePass",
     "domain": "https://www.tracepass.eu",
     "description": "AI generates EU Digital Product Passports across 12 categories with GS1 QR codes. Built for ESPR + Battery Reg 2023/1542 (mandatory Feb 2027).",
@@ -12686,6 +12724,16 @@
     "category": "data-analytics",
     "favicon": "https://www.google.com/s2/favicons?domain=turso.tech&sz=128",
     "publishedAt": "2025-02-24"
+  },
+  {
+    "name": "TweetAPI",
+    "domain": "https://tweetapi.com",
+    "description": "Third-party Twitter data API for tweets, profiles, followers, lists, communities and Spaces, with a hosted MCP server.",
+    "llmsTxtUrl": "https://tweetapi.com/llms.txt",
+    "llmsFullTxtUrl": "https://tweetapi.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=tweetapi.com&sz=128",
+    "publishedAt": "2026-10-25"
   },
   {
     "name": "TwicPics by Frontify",

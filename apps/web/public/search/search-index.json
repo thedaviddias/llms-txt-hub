@@ -5808,6 +5808,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "ClearToFly",
+    "description": "Free high-resolution weather for VFR pilots in Central Europe from DWD ICON-D2 model data, with a public MCP server for AI agents",
+    "url": "/clear-to-fly-llms-txt",
+    "content": "",
+    "category": "other",
+    "slug": "clear-to-fly-llms-txt",
+    "website": "https://clear-to-fly.com",
+    "llmsUrl": "https://clear-to-fly.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Clearview Doors & Windows",
     "description": "Clearview Doors and Windows install the best timber & aluminium doors and windows for leading property developers across south west London",
     "url": "/clearview-doors-and-windows-llms-txt",
@@ -6311,6 +6322,17 @@
     "slug": "comiquest-llms-txt",
     "website": "https://www.comiquest.com/",
     "llmsUrl": "https://www.comiquest.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Command Mail",
+    "description": "One inbox for all your addresses: your AI agent reads, sorts, drafts and sends with your permission.",
+    "url": "/command-mail-llms-txt",
+    "content": "# Command Mail\n\nOne inbox for all your addresses: your AI agent reads, sorts, drafts and sends with your permission\\.",
+    "category": "automation-workflow",
+    "slug": "command-mail-llms-txt",
+    "website": "https://commandmail.app/en",
+    "llmsUrl": "https://commandmail.app/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -7502,6 +7524,17 @@
     "llmsFullUrl": "https://www.datastax.com/llms-full.txt"
   },
   {
+    "name": "datawebot",
+    "description": "Product search and seller prices across online shops worldwide, plus Amazon and Shopify extraction, for AI agents through a remote MCP server.",
+    "url": "/datawebot-llms-txt",
+    "content": "# datawebot\n\nProduct search and seller prices across online shops worldwide, plus Amazon and Shopify extraction, for AI agents through a remote MCP server\\.",
+    "category": "ecommerce-retail",
+    "slug": "datawebot-llms-txt",
+    "website": "https://www.datawebot.com",
+    "llmsUrl": "https://www.datawebot.com/llms.txt",
+    "llmsFullUrl": "https://www.datawebot.com/llms-full.txt"
+  },
+  {
     "name": "Dawap",
     "description": "Dawap conçoit des plateformes scalables : intégration API (ERP/PIM/CRM), marketplaces, développement sur mesure et SEO technique. Fiabilité des flux, supervision et performance.",
     "url": "/dawap-llms-txt",
@@ -8457,6 +8490,17 @@
     "website": "https://orm.drizzle.team",
     "llmsUrl": "https://orm.drizzle.team/llms.txt",
     "llmsFullUrl": "https://orm.drizzle.team/llms-full.txt"
+  },
+  {
+    "name": "DROP",
+    "description": "DROP provides browser-based file transfer, guest file requests, and a documented MCP service for agent-assisted file handoffs.",
+    "url": "/drop-llms-txt",
+    "content": "",
+    "category": "developer-tools",
+    "slug": "drop-llms-txt",
+    "website": "https://drop.space",
+    "llmsUrl": "https://drop.space/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "Dub",
@@ -12229,6 +12273,17 @@
     "slug": "hse-contractors-llms-txt",
     "website": "https://www.hsecontractors.com/",
     "llmsUrl": "https://www.hsecontractors.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Huaqiangbei Map",
+    "description": "English guide to Shenzhen's Huaqiangbei electronics markets",
+    "url": "/huaqiangbei-map-llms-txt",
+    "content": "# Huaqiangbei Map\n\nEnglish guide to Shenzhen's Huaqiangbei electronics markets",
+    "category": "international",
+    "slug": "huaqiangbei-map-llms-txt",
+    "website": "https://huaqiangbeimap.com",
+    "llmsUrl": "https://huaqiangbeimap.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -16410,6 +16465,17 @@
     "website": "https://marketingwithbella.com/",
     "llmsUrl": "https://marketingwithbella.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "Marko Denic",
+    "description": "Front-end developer blog with practical CSS, HTML and JavaScript articles, copy-paste snippets and free browser-based CSS tools.",
+    "url": "/marko-denic-llms-txt",
+    "content": "# Marko Denic\n\nFront\\-end developer blog with practical CSS, HTML and JavaScript articles, copy\\-paste snippets and free browser\\-based CSS tools\\.\n\n## About llms.txt Implementation\n\nThe llms.txt file indexes articles, tools and snippets, and llms-full.txt lists every page. Every article is also served as clean Markdown, either by appending `.md` to its URL or by requesting it with an `Accept: text/markdown` header.",
+    "category": "personal",
+    "slug": "marko-denic-llms-txt",
+    "website": "https://markodenic.com/",
+    "llmsUrl": "https://markodenic.com/llms.txt",
+    "llmsFullUrl": "https://markodenic.com/llms-full.txt"
   },
   {
     "name": "Martijn van der Does",
@@ -21791,6 +21857,17 @@
     "llmsFullUrl": "https://robertwoeger.com/llms-full.txt"
   },
   {
+    "name": "RoboDebut",
+    "description": "Directory of websites and startups where coding agents submit listings for manual review",
+    "url": "/robodebut-llms-txt",
+    "content": "# RoboDebut\n\nDirectory of websites and startups where coding agents submit listings for manual review",
+    "category": "developer-tools",
+    "slug": "robodebut-llms-txt",
+    "website": "https://robodebut.com/",
+    "llmsUrl": "https://robodebut.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Roc",
     "description": "Fast and safe programming language",
     "url": "/roc-llms-txt",
@@ -21943,6 +22020,17 @@
     "website": "https://ruletaa.net/",
     "llmsUrl": "https://ruletaa.net/llms.txt",
     "llmsFullUrl": "https://ruletaa.net/llms-full.txt"
+  },
+  {
+    "name": "Runheed",
+    "description": "Error tracking your coding agent can read: production errors with stack traces and breadcrumbs over MCP, so the agent can fix the bug and mark it resolved.",
+    "url": "/runheed-llms-txt",
+    "content": "# Runheed\n\nError tracking your coding agent can read: production errors with stack traces and breadcrumbs over MCP, so the agent can fix the bug and mark it resolved.",
+    "category": "developer-tools",
+    "slug": "runheed-llms-txt",
+    "website": "https://runheed.com",
+    "llmsUrl": "https://runheed.com/llms.txt",
+    "llmsFullUrl": "https://runheed.com/llms-full.txt"
   },
   {
     "name": "Runroom",
@@ -22427,6 +22515,17 @@
     "website": "https://scrapingproxies.best",
     "llmsUrl": "https://scrapingproxies.best/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "screenRIG",
+    "description": "Digital signage and kiosk infrastructure for AI agents to publish content to screens and verify playback.",
+    "url": "/screenrig-llms-txt",
+    "content": "",
+    "category": "automation-workflow",
+    "slug": "screenrig-llms-txt",
+    "website": "https://screenrig.ai/",
+    "llmsUrl": "https://screenrig.ai/llms.txt",
+    "llmsFullUrl": "https://screenrig.ai/llms-full.txt"
   },
   {
     "name": "ScreenshotOne",
@@ -25443,6 +25542,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "ToBeFound",
+    "description": "AI SEO and GEO agency that measures what ChatGPT, Gemini, Perplexity and Claude say about a business",
+    "url": "/tobefound-llms-txt",
+    "content": "# ToBeFound\n\nAI SEO and GEO agency that measures what ChatGPT, Gemini, Perplexity and Claude say about a business",
+    "category": "agency-services",
+    "slug": "tobefound-llms-txt",
+    "website": "https://tobefound.xyz",
+    "llmsUrl": "https://tobefound.xyz/llms.txt",
+    "llmsFullUrl": "https://tobefound.xyz/llms-full.txt"
+  },
+  {
     "name": "Today's Crossword",
     "description": "Solve today's free crossword puzzle at Crossword Daily. New themed puzzles every day with interactive solving tools, progress saving, and a full archive.",
     "url": "/today-s-crossword-llms-txt",
@@ -25595,6 +25705,17 @@
     "website": "https://totogi.com/",
     "llmsUrl": "https://totogi.com/llms.txt",
     "llmsFullUrl": "https://totogi.com/llms-full.txt"
+  },
+  {
+    "name": "Touchline Wire",
+    "description": "Open-access Premier League football tactical intelligence platform with AI predicted starting lineups, injury wire, referee stats, OpenAPI 3.0 and MCP server.",
+    "url": "/touchline-wire-llms-txt",
+    "content": "# Touchline Wire\n\nOpen\\-access Premier League football tactical intelligence platform with AI predicted starting lineups, injury wire, referee stats, OpenAPI 3\\.0 and MCP server\\.",
+    "category": "data-analytics",
+    "slug": "touchline-wire-llms-txt",
+    "website": "https://touchlinewire.com",
+    "llmsUrl": "https://touchlinewire.com/llms.txt",
+    "llmsFullUrl": "https://touchlinewire.com/llms-full.txt"
   },
   {
     "name": "TracePass",
@@ -26101,6 +26222,17 @@
     "website": "https://www.tuttosullegalline.it",
     "llmsUrl": "https://www.tuttosullegalline.it/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "TweetAPI",
+    "description": "Third-party Twitter data API for tweets, profiles, followers, lists, communities and Spaces, with a hosted MCP server.",
+    "url": "/tweetapi-llms-txt",
+    "content": "# TweetAPI\n\nThird\\-party Twitter data API for tweets, profiles, followers, lists, communities and Spaces, with a hosted MCP server\\.\n\nTweetAPI's llms.txt covers what the Twitter data API returns, how pricing and billing work, and where to find the OpenAPI spec, the Python and Node.js SDKs, and the hosted MCP server. The llms-full.txt file is the complete endpoint reference, with the required fields, an example request and the cost of every call.",
+    "category": "developer-tools",
+    "slug": "tweetapi-llms-txt",
+    "website": "https://tweetapi.com",
+    "llmsUrl": "https://tweetapi.com/llms.txt",
+    "llmsFullUrl": "https://tweetapi.com/llms-full.txt"
   },
   {
     "name": "TwicPics by Frontify",
