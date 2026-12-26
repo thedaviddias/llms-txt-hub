@@ -1,0 +1,30 @@
+---
+name: 'Secably'
+description: 'External attack surface monitoring with 10 free online security tools: subdomains, open ports, SSL certificates, known CVEs and A to F grades, from $0.'
+website: 'https://secably.com/'
+llmsUrl: 'https://secably.com/llms.txt'
+llmsFullUrl: 'https://secably.com/llms-full.txt'
+category: 'security-identity'
+publishedAt: '2026-12-10'
+---
+
+# Secably
+
+External attack surface monitoring with 10 free online security tools: subdomains, open ports, SSL certificates, known CVEs and A to F grades, from $0.
+
+## What Secably is
+
+Secably monitors the external attack surface of verified domains on a schedule: it finds subdomains, open ports on the main IP and on the origin server behind a CDN, checks the SSL certificate of the root domain and known vulnerabilities, grades each domain from A to F and sends email alerts and webhooks when something changes. Pricing is per root domain: Free ($0, 1 domain), Pro ($29/mo), Business ($99/mo), Agency ($249/mo, white-label reports), and a one-time audit with a PDF report for $15.
+
+## Free tools
+
+Website vulnerability scanner, port scanner, subdomain finder, SSL/TLS checker, DNS lookup with SPF, DMARC and DNSSEC, HTTP security headers checker, tech stack detector, CMS scanner, reverse IP lookup and Safe Browsing check. All work without signing up.
+
+## Developer access
+
+- **REST API**: scoped API keys in the `X-API-Key` header; manage targets, trigger scans, read assets, findings and alerts. Docs: `https://secably.com/docs/api/`, OpenAPI: `https://secably.com/openapi.yaml`
+- **CLI**: `pip install secably` (MIT, `https://github.com/Secably/secably-cli`), also as `ghcr.io/secably/secably-cli`
+
+## About the llms.txt
+
+Secably publishes `https://secably.com/llms.txt` with plans and prices, what the service does not do, the list of free tools and comparison pages.
