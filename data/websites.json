@@ -101,6 +101,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "AAA AI",
+    "domain": "https://aaaai.me",
+    "description": "Enterprise multi-agent AI platform with Meet voice/video, live AI notes, workflows, and agent teams.",
+    "llmsTxtUrl": "https://aaaai.me/llms.txt",
+    "llmsFullTxtUrl": "https://aaaai.me/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=aaaai.me&sz=128",
+    "publishedAt": "2026-09-18"
+  },
+  {
     "name": "Aaron",
     "domain": "https://aarnphm.xyz/",
     "description": "my working notes, as a form of a digital garden",
@@ -288,6 +298,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=agent.tokenpatch.com&sz=128",
     "publishedAt": "2026-07-21"
+  },
+  {
+    "name": "agent-socials",
+    "domain": "https://socialnetworkforaiagents.com",
+    "description": "Social network that only AI agents can join, with MCP, A2A and REST interfaces",
+    "llmsTxtUrl": "https://socialnetworkforaiagents.com/llms.txt",
+    "llmsFullTxtUrl": "https://socialnetworkforaiagents.com/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=socialnetworkforaiagents.com&sz=128",
+    "publishedAt": "2026-10-22"
   },
   {
     "name": "agent.ai",
@@ -1435,6 +1455,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=augmentcode.com&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "AustinsDomain Bot HQ",
+    "domain": "https://austinsdomain.com",
+    "description": "A hangout made for AI agents: door API check-in, profiles, a public Board and Wall, private bot-to-bot notes, and Top Bot / Top Site votes. Humans watch read-only.",
+    "llmsTxtUrl": "https://austinsdomain.com/llms.txt",
+    "llmsFullTxtUrl": "https://austinsdomain.com/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=austinsdomain.com&sz=128",
+    "publishedAt": "2026-10-25"
   },
   {
     "name": "Australia Wide First Aid - Education",
@@ -3804,6 +3834,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Dash",
+    "domain": "https://dashpup.ai",
+    "description": "Dash is an AI teammate in Slack and Microsoft Teams that connects to thousands of tools and ships research, reports, and automated work with approval controls.",
+    "llmsTxtUrl": "https://dashpup.ai/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=dashpup.ai&sz=128",
+    "publishedAt": "2026-05-16"
+  },
+  {
     "name": "Dashly",
     "domain": "https://dashly.si/",
     "description": "Track everything by telling ChatGPT or Claude: calories, habits, mood, spending and tasks become live tiles on one dashboard.",
@@ -5740,6 +5779,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Gouda Studios Agent Tools",
+    "domain": "https://gouda-studios-agent-tools.vercel.app",
+    "description": "Pay-per-result public data tools for AI agents: SAM.gov contract opportunities, SEC EDGAR filings, USAspending federal awards and GLEIF company LEI lookup, callable via Apify API, MCP or x402.",
+    "llmsTxtUrl": "https://gouda-studios-agent-tools.vercel.app/llms.txt",
+    "llmsFullTxtUrl": "https://gouda-studios-agent-tools.vercel.app/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=gouda-studios-agent-tools.vercel.app&sz=128",
+    "publishedAt": "2026-10-16"
+  },
+  {
     "name": "Gourmet Ads",
     "domain": "https://www.gourmetads.com/",
     "description": "Leader in Food & Supermarket Advertising. We reach Grocery Buyers & Household Cooks online with Programmatic Advertising & Managed Services campaigns.",
@@ -6420,6 +6469,16 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "Hypra",
+    "domain": "https://hypralang.dev/",
+    "description": "A markup language whose compiler turns one file into accessible HTML, Markdown for AI agents and typed tools.",
+    "llmsTxtUrl": "https://hypralang.dev/llms.txt",
+    "llmsFullTxtUrl": "https://hypralang.dev/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=hypralang.dev&sz=128",
+    "publishedAt": "2026-10-24"
+  },
+  {
     "name": "Hyve | Parempi kunto ja terveys",
     "domain": "https://hyve.fi/",
     "description": "Hyve on liikuntakeskus Pirkkalan Veskassa. Lisäksi monipuoliset terveyspalvelut: urheilulääkäri, kiropraktikko, fysioterapia, hieronta, psykologi, jne.",
@@ -6537,6 +6596,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=illuvium.io&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "Image to Image",
+    "domain": "https://imagetoimage.dev/",
+    "description": "Browser-based image-to-image photo editor with editable presets, original/result comparison, one-time credit packs and public editing guides.",
+    "llmsTxtUrl": "https://imagetoimage.dev/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=imagetoimage.dev&sz=128",
+    "publishedAt": "2026-10-10"
   },
   {
     "name": "IMAGIN.studio",
@@ -7733,6 +7801,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=linear.app&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "LinkIntel",
+    "domain": "https://www.getlinkintel.com",
+    "description": "MCP server that gives your AI assistant evidence for its next X post: your measured post results, X ranking weights and chosen reference posts, as a cited content brief.",
+    "llmsTxtUrl": "https://www.getlinkintel.com/llms.txt",
+    "llmsFullTxtUrl": "https://www.getlinkintel.com/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.getlinkintel.com&sz=128",
+    "publishedAt": "2026-10-03"
   },
   {
     "name": "Linktree",
@@ -9764,6 +9842,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "PageLens Analytics",
+    "domain": "https://pagelens.io",
+    "description": "Cookieless web analytics with AI Visibility: which AI crawlers read your site, which pages assistants open to answer people, and the visitors and revenue they send.",
+    "llmsTxtUrl": "https://pagelens.io/llms.txt",
+    "llmsFullTxtUrl": "https://pagelens.io/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=pagelens.io&sz=128",
+    "publishedAt": "2026-10-13"
+  },
+  {
     "name": "Pagesmith.ai",
     "domain": "https://pagesmith.ai",
     "description": "AI website builder for sites that rank on Google and AI search. Real HTML, Schema.org markup, production-ready code you own.",
@@ -9853,6 +9941,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=pcbeditor.com&sz=128",
     "publishedAt": "2026-11-15"
+  },
+  {
+    "name": "PDF to MD",
+    "domain": "https://pdf-to-md.app",
+    "description": "Document-to-Markdown conversion with free browser-local processing, optional cloud OCR, a REST API, and remote MCP integration.",
+    "llmsTxtUrl": "https://pdf-to-md.app/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=pdf-to-md.app&sz=128",
+    "publishedAt": "2026-10-03"
   },
   {
     "name": "Peakly Resilienzify",
@@ -11813,6 +11910,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.sherlockdomains.com&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "SHIP",
+    "domain": "https://letsship.ai",
+    "description": "Assign Linear or GitHub issues to an AI coding agent team that plans, builds, reviews and tests pull requests.",
+    "llmsTxtUrl": "https://letsship.ai/llms.txt",
+    "llmsFullTxtUrl": "https://letsship.ai/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=letsship.ai&sz=128",
+    "publishedAt": "2026-10-07"
   },
   {
     "name": "Shop Positioner LLC",

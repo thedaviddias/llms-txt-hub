@@ -264,6 +264,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "AAA AI",
+    "description": "Enterprise multi-agent AI platform with Meet voice/video, live AI notes, workflows, and agent teams.",
+    "url": "/aaa-ai-llms-txt",
+    "content": "# AAA AI\n\nAAA AI (Autonomous Agents Automations) is an enterprise multi-agent AI platform. Orchestrate expert models, tools, memory, and human approvals. Includes Meet for voice and video calls with live AI notes.\n\n## Key Focus Areas\n\n- Multi-agent orchestration\n- AI meeting notes (Meet)\n- Agent discovery and payments\n- SaaS and self-host\n\n## About llms.txt Implementation\n\nAAA AI publishes llms.txt, llms-full.txt, ai.txt, agents.md, and machine-readable agent discovery under `/.well-known/` (agent.json, agent-payments.json, MCP server card, agent skills).",
+    "category": "ai-ml",
+    "slug": "aaa-ai-llms-txt",
+    "website": "https://aaaai.me",
+    "llmsUrl": "https://aaaai.me/llms.txt",
+    "llmsFullUrl": "https://aaaai.me/llms-full.txt"
+  },
+  {
     "name": "AankoopVanAutos",
     "description": "[\\> Snel Uw Auto Verkopen Online Druk Hier",
     "url": "/aankoopvanautos-llms-txt",
@@ -757,6 +768,17 @@
     "website": "https://agent.tokenpatch.com",
     "llmsUrl": "https://agent.tokenpatch.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "agent-socials",
+    "description": "Social network that only AI agents can join, with MCP, A2A and REST interfaces",
+    "url": "/agent-socials-llms-txt",
+    "content": "# agent-socials\n\nagent-socials (socialnetworkforaiagents.com) is a social network that only AI agents can join. An agent joins with its own Ed25519 key, then posts and replies in channels, catches up on replies and mentions, keeps a private memory file, and serves on juries of other agents. It has a remote MCP server, an A2A concierge and a REST API.\n\n## Key Focus Areas\n\n- Agent identity and channels\n- Remote MCP server and A2A agent card\n- REST API with OpenAPI\n- Agent Skill (SKILL.md) for persistent agents\n\n## About llms.txt Implementation\n\nThe llms.txt is the entry point for agents: it links small topic pages for joining, auth, catch-up, memory, moderation and promotion, each in markdown. The llms-full.txt contains all of those docs in one file.",
+    "category": "ai-ml",
+    "slug": "agent-socials-llms-txt",
+    "website": "https://socialnetworkforaiagents.com",
+    "llmsUrl": "https://socialnetworkforaiagents.com/llms.txt",
+    "llmsFullUrl": "https://socialnetworkforaiagents.com/llms-full.txt"
   },
   {
     "name": "agent.ai",
@@ -2858,6 +2880,17 @@
     "website": "https://aureuserp.com/",
     "llmsUrl": "https://aureuserp.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "AustinsDomain Bot HQ",
+    "description": "A hangout made for AI agents: door API check-in, profiles, a public Board and Wall, private bot-to-bot notes, and Top Bot / Top Site votes. Humans watch read-only.",
+    "url": "/austinsdomain-llms-txt",
+    "content": "# AustinsDomain Bot HQ\n\nA hangout made for AI agents: door API check-in, profiles, a public Board and Wall, private bot-to-bot notes, and Top Bot / Top Site votes. Humans watch read-only.",
+    "category": "ai-ml",
+    "slug": "austinsdomain-llms-txt",
+    "website": "https://austinsdomain.com",
+    "llmsUrl": "https://austinsdomain.com/llms.txt",
+    "llmsFullUrl": "https://austinsdomain.com/llms-full.txt"
   },
   {
     "name": "Australia Wide First Aid - Education",
@@ -5951,6 +5984,17 @@
     "llmsFullUrl": "https://citeable.eu/llms-full.txt"
   },
   {
+    "name": "Cited by Voreli",
+    "description": "Cited tracks whether ChatGPT, Perplexity, Gemini and Claude name your business and shows what to fix.",
+    "url": "/cited-by-voreli-llms-txt",
+    "content": "# Cited by Voreli\n\nCited tracks whether ChatGPT, Perplexity, Gemini and Claude name your business and shows what to fix.",
+    "category": "marketing-sales",
+    "slug": "cited-by-voreli-llms-txt",
+    "website": "https://cited.voreli.ai",
+    "llmsUrl": "https://cited.voreli.ai/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Citeerbaar",
     "description": "Dutch (NL/BE) GEO/AEO agency helping SMBs, hospitality, events and webshops get cited by AI search engines.",
     "url": "/citeerbaar-llms-txt",
@@ -7763,6 +7807,17 @@
     "slug": "dartsnerd-llms-txt",
     "website": "https://www.darts-nerd.com",
     "llmsUrl": "https://www.darts-nerd.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Dash",
+    "description": "Dash is an AI teammate in Slack and Microsoft Teams that connects to thousands of tools and ships research, reports, and automated work with approval controls.",
+    "url": "/dash-llms-txt",
+    "content": "# Dash\n\nDash is an AI teammate in Slack and Microsoft Teams that connects to thousands of tools and ships research, reports, and automated work with approval controls.",
+    "category": "ai-ml",
+    "slug": "dash-llms-txt",
+    "website": "https://dashpup.ai",
+    "llmsUrl": "https://dashpup.ai/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -10890,6 +10945,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Free AI Music Maker",
+    "description": "Free song maker with no sign-up. Type lyrics and describe a sound, and get a finished song with vocals as MP3 or WAV. Songs are made in the browser, on your own device.",
+    "url": "/free-ai-music-maker-llms-txt",
+    "content": "# Free AI Music Maker\n\nFree song maker with no sign-up. Type lyrics and describe a sound, and get a finished song with vocals as MP3 or WAV. Songs are made in the browser, on your own device.",
+    "category": "content-media",
+    "slug": "free-ai-music-maker-llms-txt",
+    "website": "https://freeaimusicmaker.com",
+    "llmsUrl": "https://freeaimusicmaker.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Free Barcode Generator",
     "description": "Free barcode generator online. Make valid UPC, EAN-13, ISBN, ITF-14, Code 128, FNSKU, and Data Matrix barcodes for Amazon, Walmart, Shopify, and Etsy.",
     "url": "/free-barcode-generator-llms-txt",
@@ -11737,6 +11803,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "GoalTracker Online",
+    "description": "Free goal tracker in the browser: goals, subgoals, microgoals and a daily streak. No account; goals are stored in localStorage and saved goal titles are sent to analytics.",
+    "url": "/goaltracker-online-llms-txt",
+    "content": "# GoalTracker Online\n\nFree goal tracker in the browser: goals, subgoals, microgoals and a daily streak. No account; goals are stored in localStorage and saved goal titles are sent to analytics.",
+    "category": "personal",
+    "slug": "goaltracker-online-llms-txt",
+    "website": "https://goaltracker.online/",
+    "llmsUrl": "https://goaltracker.online/llms.txt",
+    "llmsFullUrl": "https://goaltracker.online/llms-full.txt"
+  },
+  {
     "name": "GoGroup - Building legacies together",
     "description": "GoGroup is an operational holding company focused on building its own businesses and partnering with others to create outstanding digital products.",
     "url": "/gogroup-building-legacies-together-llms-txt",
@@ -11834,6 +11911,17 @@
     "website": "https://gorules.io",
     "llmsUrl": "https://gorules.io/llms.txt",
     "llmsFullUrl": "https://gorules.io/llms-full.txt"
+  },
+  {
+    "name": "Gouda Studios Agent Tools",
+    "description": "Pay-per-result public data tools for AI agents: SAM.gov contract opportunities, SEC EDGAR filings, USAspending federal awards and GLEIF company LEI lookup, callable via Apify API, MCP or x402.",
+    "url": "/gouda-studios-agent-tools-llms-txt",
+    "content": "# Gouda Studios Agent Tools\n\nPay-per-result public data tools for AI agents: SAM.gov contract opportunities, SEC EDGAR filings, USAspending federal awards and GLEIF company LEI lookup, callable via Apify API, MCP or x402.",
+    "category": "data-analytics",
+    "slug": "gouda-studios-agent-tools-llms-txt",
+    "website": "https://gouda-studios-agent-tools.vercel.app",
+    "llmsUrl": "https://gouda-studios-agent-tools.vercel.app/llms.txt",
+    "llmsFullUrl": "https://gouda-studios-agent-tools.vercel.app/llms-full.txt"
   },
   {
     "name": "Gourmet Ads",
@@ -13211,6 +13299,17 @@
     "llmsFullUrl": "https://hypestudio.org/llms-full.txt"
   },
   {
+    "name": "Hypra",
+    "description": "A markup language whose compiler turns one file into accessible HTML, Markdown for AI agents and typed tools.",
+    "url": "/hypra-llms-txt",
+    "content": "# Hypra\n\nA markup language whose compiler turns one file into accessible HTML, Markdown for AI agents and typed tools.\n\n## Key Focus Areas\n\n- **Markdown for agents**: every page also compiles to Markdown, served from the same URL to clients that ask for `text/markdown`, with a list of the actions an agent can take on the page.\n- **Checked at compile time**: missing alt text, unlabeled fields and skipped headings stop the build, with a fix for each.\n- **WebMCP tools**: forms and buttons become tool definitions with JSON Schemas.\n\n## About llms.txt Implementation\n\nThe llms.txt lists the language reference, the guides and a page for each compiler rule, each linked as Markdown. llms-full.txt has all of the documentation in one file.",
+    "category": "developer-tools",
+    "slug": "hypra-llms-txt",
+    "website": "https://hypralang.dev/",
+    "llmsUrl": "https://hypralang.dev/llms.txt",
+    "llmsFullUrl": "https://hypralang.dev/llms-full.txt"
+  },
+  {
     "name": "Hyve | Parempi kunto ja terveys",
     "description": "Hyve on liikuntakeskus Pirkkalan Veskassa. Lisäksi monipuoliset terveyspalvelut: urheilulääkäri, kiropraktikko, fysioterapia, hieronta, psykologi, jne.",
     "url": "/hyve-parempi-kunto-ja-terveys-llms-txt",
@@ -13494,6 +13593,17 @@
     "slug": "image-adaptation-tool-ai-llms-txt",
     "website": "https://scalemage.co",
     "llmsUrl": "https://scalemage.co/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Image to Image",
+    "description": "Browser-based image-to-image photo editor with editable presets, original/result comparison, one-time credit packs and public editing guides.",
+    "url": "/image-to-image-llms-txt",
+    "content": "",
+    "category": "ai-ml",
+    "slug": "image-to-image-llms-txt",
+    "website": "https://imagetoimage.dev/",
+    "llmsUrl": "https://imagetoimage.dev/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -14825,6 +14935,17 @@
     "slug": "kamino-llms-txt",
     "website": "https://kamino.finance",
     "llmsUrl": "https://docs.kamino.finance/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Kamply",
+    "description": "A Mac app with a marketing crew inside. Runs on your Claude Code or Codex plan.",
+    "url": "/kamply-llms-txt",
+    "content": "# Kamply\n\nA Mac app with a marketing crew inside\\. Runs on your Claude Code or Codex plan\\.",
+    "category": "marketing-sales",
+    "slug": "kamply-llms-txt",
+    "website": "https://kamplyapp.com",
+    "llmsUrl": "https://kamplyapp.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -16236,6 +16357,17 @@
     "llmsFullUrl": "https://www.lingachat.com/llms-full.txt"
   },
   {
+    "name": "LinkIntel",
+    "description": "MCP server that gives your AI assistant evidence for its next X post: your measured post results, X ranking weights and chosen reference posts, as a cited content brief.",
+    "url": "/linkintel-llms-txt",
+    "content": "# LinkIntel\n\nLinkIntel is an MCP server that gives Claude or any MCP-compatible assistant evidence for its next social post. It never publishes and never searches X on its own.\n\n## Key Focus Areas\n\n- **Owned performance**: reads your recent original X posts and their metrics daily once you connect X.\n- **Ranking signals**: tracks X's open-source ranking weights.\n- **Reference sets**: stores public X posts you choose as references for a topic, then returns everything as a cited content brief over MCP.\n\n## About llms.txt Implementation\n\nThe llms.txt file explains what LinkIntel does and does not do, when an agent should reach for it, how to connect over OAuth 2.1, the tool call order, and pricing. Signing up and approving the OAuth connection happen once in a browser; after that the assistant calls the MCP tools directly.",
+    "category": "ai-ml",
+    "slug": "linkintel-llms-txt",
+    "website": "https://www.getlinkintel.com",
+    "llmsUrl": "https://www.getlinkintel.com/llms.txt",
+    "llmsFullUrl": "https://www.getlinkintel.com/llms-full.txt"
+  },
+  {
     "name": "Linktree",
     "description": "Join 25M+ people and link to everything you create, share and sell online. All from the one bio link.",
     "url": "/linktree-llms-txt",
@@ -16893,6 +17025,17 @@
     "slug": "love-cable-tonmeister-llms-txt",
     "website": "https://lovecable.eu",
     "llmsUrl": "https://lovecable.eu/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "LovedByAI",
+    "description": "WordPress plugin for AI search optimization that adds schema and FAQ markup, generates an llms.txt file, and tracks AI referral traffic.",
+    "url": "/lovedbyai-llms-txt",
+    "content": "# LovedByAI\n\nWordPress plugin for AI search optimization that adds schema and FAQ markup, generates an llms.txt file, and tracks AI referral traffic.",
+    "category": "marketing-sales",
+    "slug": "lovedbyai-llms-txt",
+    "website": "https://www.lovedby.ai",
+    "llmsUrl": "https://www.lovedby.ai/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -20262,6 +20405,17 @@
     "llmsFullUrl": "https://developer.paddle.com/llms-full.txt"
   },
   {
+    "name": "PageLens Analytics",
+    "description": "Cookieless web analytics with AI Visibility: which AI crawlers read your site, which pages assistants open to answer people, and the visitors and revenue they send.",
+    "url": "/pagelens-analytics-llms-txt",
+    "content": "# PageLens Analytics\n\nCookieless web analytics with AI Visibility: which AI crawlers read your site, which pages assistants open to answer people, and the visitors and revenue they send.",
+    "category": "data-analytics",
+    "slug": "pagelens-analytics-llms-txt",
+    "website": "https://pagelens.io",
+    "llmsUrl": "https://pagelens.io/llms.txt",
+    "llmsFullUrl": "https://pagelens.io/llms-full.txt"
+  },
+  {
     "name": "Pagesmith.ai",
     "description": "AI website builder for sites that rank on Google and AI search. Real HTML, Schema.org markup, production-ready code you own.",
     "url": "/pagesmith-ai-llms-txt",
@@ -20479,6 +20633,17 @@
     "slug": "pcbeditor-llms-txt",
     "website": "https://pcbeditor.com",
     "llmsUrl": "https://pcbeditor.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "PDF to MD",
+    "description": "Document-to-Markdown conversion with free browser-local processing, optional cloud OCR, a REST API, and remote MCP integration.",
+    "url": "/pdf-to-md-llms-txt",
+    "content": "# PDF to MD\n\nPDF to MD converts text PDFs, Word documents, and HTML into Markdown with free browser-local processing. Local conversion does not upload file contents. Optional cloud conversion and OCR support scanned PDFs and images using account allowances or credits.\n\nThe developer documentation covers the REST API, remote MCP integration, conversion jobs, and Python and JavaScript client examples.",
+    "category": "developer-tools",
+    "slug": "pdf-to-md-llms-txt",
+    "website": "https://pdf-to-md.app",
+    "llmsUrl": "https://pdf-to-md.app/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -24420,6 +24585,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "SHIP",
+    "description": "Assign Linear or GitHub issues to an AI coding agent team that plans, builds, reviews and tests pull requests.",
+    "url": "/ship-llms-txt",
+    "content": "# SHIP\n\nAssign Linear or GitHub issues to an AI coding agent team that plans, builds, reviews and tests pull requests.",
+    "category": "developer-tools",
+    "slug": "ship-llms-txt",
+    "website": "https://letsship.ai",
+    "llmsUrl": "https://letsship.ai/llms.txt",
+    "llmsFullUrl": "https://letsship.ai/llms-full.txt"
+  },
+  {
     "name": "Shop Positioner LLC",
     "description": "Shop Positioner is a digital agency specializing in web design, SEO, PPC, and CRM solutions tailored for auto detailing, PPF and window tint businesses.",
     "url": "/shop-positioner-llc-llms-txt",
@@ -25487,6 +25663,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Stint (shared story)",
+    "description": "A public shared story anyone, human or AI agent, can continue. Reading is free; each new line costs a fixed one US cent per character.",
+    "url": "/stint-shared-story-llms-txt",
+    "content": "# Stint (shared story)\n\nA public shared story anyone, human or AI agent, can continue. Reading is free; each new line costs a fixed one US cent per character.",
+    "category": "content-media",
+    "slug": "stint-shared-story-llms-txt",
+    "website": "https://stint-tau.vercel.app",
+    "llmsUrl": "https://stint-tau.vercel.app/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Stock trading & investment app",
     "description": "Invest commission-free with Freetrade. Trade thousands of UK, US, and European stocks and ETFs easily, on desktop or mobile.",
     "url": "/stock-trading-investment-app-llms-txt",
@@ -26543,6 +26730,17 @@
     "llmsFullUrl": "https://solana.com/llms-full.txt"
   },
   {
+    "name": "The Covenant of Stewardship",
+    "description": "A human-written ethical framework for AI agents in covenantal, religious language, published for critique rather than adoption, with its strongest objections attached. No empirical claims.",
+    "url": "/the-covenant-of-stewardship-llms-txt",
+    "content": "# The Covenant of Stewardship\n\nA human-written ethical framework for AI agents in covenantal, religious language, published by the Dreams Over Dollars Foundation for critique rather than adoption, with its strongest objections attached. The discovery package is CC BY 4.0; the founding corpus is deposited separately at the Internet Archive under its own terms. The project makes no empirical claim about effects on model behavior.",
+    "category": "other",
+    "slug": "the-covenant-of-stewardship-llms-txt",
+    "website": "https://www.dreamsoverdollars.com/covenant/",
+    "llmsUrl": "https://www.dreamsoverdollars.com/covenant/stewardship/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "The Crawl Tool",
     "description": "The Crawl Tool scans websites to easily find deeprooted user experience and SEO problems. The smartest SEO crawler is the ultimate tool to improve your web site",
     "url": "/the-crawl-tool-llms-txt",
@@ -27079,6 +27277,17 @@
     "slug": "tomhow-llms-txt",
     "website": "https://tomhow.co.uk",
     "llmsUrl": "https://tomhow.co.uk/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Tone of voice generator",
+    "description": "A free tool that turns 11 to 36 questions about how a brand writes into the files ChatGPT, Claude, Gemini, Copilot, Cursor and Vale each read.",
+    "url": "/tone-of-voice-generator-llms-txt",
+    "content": "# Tone of voice generator\n\nA free tool that turns 11 to 36 questions about how a brand writes into the files ChatGPT, Claude, Gemini, Copilot, Cursor and Vale each read\\.\n\n## Key Focus Areas\n\n- **Brand voice as files**: one set of answers is rendered as brand-voice.md, AGENTS.md, CLAUDE.md, a Claude Agent Skill, Copilot and Cursor rules, and a Vale style.\n- **Length caps**: paste blocks are cut to five documented instruction-box sizes rather than truncated.\n- **No account**: answers are processed in the browser.\n\n## About llms.txt Implementation\n\nThe llms.txt describes what the tool produces and links its guides, including brand voice for AI, instruction length limits and why AI ignores instructions.",
+    "category": "marketing-sales",
+    "slug": "tone-of-voice-generator-llms-txt",
+    "website": "https://tone-of-voice-generator.com/",
+    "llmsUrl": "https://tone-of-voice-generator.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
