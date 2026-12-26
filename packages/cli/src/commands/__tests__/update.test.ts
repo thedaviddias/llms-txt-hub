@@ -58,7 +58,7 @@ const oldInstall: LockfileEntry = {
 
 const renamedEntry: RegistryEntry = {
   slug: 'testmu-ai-formerly-lambdatest',
-  webSlug: 'testmu-ai-llms-txt',
+  webSlug: 'lambdatest-llms-txt',
   name: 'TestMu AI (Formerly LambdaTest)',
   domain: 'https://www.testmuai.com',
   description:

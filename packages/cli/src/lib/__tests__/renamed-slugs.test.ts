@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { LockfileEntry, RegistryEntry } from '../../types/index.js'
-import { resolveRenamedEntry } from '../renamed-slugs.js'
+import { findInstalledSlug, resolveRenamedEntry } from '../renamed-slugs.js'
 
 const oldInstall: LockfileEntry = {
   slug: 'lambdatest',
@@ -16,7 +16,7 @@ const oldInstall: LockfileEntry = {
 
 const renamedEntry: RegistryEntry = {
   slug: 'testmu-ai-formerly-lambdatest',
-  webSlug: 'testmu-ai-llms-txt',
+  webSlug: 'lambdatest-llms-txt',
   name: 'TestMu AI (Formerly LambdaTest)',
   domain: 'https://www.testmuai.com',
   description:
@@ -106,5 +106,37 @@ describe('resolveRenamedEntry', () => {
         getRegistryEntry: registryWithRenamedEntry
       })
     ).toBeNull()
+  })
+})
+
+describe('findInstalledSlug', () => {
+  it('returns the new slug when it is installed', () => {
+    expect(
+      findInstalledSlug({
+        slug: 'testmu-ai-formerly-lambdatest',
+        isInstalled: slug => slug === 'testmu-ai-formerly-lambdatest' || slug === 'lambdatest'
+      })
+    ).toBe('testmu-ai-formerly-lambdatest')
+  })
+
+  it('finds an install kept under the old lambdatest slug', () => {
+    expect(
+      findInstalledSlug({
+        slug: 'testmu-ai-formerly-lambdatest',
+        isInstalled: slug => slug === 'lambdatest'
+      })
+    ).toBe('lambdatest')
+  })
+
+  it('returns undefined when neither slug is installed', () => {
+    expect(
+      findInstalledSlug({ slug: 'testmu-ai-formerly-lambdatest', isInstalled: () => false })
+    ).toBeUndefined()
+  })
+
+  it('does not treat other installs as aliases', () => {
+    expect(
+      findInstalledSlug({ slug: 'stripe', isInstalled: slug => slug === 'lambdatest' })
+    ).toBeUndefined()
   })
 })

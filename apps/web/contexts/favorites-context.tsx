@@ -3,7 +3,6 @@
 import { useAuth } from '@thedaviddias/auth'
 import { logger } from '@thedaviddias/logging'
 import { createContext, type ReactNode, useCallback, useContext, useEffect, useState } from 'react'
-import { migrateRenamedWebsiteSlugs } from '@/lib/renamed-websites'
 
 export interface FavoritesContextValue {
   favorites: string[]
@@ -39,12 +38,7 @@ export function FavoritesProvider({ children }: FavoritesProviderProps) {
       if (stored) {
         const parsed = JSON.parse(stored)
         if (Array.isArray(parsed)) {
-          const migrated = migrateRenamedWebsiteSlugs(parsed)
-          setFavorites(migrated)
-          // Store renamed listings under their current slug
-          if (migrated.length !== parsed.length || migrated.some((slug, i) => slug !== parsed[i])) {
-            localStorage.setItem(STORAGE_KEY, JSON.stringify(migrated))
-          }
+          setFavorites(parsed)
         }
       }
     } catch (error) {
@@ -73,10 +67,7 @@ export function FavoritesProvider({ children }: FavoritesProviderProps) {
           if (Array.isArray(userFavorites)) {
             // Merge localStorage favorites with user favorites
             const localFavorites = favorites
-            const mergedFavorites = migrateRenamedWebsiteSlugs([
-              ...localFavorites,
-              ...userFavorites
-            ])
+            const mergedFavorites = Array.from(new Set([...localFavorites, ...userFavorites]))
 
             if (
               mergedFavorites.length !== favorites.length ||
@@ -85,15 +76,11 @@ export function FavoritesProvider({ children }: FavoritesProviderProps) {
               setFavorites(mergedFavorites)
               // Update localStorage with merged favorites
               localStorage.setItem(STORAGE_KEY, JSON.stringify(mergedFavorites))
-            }
 
-            // Compare with the server list on its own, so an account that still holds an
-            // old slug is updated even when local storage was migrated before sign-in
-            if (
-              mergedFavorites.length !== userFavorites.length ||
-              !mergedFavorites.every(fav => userFavorites.includes(fav))
-            ) {
-              await updateUserFavorites(mergedFavorites)
+              // If there were local changes, sync back to server
+              if (mergedFavorites.length !== userFavorites.length) {
+                await updateUserFavorites(mergedFavorites)
+              }
             }
           }
         }
