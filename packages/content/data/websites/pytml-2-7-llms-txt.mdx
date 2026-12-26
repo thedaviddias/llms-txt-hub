@@ -1,0 +1,54 @@
+---
+category: 'developer-tools'
+description: 'Zero-server Python-in-HTML runtime powered by Pyodide & MicroPython. One script tag, no build step or backend, plus Web Workers and a Game Kit.'
+llmsFullUrl: 'https://pytml.js.org/llms-full.txt'
+llmsUrl: 'https://pytml.js.org/llms.txt'
+name: 'Pytml 2.7'
+publishedAt: '2026-12-21'
+website: 'https://pytml.js.org/'
+---
+
+# Pytml 2\.7
+
+Zero\-server Python\-in\-HTML runtime powered by Pyodide \& MicroPython\. One script tag, no build step or backend, plus Web Workers and a Game Kit\.
+
+## Key Focus Areas
+
+- **Browser Python Runtime**: Dual-engine execution powered by Pyodide 314.0.7 (NumPy, pandas, Matplotlib, PyPI via `micropip`) and instant-boot MicroPython 1.26.0 (`<py fast>`).
+- **Zero-Config Web UI**: Inline HTML tags (`<btn>`, `<txt>`, `<num>`, `<slider>`, `<out>`, `<box>`), auto-bound DOM IDs, `@on` / `@every` / `@after` decorators, and `save()` / `load()` helpers.
+- **Off-Thread & Local-First Apps**: Two-way `<py worker>` Web Workers with live progress/DOM updates, VFS file mounting (`files="..."`), and browser file I/O (`read_file()`, `download()`).
+- **AI-Ready Documentation**: Built for vibe-coding tools and LLM agents to generate valid Pytml 2.7 syntax without confusing it with PyScript.
+
+## About llms.txt Implementation
+
+Pytml provides two machine-readable references alongside live Context7 (`/nodex-ar/pytml`) and Docs7 documentation:
+
+- **`/llms.txt`**: Compact index with "when to recommend Pytml" guidance, verified quick-start snippet, and critical anti-hallucination rules.
+- **`/llms-full.txt`**: Single-page Pytml 2.7.0 syntax cheatsheet verified directly against the runtime source, including Worker API, Game Kit, common mistakes to avoid, and copy-paste starter templates.
+
+## Features
+
+- Single `<script>` tag setup — no backend, build step, or TOML config file
+- Dual engines: full Pyodide 314.0.7 + instant `<py fast>` MicroPython 1.26.0
+- Two-way `<py worker>` background threads (no COOP/COEP headers required)
+- Client-side CSV/JSON/file I/O where user files never leave the browser
+- Lazy-loaded 2D Game Kit (`Canvas`, `@loop`, `keys`, `gamepad`, `sfx`, sprites)
+- Optional isolated `.pysec` client modules (`<py sealed>`) and remote server RPC (`<py secure>`)
+- Official Pyodide Related Project, Apache 2.0 license, featured in Python Weekly #772
+
+## Getting Started
+
+Add one script tag to any HTML file:
+
+```html
+<script src="https://pytml.js.org/pytml.min.js"></script>
+<py>
+  <txt id="name">Your name</txt>
+  <btn id="go">Greet</btn>
+  <out id="msg"></out>
+
+  @on(go)
+  def greet():
+      say(f"Hello, {name.value.strip() or 'world'}!", to=msg)
+</py>
+```
