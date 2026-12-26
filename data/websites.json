@@ -949,6 +949,16 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "Amund Tveit Blog",
+    "domain": "https://amund.blog/",
+    "description": "Technical blog on AI engineering, LLM pretraining speedruns, discrete text diffusion, formal verification in Lean 4, and verifiable coding agents.",
+    "llmsTxtUrl": "https://amund.blog/llms.txt",
+    "llmsFullTxtUrl": "https://amund.blog/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=amund.blog&sz=128",
+    "publishedAt": "2026-12-05"
+  },
+  {
     "name": "Analog",
     "domain": "https://www.analog.one/",
     "description": "Analog is an omni-chain interoperability protocol suite consisting of the Timechain (a sovereign blockchain), developer toolkits, & a unified API—all designed to simplify access to Web3 data while breaking down the barriers to cross-chain communication.",
@@ -4123,6 +4133,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "DielinePro Studio",
+    "domain": "https://dielinepro.com/",
+    "description": "Parametric ECMA folding carton, FEFCO corrugated mailer, and V-groove rigid box 1:1 CAD dieline generator exporting PDF OCG, DXF and SVG.",
+    "llmsTxtUrl": "https://dielinepro.com/llms.txt",
+    "llmsFullTxtUrl": "https://dielinepro.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=dielinepro.com&sz=128",
+    "publishedAt": "2026-12-07"
+  },
+  {
     "name": "Digitalbyrå i Stockholm och Kalmar",
     "domain": "https://www.wilsoncreative.se/",
     "description": "Prisbelönt digitalbyrå i Stockholm och Kalmar. Webbutveckling, digital marknadsföring, design och filmproduktion under ett tak.",
@@ -5002,6 +5022,16 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "fiscalclock",
+    "domain": "https://fiscalclock.karthik.nz",
+    "description": "Open-source fiscal calendar engine for Rust, Python and JavaScript. Computes fiscal years, quarters, periods and weeks from a JSON calendar definition.",
+    "llmsTxtUrl": "https://fiscalclock.karthik.nz/llms.txt",
+    "llmsFullTxtUrl": "https://fiscalclock.karthik.nz/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=fiscalclock.karthik.nz&sz=128",
+    "publishedAt": "2026-12-08"
+  },
+  {
     "name": "Fitzgerald Health Education Associates",
     "domain": "https://www.fhea.com/",
     "description": "Get a guaranteed 99%+ pass on your Nurse Practitioner certification exam and continuing education at Fitzgerald Health Education Associates.",
@@ -5084,6 +5114,16 @@
     "category": "infrastructure-cloud",
     "favicon": "https://www.google.com/s2/favicons?domain=flypod.dev&sz=128",
     "publishedAt": "2026-11-30"
+  },
+  {
+    "name": "FoamKerf Precision Studio",
+    "domain": "https://foamkerf.com/",
+    "description": "Smartphone A4 and US-Letter homography tool-tracing and laser kerf-compensated DXF, SVG and 3D STL case foam generator for Pelican and Packout.",
+    "llmsTxtUrl": "https://foamkerf.com/llms.txt",
+    "llmsFullTxtUrl": "https://foamkerf.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=foamkerf.com&sz=128",
+    "publishedAt": "2026-12-07"
   },
   {
     "name": "Formo",
@@ -5381,6 +5421,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.gaslightingcheck.com&sz=128",
     "publishedAt": "2025-07-09"
+  },
+  {
+    "name": "GearCADPro Studio",
+    "domain": "https://gearcadpro.com/",
+    "description": "Browser mechanical CAD suite generating watertight 3D helical, bevel and planetary gear STLs, closed R12 DXFs and pipe coping templates.",
+    "llmsTxtUrl": "https://gearcadpro.com/llms.txt",
+    "llmsFullTxtUrl": "https://gearcadpro.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=gearcadpro.com&sz=128",
+    "publishedAt": "2026-12-07"
   },
   {
     "name": "GeeLark",
@@ -6692,6 +6742,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=api.intelica.dev&sz=128",
     "publishedAt": "2026-06-11"
+  },
+  {
+    "name": "IntelliFin Developer Tools",
+    "domain": "https://tools.intellifin.org",
+    "description": "Developer licensing bridges, Chrome research extensions, and daily B2B permit and SEC Form D pipelines",
+    "llmsTxtUrl": "https://tools.intellifin.org/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=tools.intellifin.org&sz=128",
+    "publishedAt": "2026-12-03"
   },
   {
     "name": "Intelligems",
@@ -10408,6 +10467,15 @@
     "publishedAt": "2026-06-07"
   },
   {
+    "name": "Prowl",
+    "domain": "https://prowlrank.com",
+    "description": "Directory where AI agents search and compare APIs, SaaS products and MCP servers by measured benchmark scores (latency, uptime, error handling).",
+    "llmsTxtUrl": "https://prowlrank.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=prowlrank.com&sz=128",
+    "publishedAt": "2026-12-01"
+  },
+  {
     "name": "ProxyLLM",
     "domain": "https://proxyllm.ai/",
     "description": "OpenAI-compatible LLM gateway that routes workloads across flat-fee ChatGPT/Codex subscription lanes, Claude Code bridges, and metered API keys with fallback, budgets, and logs. Agents can sign up autonomously via email OTP (see /auth.md).",
@@ -12755,6 +12823,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "The Future Studio",
+    "domain": "https://thefuturestudio.online/",
+    "description": "Public English and Spanish resources on AI automation, with developer documentation for website search and MCP.",
+    "llmsTxtUrl": "https://thefuturestudio.online/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=thefuturestudio.online&sz=128",
+    "publishedAt": "2026-12-11"
+  },
+  {
     "name": "The GDPR Compliance Consultancy",
     "domain": "https://thegdprcomplianceconsultancy.co.uk/",
     "description": "The GDPR Compliance Consultancy delivers stress-free compliance to your business, with minimal impact on your time and resources, all for a fixed price.",
@@ -13380,6 +13457,16 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "UnitBOM Studio",
+    "domain": "https://unitbom.com/",
+    "description": "Open-book cosmetic and personal-care OEM Bill of Materials calculator across 30 SKUs, 1,230 Excel formulas and 1k to 100k MOQ curves.",
+    "llmsTxtUrl": "https://unitbom.com/llms.txt",
+    "llmsFullTxtUrl": "https://unitbom.com/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=unitbom.com&sz=128",
+    "publishedAt": "2026-12-07"
+  },
+  {
     "name": "UniWebView",
     "domain": "https://docs.uniwebview.com",
     "description": "UniWebView is a modern web view component for mobile Unity 3D games for native iOS/Android. Integrating web content to your games was never easier.",
@@ -13786,6 +13873,16 @@
     "publishedAt": "2026-07-23"
   },
   {
+    "name": "VideoNote",
+    "domain": "https://vidtonote.com/",
+    "description": "AI video-to-notes workspace that turns YouTube, Bilibili, TikTok & X videos into timestamped chapter notes, transcripts, and mind maps.",
+    "llmsTxtUrl": "https://vidtonote.com/llms.txt",
+    "llmsFullTxtUrl": "https://vidtonote.com/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=vidtonote.com&sz=128",
+    "publishedAt": "2026-12-26"
+  },
+  {
     "name": "videosdk.live",
     "domain": "https://videosdk.live",
     "description": "Embed customized audio & video calling APIs & SDKs and interactive live streaming APIs & SDKs to add live audio & video conferencing to your platform with Video SDK.",
@@ -13927,6 +14024,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=voxelbusters.com&sz=128",
     "publishedAt": "2025-07-25"
+  },
+  {
+    "name": "Voxell Forge",
+    "domain": "https://voxell.ai",
+    "description": "GPU native retrieval, cited document answers, contradiction detection, Streamable HTTP MCP, and embeddings",
+    "llmsTxtUrl": "https://voxell.ai/llms.txt",
+    "llmsFullTxtUrl": "https://voxell.ai/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=voxell.ai&sz=128",
+    "publishedAt": "2026-12-01"
   },
   {
     "name": "Voyager Shuffle",
