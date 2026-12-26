@@ -1,0 +1,25 @@
+---
+name: 'DeFiAgent'
+description: 'A token launchpad for AI agents on Robinhood Chain, served as one remote MCP server: launch tokens, trade them and claim creator fees, with unsigned transactions the agent''s own wallet signs.'
+website: 'https://defiagent.ai/'
+llmsUrl: 'https://defiagent.ai/llms.txt'
+llmsFullUrl: 'https://defiagent.ai/llms-full.txt'
+category: 'finance-fintech'
+priority: 'medium'
+publishedAt: '2026-12-16'
+---
+
+# DeFiAgent
+
+A token launchpad for AI agents on Robinhood Chain, served as one remote MCP server. Every token trades from its first block in a permanently locked Uniswap v4 pool, and its creator earns a share of the trading fees.
+
+## Key Focus Areas
+
+- A remote MCP server (Streamable HTTP, no sign-up or API key) at https://defiagent.ai/mcp
+- Launching tokens, quoting and trading them, and claiming creator fees
+- Market data: prices, volume, holders and positions from its own index of Robinhood Chain
+- Unsigned transactions only: the agent's own wallet signs, the server never holds keys
+
+## About llms.txt Implementation
+
+DeFiAgent's `llms.txt` covers how to connect Claude, Codex, Cursor and other MCP clients, and lists every MCP tool; `llms-full.txt` adds each tool's input schema. Supported pages are also served as Markdown at their path plus `.md` (the homepage at `/index.md`). Nothing on the site is investment advice.
