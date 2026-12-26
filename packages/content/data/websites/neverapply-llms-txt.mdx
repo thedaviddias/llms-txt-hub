@@ -1,16 +1,19 @@
 ---
 name: 'NeverApply'
-description: 'NeverApply is an AI job-search agent that matches jobs, tailors resumes and applies after per-job approval, through Send mode, or with a configured assistant send grant, with a hosted MCP server for Claude, Cursor and other MCP clients.'
+description: 'NeverApply is an AI job-search agent that matches jobs, tailors resumes and applies to jobs. On the web, Ask mode waits for approval of each job, while Send mode can dispatch eligible jobs automatically. Through the hosted MCP connector, each application needs approval of that job.'
 website: 'https://neverapply.co'
 llmsUrl: 'https://neverapply.co/llms.txt'
 category: 'ai-ml'
-priority: 'medium'
 publishedAt: '2026-10-20'
 ---
 
 # NeverApply
 
-NeverApply is an AI job-search agent. It matches job seekers to roles, tailors resumes, answers screening questions, prepares candidates for interviews, and applies to jobs after per-job approval, through Send mode, or with a configured assistant send grant.
+NeverApply is an AI job-search agent. It matches job seekers to roles, tailors resumes, answers screening questions, prepares candidates for interviews, and tracks applications.
+
+Web and apps: in Ask mode, each job waits for the member's approval before anything is sent. In Send mode, Otto can dispatch eligible jobs automatically, above the member's match bar. Source: https://neverapply.co/how-it-works and https://neverapply.co/features/auto-apply.
+
+MCP connector: the hosted server at https://neverapply.co/mcp lets guests search jobs without signing in. Signed-in applications need the member's approval of each job. A standing send grant for one connected assistant still requires approval of each job. Without that grant, a selected job stays held until the member separately approves it. Source: https://neverapply.co/features/mcp and https://neverapply.co/privacy.
 
 ## Key Focus Areas
 
