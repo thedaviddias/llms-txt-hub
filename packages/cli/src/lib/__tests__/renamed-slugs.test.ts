@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { LockfileEntry, RegistryEntry } from '../../types/index.js'
-import { findInstalledSlug, resolveRenamedEntry } from '../renamed-slugs.js'
+import { findInstalledSlug, matchesInstalledEntry, resolveRenamedEntry } from '../renamed-slugs.js'
 
 const oldInstall: LockfileEntry = {
   slug: 'lambdatest',
@@ -106,6 +106,29 @@ describe('resolveRenamedEntry', () => {
         getRegistryEntry: registryWithRenamedEntry
       })
     ).toBeNull()
+  })
+})
+
+describe('matchesInstalledEntry', () => {
+  it('matches the old install by its new slug', () => {
+    expect(
+      matchesInstalledEntry({ entry: oldInstall, name: 'testmu-ai-formerly-lambdatest' })
+    ).toBe(true)
+  })
+
+  it('still matches by the installed slug and display name', () => {
+    expect(matchesInstalledEntry({ entry: oldInstall, name: 'lambdatest' })).toBe(true)
+    expect(matchesInstalledEntry({ entry: oldInstall, name: 'LambdaTest' })).toBe(true)
+  })
+
+  it('does not match a different slug', () => {
+    expect(matchesInstalledEntry({ entry: oldInstall, name: 'stripe' })).toBe(false)
+    expect(
+      matchesInstalledEntry({
+        entry: { ...oldInstall, slug: 'stripe', name: 'Stripe' },
+        name: 'testmu-ai-formerly-lambdatest'
+      })
+    ).toBe(false)
   })
 })
 

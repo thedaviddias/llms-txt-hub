@@ -4,12 +4,33 @@ import type { LockfileEntry, RegistryEntry } from '../types/index.js'
  * Registry slugs that changed when a listing was renamed, keyed by the old slug.
  *
  * Lockfiles keep the slug and source URL from install time, so `update` uses this
- * list to find the renamed registry entry for an existing install, and `info`,
- * `install` and `init` use it to find an install kept under the old slug.
+ * list to find the renamed registry entry for an existing install, and other
+ * commands use it to find an install kept under the old slug.
  */
 export const RENAMED_REGISTRY_SLUGS: ReadonlyMap<string, string> = new Map([
   ['lambdatest', 'testmu-ai-formerly-lambdatest']
 ])
+
+/**
+ * Input for {@link matchesInstalledEntry}.
+ */
+export interface MatchesInstalledEntryInput {
+  entry: LockfileEntry
+  name: string
+}
+
+/**
+ * Whether a lockfile entry is the install a command was asked for: by its slug, its
+ * display name, or the new slug of a renamed listing still installed under its old
+ * slug. The entry keeps its original slug, so its files and links stay where they are.
+ */
+export function matchesInstalledEntry({ entry, name }: MatchesInstalledEntryInput): boolean {
+  return (
+    entry.slug === name ||
+    entry.name.toLowerCase() === name.toLowerCase() ||
+    RENAMED_REGISTRY_SLUGS.get(entry.slug) === name
+  )
+}
 
 /**
  * Input for {@link findInstalledSlug}.

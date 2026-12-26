@@ -1,4 +1,4 @@
-import { mkdtempSync, readdirSync, rmSync } from 'node:fs'
+import { existsSync, mkdtempSync, readdirSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import * as p from '@clack/prompts'
@@ -9,6 +9,7 @@ import { installToAgents } from '../../lib/storage.js'
 import type { RegistryEntry } from '../../types/index.js'
 import { info } from '../info.js'
 import { install } from '../install.js'
+import { remove } from '../remove.js'
 import { update } from '../update.js'
 
 const renamedEntry: RegistryEntry = {
@@ -136,6 +137,23 @@ describe('a listing renamed from LambdaTest to TestMu AI', () => {
       name: 'TestMu AI (Formerly LambdaTest)',
       sourceUrl: 'https://www.testmuai.com/llms.txt'
     })
+  })
+
+  it('updates the old install when update is given the new slug', async () => {
+    await update(renamedEntry.slug, {})
+
+    expect(readdirSync(join(projectDir, CANONICAL_DIR))).toEqual(['lambdatest'])
+    expect(readLockfile(projectDir).entries.lambdatest).toMatchObject({
+      name: 'TestMu AI (Formerly LambdaTest)',
+      sourceUrl: 'https://www.testmuai.com/llms.txt'
+    })
+  })
+
+  it('removes the old install when remove is given the new slug', async () => {
+    await remove(renamedEntry.slug)
+
+    expect(existsSync(join(projectDir, CANONICAL_DIR, 'lambdatest'))).toBe(false)
+    expect(readLockfile(projectDir).entries).toEqual({})
   })
 
   it('shows the old install as installed in info', async () => {
