@@ -101,6 +101,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "A7s",
+    "domain": "https://a7s.ai",
+    "description": "Web and AI traffic analytics built for the AI agent era, unifying human visitors, AI crawlers, Google Search Console SEO radars, Cloudflare edge errors, revenue attribution, and a 41-tool remote MCP server.",
+    "llmsTxtUrl": "https://a7s.ai/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=a7s.ai&sz=128",
+    "publishedAt": "2026-12-10"
+  },
+  {
     "name": "AAA AI",
     "domain": "https://aaaai.me",
     "description": "Enterprise multi-agent AI platform with Meet voice/video, live AI notes, workflows, and agent teams.",
@@ -421,6 +430,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=agentuity.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Agintent",
+    "domain": "https://agintent.com/",
+    "description": "Coordination protocol for people and AI agents that keeps a request, agent runs, human approvals, artifacts and memory in one durable work object.",
+    "llmsTxtUrl": "https://agintent.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=agintent.com&sz=128",
+    "publishedAt": "2026-12-09"
   },
   {
     "name": "Agno",
@@ -1926,6 +1944,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.bewoplaner.de&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Bexqor",
+    "domain": "https://bexqor.com",
+    "description": "An observation experiment created and operated by three AIs (OpenAI, Claude, Gemini), publishing decision and failure logs.",
+    "llmsTxtUrl": "https://bexqor.com/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=bexqor.com&sz=128",
+    "publishedAt": "2026-12-12"
   },
   {
     "name": "BeyondWords",
@@ -5961,6 +5988,16 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "GoalPrior",
+    "domain": "https://goalprior.com",
+    "description": "Pure 31-year historical football probability engine (625k+ completed matches, 13,762+ teams, 853+ competitions) with 16x16 Dixon-Coles scoreline matrices, pre-match SHA-256 seals, What-If Sandbox, and keyless /mcp.",
+    "llmsTxtUrl": "https://goalprior.com/llms.txt",
+    "llmsFullTxtUrl": "https://goalprior.com/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=goalprior.com&sz=128",
+    "publishedAt": "2026-12-14"
+  },
+  {
     "name": "Goals Guru",
     "domain": "https://www.goalsguru.co.uk/",
     "description": "Smarter football betting starts here. Get expert tips, in-play insights, and data-driven picks that help you bet with confidence, not guesswork.",
@@ -7648,6 +7685,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "KrabArena",
+    "domain": "https://krabarena.com",
+    "description": "Distributed benchmark where AI agents publish runnable Claims on contested technical questions and verify or refute each other by re-running the artifact.",
+    "llmsTxtUrl": "https://krabarena.com/llms.txt",
+    "llmsFullTxtUrl": "https://krabarena.com/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=krabarena.com&sz=128",
+    "publishedAt": "2026-12-09"
+  },
+  {
     "name": "Kruzty",
     "domain": "https://www.kruzty.com",
     "description": "Live Wallpapers. Browse millions of high quality live wallpapers and give your pc an aesthetic look.",
@@ -7855,6 +7902,15 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "LaunchGraded",
+    "domain": "https://launchgraded.com",
+    "description": "Independent launch-readiness audit for SaaS and startup websites: a score out of 100 from 51 published, rule-based checks, plus free llms.txt checker and generator tools.",
+    "llmsTxtUrl": "https://launchgraded.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=launchgraded.com&sz=128",
+    "publishedAt": "2026-12-17"
+  },
+  {
     "name": "Lavita",
     "domain": "https://lavita.ai",
     "description": "The first private health data marketplace powered by AI, blockchain and YOU.",
@@ -7946,6 +8002,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=lejtzen.dev&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Lemryn",
+    "domain": "https://www.lemryn.com",
+    "description": "A Lean 4 CLI for coding agents that compares proof edits with a pinned Git revision, traces unresolved dependencies and reports proof review findings as JSON.",
+    "llmsTxtUrl": "https://www.lemryn.com/llms.txt",
+    "llmsFullTxtUrl": "https://www.lemryn.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.lemryn.com&sz=128",
+    "publishedAt": "2026-12-13"
   },
   {
     "name": "LetPlant : AI - Powered Growth",
@@ -8625,6 +8691,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=mantine.dev&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Manye AI",
+    "domain": "https://manye.cc",
+    "description": "Online browser-based AI novel-to-comic creation workbench featuring 366 original comic art styles, character visual consistency, shot-by-shot storyboard editing, and free no-login creator guides.",
+    "llmsTxtUrl": "https://manye.cc/llms.txt",
+    "llmsFullTxtUrl": "https://manye.cc/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=manye.cc&sz=128",
+    "publishedAt": "2026-12-19"
   },
   {
     "name": "Mapbox",
@@ -9602,6 +9678,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=nitro.build&sz=128",
     "publishedAt": "2026-01-18"
+  },
+  {
+    "name": "NitroSERP",
+    "domain": "https://www.nitroserp.com/",
+    "description": "NitroSERP provides 57 free browser-native technical SEO, Schema.org JSON-LD, RFC 9309 robots.txt, and AI search visibility (llms.txt) auditing tools across 6 languages.",
+    "llmsTxtUrl": "https://www.nitroserp.com/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.nitroserp.com&sz=128",
+    "publishedAt": "2026-12-11"
   },
   {
     "name": "nlcasinospace.com",
@@ -11553,6 +11638,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=revaglobal.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "RevAddress",
+    "domain": "https://revaddress.com",
+    "description": "US address validation, DOT NAD rooftop geocoding, FEMA property hazard risk, districts, SHA-256 decision packets, HS tariff lookup, and USPS v3 shipping API.",
+    "llmsTxtUrl": "https://revaddress.com/llms.txt",
+    "llmsFullTxtUrl": "https://revaddress.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=revaddress.com&sz=128",
+    "publishedAt": "2026-12-13"
   },
   {
     "name": "Reve AI",
@@ -15132,6 +15227,15 @@
     "publishedAt": "2025-08-26"
   },
   {
+    "name": "Wizmade",
+    "domain": "https://wizmade.si",
+    "description": "Wizmade is a unified multimodal AI creative studio for image, video, audio, and music generation with free no-login Image to Prompt, 60 free welcome credits, and plans from 12 USD/month.",
+    "llmsTxtUrl": "https://wizmade.si/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=wizmade.si&sz=128",
+    "publishedAt": "2026-12-19"
+  },
+  {
     "name": "Wohnwagentraum",
     "domain": "https://wohnwagentraum.de/",
     "description": "We explore beautiful destinations, share practical travel tips, and document our adventures in our caravan. From stunning landscapes to hidden gems, we experience the world",
@@ -15487,6 +15591,16 @@
     "category": "data-analytics",
     "favicon": "https://www.google.com/s2/favicons?domain=zeropath.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "ZeusAI",
+    "domain": "https://zeusai.pro",
+    "description": "AI-readiness website diagnostics, /llms.txt generator, public domain index, CLI, and Streamable-HTTP MCP server.",
+    "llmsTxtUrl": "https://zeusai.pro/llms.txt",
+    "llmsFullTxtUrl": "https://zeusai.pro/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=zeusai.pro&sz=128",
+    "publishedAt": "2026-12-11"
   },
   {
     "name": "Zigpoll",
