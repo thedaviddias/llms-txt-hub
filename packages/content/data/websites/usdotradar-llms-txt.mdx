@@ -1,0 +1,27 @@
+---
+name: 'USDOTRadar'
+description: 'USDOT and MC number carrier lookup built on FMCSA open data, with new trucking authority lists by state. Free carrier profiles, a $5 carrier dossier and a $15 state CSV.'
+website: 'https://usdotradar.com/'
+llmsUrl: 'https://usdotradar.com/llms.txt'
+llmsFullUrl: 'https://usdotradar.com/llms-full.txt'
+category: 'data-analytics'
+publishedAt: '2026-12-26'
+---
+
+# USDOTRadar
+
+USDOT and MC number carrier lookup built on FMCSA open data, with new trucking authority lists by state. Free carrier profiles, a $5 carrier dossier and a $15 state CSV.
+
+## What USDOTRadar is
+
+USDOTRadar looks up US motor carriers by USDOT number, MC docket or company name. Data comes from the FMCSA Motor Carrier Census and FMCSA Crash File on data.transportation.gov and is synced daily. It is used for freight broker carrier vetting, truck insurance prospecting and tracking new USDOT registrations.
+
+Free: carrier profile with status, location, fleet size, operation type and crash count, plus bulk lookup of up to 25 numbers. Paid: a $5 one-time Carrier Dossier (contacts, officer, 24-month crash table, PDF and JSON), a $15 one-time CSV of new authorities in one state over the last 30 days, and a $29 per month Pro plan.
+
+## Developer access
+
+- **REST API**: carrier lookup endpoints; 50 free calls per day with masked contacts, 10,000 requests per day on Pro. Docs: `https://usdotradar.com/fmcsa-carrier-api/`
+
+## About the llms.txt
+
+USDOTRadar publishes `https://usdotradar.com/llms.txt` with coverage, update cadence, pricing and the main pages, and `https://usdotradar.com/llms-full.txt` with the full text.
