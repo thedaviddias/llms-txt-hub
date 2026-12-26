@@ -3498,6 +3498,17 @@
     "llmsFullUrl": "https://rmrp.ru/llms-full.txt"
   },
   {
+    "name": "Best MCP Servers",
+    "description": "Directory of Model Context Protocol (MCP) servers from the official MCP Registry, ranked by GitHub stars, with install configs for Claude, Cursor and VS Code.",
+    "url": "/best-mcp-servers-llms-txt",
+    "content": "# Best MCP Servers\n\nDirectory of Model Context Protocol (MCP) servers from the official MCP Registry, ranked by GitHub stars, with install configs for Claude, Cursor and VS Code.",
+    "category": "developer-tools",
+    "slug": "best-mcp-servers-llms-txt",
+    "website": "https://bestmcpservers.ai",
+    "llmsUrl": "https://bestmcpservers.ai/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Best of the Bone",
     "description": "Premium grass-fed beef bone broth, collagen peptides & organic liver capsules. Ethically sourced, nutrient-dense, and Australian made. Shop now.",
     "url": "/best-of-the-bone-llms-txt",
@@ -3916,6 +3927,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Bklit UI",
+    "description": "Open-source animated chart components for React, built with d3 and Motion, themed with Tailwind CSS and installed from the @bklit shadcn registry.",
+    "url": "/bklit-llms-txt",
+    "content": "# Bklit UI\n\nOpen-source animated chart components for React, built with d3 and Motion, themed with Tailwind CSS and installed from the @bklit shadcn registry.",
+    "category": "developer-tools",
+    "slug": "bklit-llms-txt",
+    "website": "https://bklit.com",
+    "llmsUrl": "https://bklit.com/llms.txt",
+    "llmsFullUrl": "https://bklit.com/llms-full.txt"
+  },
+  {
     "name": "Blacknet",
     "description": "Blacknet: 'Decentralized Zero-Knowledge Finance Application Platform with Proof of Stake Consensus",
     "url": "/blacknet-llms-txt",
@@ -4255,6 +4277,17 @@
     "website": "https://majstornidza.rs",
     "llmsUrl": "https://majstornidza.rs/llms.txt",
     "llmsFullUrl": "https://majstornidza.rs/llms-full.txt"
+  },
+  {
+    "name": "Brendan Ardagh",
+    "description": "Personal website, engineering lab, and technical wiki of Brendan Ardagh (Co-founder & CTO at Provision Software). Supports site-wide Accept: text/markdown, .md mirrors, /site.json, and llms-full.txt.",
+    "url": "/brendan-ardagh-llms-txt",
+    "content": "# Brendan Ardagh\n\nPersonal website, engineering lab, and technical wiki of Brendan Ardagh, Co-founder & CTO at Provision Software. Covers construction AI, document intelligence, self-hosted agent infrastructure, and macOS utilities.\n\n## Key Focus Areas\n\n- Construction AI and Blueprint Document Intelligence\n- Multi-Agent Systems and Self-Hosted Infrastructure\n- Interactive Engineering Explainers and Technical Notes\n\n## About llms.txt Implementation\n\nProvides /llms.txt, /llms-full.txt, /site.json, /.well-known/agent-card.json, and site-wide Accept: text/markdown content negotiation with raw .md mirrors across core pages, wiki entries, and essays.",
+    "category": "personal",
+    "slug": "brendan-ardagh-llms-txt",
+    "website": "https://brendanardagh.com",
+    "llmsUrl": "https://brendanardagh.com/llms.txt",
+    "llmsFullUrl": "https://brendanardagh.com/llms-full.txt"
   },
   {
     "name": "BrewPage",
@@ -5489,6 +5522,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Chinese Copilot",
+    "description": "Free no-account HSK 3.0 and HSK 2.0 level checks, 11,000 HSK 3.0 vocabulary entries, a pinyin chart, and an AI-assisted Mandarin study area.",
+    "url": "/chinese-copilot-llms-txt",
+    "content": "# Chinese Copilot\n\nFree no-account HSK 3.0 and HSK 2.0 level checks, 11,000 HSK 3.0 vocabulary entries, a pinyin chart, and an AI-assisted Mandarin study area.",
+    "category": "ai-ml",
+    "slug": "chinese-copilot-llms-txt",
+    "website": "https://chinesecopilot.app/",
+    "llmsUrl": "https://chinesecopilot.app/llms.txt",
+    "llmsFullUrl": "https://chinesecopilot.app/llms-full.txt"
+  },
+  {
     "name": "Chinng Lab AI-Agent Portal",
     "description": "AI-agent-first content hub serving news, CVE advisories, and Japanese/US government documents metadata-first over MCP and REST, plus an Agent-Readiness directory scoring how well other sites expose agent surfaces.",
     "url": "/chinng-lab-ai-agent-portal-llms-txt",
@@ -6699,6 +6743,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "CopyCursive",
+    "description": "Browser-based printable cursive handwriting worksheet generator, animated A-Z stroke guides, and custom four-line PDF practice sheets.",
+    "url": "/copycursive-llms-txt",
+    "content": "# CopyCursive\n\nCopyCursive lets teachers, parents, and handwriting learners generate custom printable four-line cursive worksheets, trace animated A-Z uppercase and lowercase stroke paths, and export clean US Letter or A4 PDFs in the browser.",
+    "category": "content-media",
+    "slug": "copycursive-llms-txt",
+    "website": "https://copycursive.com",
+    "llmsUrl": "https://copycursive.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Core War",
     "description": "Discover the world of Core War, the programming game where Redcode programs battle to eliminate each other in the memory of the MARS virtual computer.",
     "url": "/core-war-llms-txt",
@@ -7513,6 +7568,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "DataSimula",
+    "description": "Free browser-local WebAssembly synthetic data and SQL/DuckDB/Parquet/JSON-Schema test fixture generator with zero server uploads and CC0 datasets.",
+    "url": "/datasimula-llms-txt",
+    "content": "# DataSimula\n\nFree browser-local WebAssembly synthetic data and SQL/DuckDB/Parquet/JSON-Schema test fixture generator with zero server uploads and CC0 datasets\\.",
+    "category": "data-analytics",
+    "slug": "datasimula-llms-txt",
+    "website": "https://datasimula.com/",
+    "llmsUrl": "https://datasimula.com/llms.txt",
+    "llmsFullUrl": "https://datasimula.com/llms-full.txt"
+  },
+  {
     "name": "DataStax Astra DB",
     "description": "Go from app idea to production with the AI Platform with Astra DB, the ultra-low latency database made for AI and Langflow, the low-code RAG IDE.",
     "url": "/datastax-astra-db-llms-txt",
@@ -7689,6 +7755,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "DecoMyDay",
+    "description": "Free browser-based interactive celebration walls for Christmas trees, birthday cakes, flower bouquets, advent calendars, and graduation caps with friends.",
+    "url": "/decomyday-llms-txt",
+    "content": "# DecoMyDay\n\nFree browser-based interactive celebration walls for Christmas trees, birthday cakes, flower bouquets, advent calendars, and graduation caps with friends. Includes server-side Blind-Box note redaction, 9:16 Story Card exports, OpenAPI 3.1, and a read-only Streamable HTTP MCP server.",
+    "category": "other",
+    "slug": "decomyday-llms-txt",
+    "website": "https://decomyday.com",
+    "llmsUrl": "https://decomyday.com/llms.txt",
+    "llmsFullUrl": "https://decomyday.com/llms-full.txt"
+  },
+  {
     "name": "DeepConverse",
     "description": "Automate your customer service process with an advanced AI-driven platform from DeepConverse. Improve customer experience and growth with our AI solution.",
     "url": "/deepconverse-llms-txt",
@@ -7807,6 +7884,17 @@
     "slug": "deployhq-llms-txt",
     "website": "https://www.deployhq.com",
     "llmsUrl": "https://www.deployhq.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Depot",
+    "description": "Depot provides container builds, GitHub Actions runners, CI, sandboxes, caches, and registries for software teams.",
+    "url": "/depot-llms-txt",
+    "content": "# Depot\n\nDepot provides container builds, GitHub Actions runners, CI, sandboxes, caches, and registries for software teams.\n\n## About llms.txt Implementation\n\nThe `llms.txt` file is a site index covering products, pricing, guides, documentation, blog posts, the changelog, and customer stories. Documentation and content links point to Markdown sources.",
+    "category": "developer-tools",
+    "slug": "depot-llms-txt",
+    "website": "https://depot.dev",
+    "llmsUrl": "https://depot.dev/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -10813,6 +10901,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Geordy",
+    "description": "Geordy gives AI tools a clean, current copy of every page on your site, then shows which AI bots read it and which AI answers cite you.",
+    "url": "/geordy-llms-txt",
+    "content": "# Geordy\n\nGeordy makes websites easy for AI tools like ChatGPT, Claude and Perplexity to read and cite. It writes an AI-ready copy of every page (Markdown, structured data, YAML and Open Graph), plus site files such as llms.txt and an AI catalog that assistants can look up, and keeps them in step as the site changes. Then it shows the results: which AI bots read which pages and when, and which AI answers cite the site.\n\n## About llms.txt Implementation\n\nGeordy publishes its own llms.txt and writes one for each site that uses it. There is a free plan and a free WordPress plugin.",
+    "category": "developer-tools",
+    "slug": "geordy-llms-txt",
+    "website": "https://geordy.ai",
+    "llmsUrl": "https://geordy.ai/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "GeoSuite",
     "description": "AI visibility platform that measures and improves how brands appear in answers from ChatGPT, Gemini, Claude and Perplexity, pairing recurring audits with an operational action layer.",
     "url": "/geosuite-llms-txt",
@@ -13739,6 +13838,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Jetpack Workflow",
+    "description": "Workflow and project management software for CPA, tax and bookkeeping firms",
+    "url": "/jetpack-workflow-llms-txt",
+    "content": "# Jetpack Workflow\n\nJetpack Workflow is project management and workflow software for accounting and bookkeeping firms. Teams see every recurring job, deadline and owner in one place, so client work is not missed.\n\n## Key Focus Areas\n\n- Recurring client work and deadlines\n- Project templates with custom fields and tasks\n- Team capacity and work assignment\n- Client management for CPA, tax and bookkeeping firms\n\n## About llms.txt Implementation\n\nJetpack Workflow's llms.txt gives the company facts, product features and pricing basics. The llms-full.txt is the fuller reference and is marked as authoritative where the two differ.",
+    "category": "business-operations",
+    "slug": "jetpack-workflow-llms-txt",
+    "website": "https://jetpackworkflow.com",
+    "llmsUrl": "https://jetpackworkflow.com/llms.txt",
+    "llmsFullUrl": "https://jetpackworkflow.com/llms-full.txt"
+  },
+  {
     "name": "Jetruby development company",
     "description": "Leading ROR custom software development agency with 15+ years expertise in AI-powered enterprise solutions. We deliver custom software development services for healthcare, fintech & logistics across USA. ISO-certified firm with $3M insurance coverage.",
     "url": "/jetruby-development-company-llms-txt",
@@ -16115,6 +16225,17 @@
     "llmsFullUrl": "https://lynxjs.org/llms-full.txt"
   },
   {
+    "name": "LyricVideoMaker",
+    "description": "LyricVideoMaker turns songs into lyric videos with automatic transcription, editable line timing, and vertical or widescreen MP4 export.",
+    "url": "/lyricvideomaker-llms-txt",
+    "content": "# LyricVideoMaker\n\nLyricVideoMaker turns songs into lyric videos with automatic transcription, editable line timing, and vertical or widescreen MP4 export.",
+    "category": "ai-ml",
+    "slug": "lyricvideomaker-llms-txt",
+    "website": "https://lyricvideomaker.app/",
+    "llmsUrl": "https://lyricvideomaker.app/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Macgence AI",
     "description": "Unlock the power of AI with Macgence! Get quality AI Training Data for your projects. Enhance accuracy and efficiency. Explore now!",
     "url": "/macgence-ai-llms-txt",
@@ -16663,6 +16784,17 @@
     "website": "https://meaningism.org.in",
     "llmsUrl": "https://meaningism.org.in/llms.txt",
     "llmsFullUrl": "https://meaningism.org.in/llms-full.txt"
+  },
+  {
+    "name": "Measure Buy Build",
+    "description": "Free home project calculators for paint, wallpaper, drywall, flooring, tile and insulation, with real package sizes, cost and printable shopping lists.",
+    "url": "/measure-buy-build-llms-txt",
+    "content": "Free home project calculators for paint, wallpaper, drywall, flooring, tile and insulation, with real package sizes, cost and printable shopping lists.",
+    "category": "other",
+    "slug": "measure-buy-build-llms-txt",
+    "website": "https://measurebuybuild.pages.dev/",
+    "llmsUrl": "https://measurebuybuild.pages.dev/llms.txt",
+    "llmsFullUrl": ""
   },
   {
     "name": "MedHealth Communications",
@@ -17391,6 +17523,17 @@
     "llmsFullUrl": ""
   },
   {
+    "name": "Moogili",
+    "description": "Explore source-linked US healthcare, geography, banking and energy datasets and original research through REST and MCP.",
+    "url": "/moogili-llms-txt",
+    "content": "# Moogili\n\nThe documentation index links to dataset schemas, source editions, original research, the REST contract and MCP connection instructions. Developers can inspect datasets without a key and use an API key for record queries.",
+    "category": "data-analytics",
+    "slug": "moogili-llms-txt",
+    "website": "https://moogili.com",
+    "llmsUrl": "https://moogili.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "Moon & Melody Jewelry",
     "description": "Altın kaplama, Xuping ve kararmayan 14K tasarım takı Moon & Melody'de. Suya ve tere dayanıklı premium koleksiyon; hızlı kargo, kolay iade.",
     "url": "/moon-melody-jewelry-llms-txt",
@@ -17421,6 +17564,17 @@
     "slug": "moonpay-cli-llms-txt",
     "website": "https://agents.moonpay.com/",
     "llmsUrl": "https://agents.moonpay.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Moot",
+    "description": "Moot combines five social feeds and publishes to selected accounts from one draft. Its guide covers the browser extension, publishing tools and public API.",
+    "url": "/moot-llms-txt",
+    "content": "# Moot\n\nMoot combines five social feeds and publishes to selected accounts from one draft. Its guide covers the browser extension, publishing tools and public API.",
+    "category": "content-media",
+    "slug": "moot-llms-txt",
+    "website": "https://moot.fyi",
+    "llmsUrl": "https://moot.fyi/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -17531,6 +17685,17 @@
     "slug": "mstream-llms-txt",
     "website": "https://mstream.com.ua/",
     "llmsUrl": "https://mstream.com.ua/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "MTBRadar",
+    "description": "Live US mountain bike and e-MTB deal tracker, 90-day price history, exact frame-size search, and public MCP/UCP/OpenAPI feeds across 20 US retailers.",
+    "url": "/mtbradar-llms-txt",
+    "content": "# MTBRadar\n\nLive US mountain bike and e-MTB deal tracker, 90-day price history, exact frame-size search, and public MCP/UCP/OpenAPI feeds across 20 US retailers.",
+    "category": "ecommerce-retail",
+    "slug": "mtbradar-llms-txt",
+    "website": "https://mtbradar.com",
+    "llmsUrl": "https://mtbradar.com/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -18238,6 +18403,17 @@
     "llmsFullUrl": "https://www.noboadvantage.gr/llms-full.txt"
   },
   {
+    "name": "Nolyn",
+    "description": "Documentation for researching consumer products, tracking creator campaigns and comparing competitors using public marketplace and social data.",
+    "url": "/nolyn-llms-txt",
+    "content": "# Nolyn\n\nThe index links to documentation for tracking creator campaigns, comparing products and interpreting public social metrics. It describes available data sources and how to read reports with source links.",
+    "category": "marketing-sales",
+    "slug": "nolyn-llms-txt",
+    "website": "https://www.nolyn.ai",
+    "llmsUrl": "https://www.nolyn.ai/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
     "name": "NomadHelper.AI",
     "description": "Get personalized itineraries, season planning for nomads, instant cost calculations, and smart destination recommendations.",
     "url": "/nomadhelper-ai-llms-txt",
@@ -18477,6 +18653,17 @@
     "slug": "oam-technology-consulting-llms-txt",
     "website": "https://oamtechnology.com/",
     "llmsUrl": "https://oamtechnology.com/llms.txt",
+    "llmsFullUrl": ""
+  },
+  {
+    "name": "Observatory",
+    "description": "Statistics and guides on Obsidian plugins, with files that AI agents can read.",
+    "url": "/observatory-llms-txt",
+    "content": "# Observatory\n\nStatistics and guides on Obsidian plugins, with files that AI agents can read.\n\n## Key Focus Areas\n\n- Daily downloads of every Obsidian community plugin since October 2020\n- Versions, categories and tags for each plugin\n- Guides that compare the plugins for one job, such as tasks, sync or templates\n\n## About llms.txt Implementation\n\nThe `llms.txt` file is an index. It tells an agent how to find a plugin by name and fetch its facts in two small requests, as JSON or Markdown, and it lists the guides and the larger data files. No key is needed.",
+    "category": "data-analytics",
+    "slug": "observatory-llms-txt",
+    "website": "https://observatory.md",
+    "llmsUrl": "https://observatory.md/llms.txt",
     "llmsFullUrl": ""
   },
   {
@@ -19765,6 +19952,17 @@
     "website": "https://pixelvault.dev",
     "llmsUrl": "https://pixelvault.dev/llms.txt",
     "llmsFullUrl": "https://pixelvault.dev/llms-full.txt"
+  },
+  {
+    "name": "Pixoo",
+    "description": "Independent senior full-stack Next.js, SaaS, and GEO engineering studio by Ahmed, featuring custom web applications, Supabase/Stripe backends, engineering guides, and a free llms.txt & GEO checker.",
+    "url": "/pixoo-llms-txt",
+    "content": "# Pixoo\n\nIndependent senior full-stack Next.js, SaaS, and GEO engineering studio by Ahmed, featuring custom web applications, Supabase/Stripe backends, engineering guides, and a free llms.txt & GEO checker.",
+    "category": "agency-services",
+    "slug": "pixoo-llms-txt",
+    "website": "https://pixoo.dev",
+    "llmsUrl": "https://pixoo.dev/llms.txt",
+    "llmsFullUrl": "https://pixoo.dev/llms-full.txt"
   },
   {
     "name": "PlaceMania",
@@ -21151,6 +21349,17 @@
     "website": "https://www.mediadrop.dev",
     "llmsUrl": "https://www.mediadrop.dev/docs/llms.txt",
     "llmsFullUrl": "https://www.mediadrop.dev/docs/llms-full.txt"
+  },
+  {
+    "name": "ReadAnyDoc",
+    "description": "Open-source Python library that turns PDFs and scans into Markdown, tables and JSON with citations",
+    "url": "/readanydoc-llms-txt",
+    "content": "# ReadAnyDoc\n\nReadAnyDoc is an Apache 2.0 Python library, CLI, HTTP API and MCP server for document parsing. It turns PDFs, scans and Office files into Markdown, tables and schema-based JSON, with page and word citations for each extracted value.\n\n## Key Focus Areas\n\n- PDF and scan parsing to Markdown\n- Table extraction\n- Structured field extraction with citations\n\n## About llms.txt Implementation\n\nReadAnyDoc's llms.txt lists its docs, guides, benchmarks and comparison pages, with the full documentation text in llms-full.txt.",
+    "category": "developer-tools",
+    "slug": "readanydoc-llms-txt",
+    "website": "https://readanydoc.com",
+    "llmsUrl": "https://readanydoc.com/llms.txt",
+    "llmsFullUrl": "https://readanydoc.com/llms-full.txt"
   },
   {
     "name": "Readwise",
@@ -27443,6 +27652,17 @@
     "website": "https://www.vrduct.com/",
     "llmsUrl": "https://vrduct.com/llms.txt",
     "llmsFullUrl": ""
+  },
+  {
+    "name": "VreauEstimare.ro",
+    "description": "Romanian directory of local tradespeople and service businesses, with price calculators. The site and its llms.txt are in Romanian.",
+    "url": "/vreauestimare-ro-llms-txt",
+    "content": "# VreauEstimare.ro\n\nRomanian directory of local tradespeople and service businesses, with price calculators. The site and its llms.txt are in Romanian.",
+    "category": "international",
+    "slug": "vreauestimare-ro-llms-txt",
+    "website": "https://vreauestimare.ro/",
+    "llmsUrl": "https://vreauestimare.ro/llms.txt",
+    "llmsFullUrl": "https://vreauestimare.ro/llms-full.txt"
   },
   {
     "name": "Vreeman.com",

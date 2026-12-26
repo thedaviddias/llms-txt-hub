@@ -1681,6 +1681,15 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "Best MCP Servers",
+    "domain": "https://bestmcpservers.ai",
+    "description": "Directory of Model Context Protocol (MCP) servers from the official MCP Registry, ranked by GitHub stars, with install configs for Claude, Cursor and VS Code.",
+    "llmsTxtUrl": "https://bestmcpservers.ai/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=bestmcpservers.ai&sz=128",
+    "publishedAt": "2026-12-21"
+  },
+  {
     "name": "Bestone",
     "domain": "https://bestoneinc.com/",
     "description": "High-quality custom dog collars, leashes, and harnesses, designed and manufactured in China for over 16 years.",
@@ -1883,6 +1892,16 @@
     "category": "data-analytics",
     "favicon": "https://www.google.com/s2/favicons?domain=bizz.bg&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Bklit UI",
+    "domain": "https://bklit.com",
+    "description": "Open-source animated chart components for React, built with d3 and Motion, themed with Tailwind CSS and installed from the @bklit shadcn registry.",
+    "llmsTxtUrl": "https://bklit.com/llms.txt",
+    "llmsFullTxtUrl": "https://bklit.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=bklit.com&sz=128",
+    "publishedAt": "2026-12-18"
   },
   {
     "name": "Blue Media Services",
@@ -2638,6 +2657,16 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.chiletrabajos.cl&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Chinese Copilot",
+    "domain": "https://chinesecopilot.app/",
+    "description": "Free no-account HSK 3.0 and HSK 2.0 level checks, 11,000 HSK 3.0 vocabulary entries, a pinyin chart, and an AI-assisted Mandarin study area.",
+    "llmsTxtUrl": "https://chinesecopilot.app/llms.txt",
+    "llmsFullTxtUrl": "https://chinesecopilot.app/llms-full.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=chinesecopilot.app&sz=128",
+    "publishedAt": "2026-12-24"
   },
   {
     "name": "Chinng Lab AI-Agent Portal",
@@ -3733,6 +3762,16 @@
     "publishedAt": "2026-05-31"
   },
   {
+    "name": "DataSimula",
+    "domain": "https://datasimula.com/",
+    "description": "Free browser-local WebAssembly synthetic data and SQL/DuckDB/Parquet/JSON-Schema test fixture generator with zero server uploads and CC0 datasets.",
+    "llmsTxtUrl": "https://datasimula.com/llms.txt",
+    "llmsFullTxtUrl": "https://datasimula.com/llms-full.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=datasimula.com&sz=128",
+    "publishedAt": "2026-12-15"
+  },
+  {
     "name": "DataStax Astra DB",
     "domain": "https://www.datastax.com",
     "description": "Go from app idea to production with the AI Platform with Astra DB, the ultra-low latency database made for AI and Langflow, the low-code RAG IDE.",
@@ -3902,6 +3941,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=www.deployhq.com&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "Depot",
+    "domain": "https://depot.dev",
+    "description": "Depot provides container builds, GitHub Actions runners, CI, sandboxes, caches, and registries for software teams.",
+    "llmsTxtUrl": "https://depot.dev/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=depot.dev&sz=128",
+    "publishedAt": "2026-12-23"
   },
   {
     "name": "Designmodo",
@@ -5237,6 +5285,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=geoprompttracker.com&sz=128",
     "publishedAt": "2026-07-17"
+  },
+  {
+    "name": "Geordy",
+    "domain": "https://geordy.ai",
+    "description": "Geordy gives AI tools a clean, current copy of every page on your site, then shows which AI bots read it and which AI answers cite you.",
+    "llmsTxtUrl": "https://geordy.ai/llms.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=geordy.ai&sz=128",
+    "publishedAt": "2026-12-22"
   },
   {
     "name": "GeoSuite",
@@ -7739,6 +7796,15 @@
     "publishedAt": "2025-08-13"
   },
   {
+    "name": "LyricVideoMaker",
+    "domain": "https://lyricvideomaker.app/",
+    "description": "LyricVideoMaker turns songs into lyric videos with automatic transcription, editable line timing, and vertical or widescreen MP4 export.",
+    "llmsTxtUrl": "https://lyricvideomaker.app/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://www.google.com/s2/favicons?domain=lyricvideomaker.app&sz=128",
+    "publishedAt": "2026-12-19"
+  },
+  {
     "name": "Macgence AI",
     "domain": "https://macgence.com/",
     "description": "Unlock the power of AI with Macgence! Get quality AI Training Data for your projects. Enhance accuracy and efficiency. Explore now!",
@@ -8300,6 +8366,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=monsterui.answer.ai&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "Moogili",
+    "domain": "https://moogili.com",
+    "description": "Explore source-linked US healthcare, geography, banking and energy datasets and original research through REST and MCP.",
+    "llmsTxtUrl": "https://moogili.com/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=moogili.com&sz=128",
+    "publishedAt": "2026-12-14"
   },
   {
     "name": "Moondream",
@@ -8864,6 +8939,15 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=ui.nuxt.com&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Observatory",
+    "domain": "https://observatory.md",
+    "description": "Statistics and guides on Obsidian plugins, with files that AI agents can read.",
+    "llmsTxtUrl": "https://observatory.md/llms.txt",
+    "category": "data-analytics",
+    "favicon": "https://www.google.com/s2/favicons?domain=observatory.md&sz=128",
+    "publishedAt": "2026-12-25"
   },
   {
     "name": "Ode",
@@ -10252,6 +10336,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=www.mediadrop.dev&sz=128",
     "publishedAt": "2026-07-20"
+  },
+  {
+    "name": "ReadAnyDoc",
+    "domain": "https://readanydoc.com",
+    "description": "Open-source Python library that turns PDFs and scans into Markdown, tables and JSON with citations",
+    "llmsTxtUrl": "https://readanydoc.com/llms.txt",
+    "llmsFullTxtUrl": "https://readanydoc.com/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=readanydoc.com&sz=128",
+    "publishedAt": "2026-12-13"
   },
   {
     "name": "Readwise",
