@@ -1,0 +1,25 @@
+---
+name: 'Sveltier'
+description: 'The UI framework for AI coding agents, on Svelte 5: one typed vocabulary across 60+ accessible components, with docs generated from the types.'
+website: 'https://sveltier.com'
+llmsUrl: 'https://sveltier.com/llms.txt'
+llmsFullUrl: 'https://sveltier.com/llms-full.txt'
+category: 'developer-tools'
+publishedAt: '2026-12-27'
+---
+
+# Sveltier
+
+Sveltier is an open source (MIT) UI framework for Svelte 5 with zero runtime dependencies. Every component takes the same prop names for the same things (`variant`, `size`, `density`, `color`, `rounded`) as literal types, keyboard and ARIA behaviour is built into the components, and five design languages ship as theme packs on one typed theme contract.
+
+## Key Focus Areas
+
+- Svelte 5 components written with runes, snippets and callback props
+- One typed vocabulary of props across 60+ components
+- Accessibility: keyboard, focus and ARIA following the WAI-ARIA patterns
+- Theming through CSS variables, light and dark, with five built-in design languages
+- Documentation and error messages written for coding agents
+
+## About llms.txt Implementation
+
+Sveltier's `/llms.txt` opens with the one-time setup and the conventions an agent needs before writing any code (Svelte 5 syntax only, the shared prop names, how fields, overlays, tables and dates work), followed by an index of every documentation page grouped by area. `/llms-full.txt` holds the full documentation in one file. Both are generated from the component types, and the same docs ship inside the `@sveltier/ui` npm package for the installed version.
