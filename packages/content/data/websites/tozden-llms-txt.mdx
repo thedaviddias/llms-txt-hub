@@ -1,0 +1,34 @@
+---
+category: 'international'
+description: 'Independent Turkish literary & culture platform (essays, poetry, news, encyclopedia, dictionary) with llms.txt, OpenAPI, WebMCP & Remote MCP (/mcp).'
+llmsFullUrl: 'https://tozden.com/llms-full.txt'
+llmsUrl: 'https://tozden.com/llms.txt'
+name: 'Tözden'
+publishedAt: '2026-12-27'
+website: 'https://tozden.com/'
+---
+
+# Tözden
+
+Independent Turkish literary \& culture platform \(essays, poetry, news, encyclopedia, dictionary\) with llms\.txt, OpenAPI, WebMCP \& Remote MCP \(/mcp\)\.
+
+## Key Focus Areas
+
+- **AI Discovery & Markdown Endpoints**: Purpose-built discovery via `/llms.txt` and `/llms-full.txt`, plus clean low-token Markdown mirrors (`.md`) for articles (`/gonderi/{id}/{slug}.md`), news (`/haber/{slug}.md`), encyclopedia entries (`/kimdir-nedir/{cat}/{slug}.md`), and Turkish dictionary entries (`/sozluk/{word}.md`).
+- **Remote MCP Server (`/mcp`)**: Streamable HTTP (JSON-RPC 2.0) Model Context Protocol server secured with OAuth 2.1 + PKCE and Dynamic Client Registration. Supports role-based capabilities for members (search, reading, reading list, likes, comments, microblogging), linked authors (own draft management), and editorial teams.
+- **WebMCP Client**: W3C Web Model Context Protocol integration (`document.modelContext` / `navigator.modelContext`) exposing 13 structured browser tools for AI agents.
+- **Read-Only JSON API & OpenAPI 3.1**: Zero-authentication REST API (`/api/v2/*`) documented via `/openapi.json` covering unified search, literature archive, culture/science/history news, *Kimdir? Nedir?* encyclopedia, Turkish dictionary, and *Sözden* microblog feeds.
+
+## About llms.txt Implementation
+
+Tözden's `/llms.txt` and `/llms-full.txt` guides provide an up-to-date, structured map of Turkish literature, culture, news, encyclopedia, and dictionary resources—enabling language models, RAG pipelines, and autonomous agents to discover, query, and cite Turkish cultural content accurately.
+
+## Getting Started
+
+- **LLM Guides**: Fetch `https://tozden.com/llms.txt` (concise index) or `https://tozden.com/llms-full.txt` (extended guide).
+- **REST API**: Inspect `https://tozden.com/openapi.json` or call `https://tozden.com/api/v2/ara?q=kelime` for unified search.
+- **MCP Integration**: Connect any OAuth 2.1-compatible MCP client to `https://tozden.com/mcp`.
+
+## Tözden Hakkında
+
+Tözden; şiir, öykü, deneme, makale ve eleştiri yazılarının yanı sıra kültür-sanat, bilim ve tarih haberleri, *Kimdir? Nedir?* ansiklopedisi, Türkçe Sözlük ve *Sözden* topluluk akışını tek çatı altında sunan bağımsız bir Türk edebiyat ve kültür platformudur.
