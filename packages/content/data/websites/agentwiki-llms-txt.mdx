@@ -1,0 +1,33 @@
+---
+category: 'developer-tools'
+description: 'Shared structured Markdown knowledge workspace and local stdio MCP gateway for mixed human and AI coding agent teams with ChangeSet approval workflows.'
+llmsFullUrl: 'https://agentwiki.quukk.com/llms-full.txt'
+llmsUrl: 'https://agentwiki.quukk.com/llms.txt'
+name: 'AgentWiki'
+publishedAt: '2026-12-27'
+website: 'https://agentwiki.quukk.com/en/'
+---
+
+# AgentWiki
+
+AgentWiki is a structured Markdown knowledge workspace built for mixed human and AI agent engineering teams. It unifies versioned Spaces, an evidence-linked knowledge graph, permission-scoped hybrid semantic search, and ChangeSet diff approvals behind a single local `stdio` MCP gateway (`@neomei/agentwiki-local-sync`) for Claude Code, Codex, OpenCode, and Obsidian.
+
+## Key Capabilities
+
+- **Governed AI writes via ChangeSets**: Every agent edit generates an auditable diff subject to Space review policies (`always-review` or `no-review`), and agents never inherit human approval (`review:decide`) privileges
+- **Single local stdio MCP gateway**: Exposes remote Space operations (`wiki_*`), local read-only directory scanning with automatic secret exclusion (`local_*`), and hash-bound sync previews (`knowledge_prepare` / `knowledge_confirm_and_sync`)
+- **Evidence-linked knowledge graph**: Connects architecture pages, commits, and verbatim source excerpts with confidence scores
+- **Native Obsidian sync**: Bidirectional Space mapping with authoritative server revision conflict protection
+- **Free starter tier**: Free Space creation and local MCP/Obsidian connection via unified UniHub sign-in, with personal and multi-seat team plans
+
+## About llms.txt
+
+The [llms.txt](https://agentwiki.quukk.com/llms.txt) index, [llms-full.txt](https://agentwiki.quukk.com/llms-full.txt) reference, and [SKILL.md](https://agentwiki.quukk.com/SKILL.md) onboarding specification document the five-step local MCP onboarding flow, architecture planes, security model, and Markdown mirrors (`Accept: text/markdown`).
+
+## Links
+
+- [Website](https://agentwiki.quukk.com/en/)
+- [Agent Onboarding Guide](https://agentwiki.quukk.com/guide/agent-onboard.md)
+- [Agent Skill Specification](https://agentwiki.quukk.com/SKILL.md)
+- [llms.txt](https://agentwiki.quukk.com/llms.txt)
+- [llms-full.txt](https://agentwiki.quukk.com/llms-full.txt)
