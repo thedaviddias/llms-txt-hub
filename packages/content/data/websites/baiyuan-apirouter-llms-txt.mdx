@@ -1,6 +1,6 @@
 ---
 category: 'developer-tools'
-description: 'Commercial data and real-time web search gateway exposing REST APIs and product-isolated Streamable HTTP MCP endpoints with zero-error two-phase billing.'
+description: 'REST and MCP gateway for bidding data and web search. It reserves credit before a request, settles on success and releases the hold on upstream failure.'
 llmsFullUrl: 'https://apirouter.quukk.com/llms-full.txt'
 llmsUrl: 'https://apirouter.quukk.com/llms.txt'
 name: 'Baiyuan APIRouter'
@@ -10,14 +10,14 @@ website: 'https://apirouter.quukk.com/en/'
 
 # Baiyuan APIRouter
 
-Baiyuan APIRouter is a commercial data and web search API gateway for AI agents and applications. Every data suite exposes both unified `/v1/*` REST endpoints and product-isolated Streamable HTTP MCP servers (`2025-03-26`, officially registered under `com.quukk.apirouter/*` on the Official MCP Registry) backed by singleflight caching and two-phase reserve/settle billing.
+Baiyuan APIRouter gives applications and AI agents access to procurement data and web search through REST APIs (`/v1/*`) and separate Streamable HTTP MCP endpoints for each service.
 
 ## Hosted Streamable HTTP MCP & REST Suites
 
 - **Unified Gateway MCP** (`https://apirouter.quukk.com/mcp`): Single remote endpoint exposing all active commercial data and search tools
 - **China Bidding & Procurement Intelligence** (`https://apirouter.quukk.com/mcp/bidding`): Nationwide government and enterprise tender notices, awards, corrections, and entity profiles ([/en/services/bidding/](https://apirouter.quukk.com/en/services/bidding/))
 - **Real-Time Web Search & Extraction** (`https://apirouter.quukk.com/mcp/search`): Bilingual live web search and clean full-text webpage extraction ([/en/services/search/](https://apirouter.quukk.com/en/services/search/))
-- **Transparent Pay-Per-Call Billing**: Uses a single `uh_live_*` UniHub Bearer token with automatic 100% hold release whenever an upstream provider times out or errors
+- **Two-phase billing**: The gateway reserves credit before sending a request. It settles the charge on success and releases the hold if the upstream provider times out or returns an error.
 
 ## About llms.txt
 
