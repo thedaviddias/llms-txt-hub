@@ -21,4 +21,4 @@ Hakimi Edge is an open-source, zero-dependency Cloudflare Workers suite built fo
 
 ## About llms.txt Implementation
 
-Hakimi Edge publishes `/llms.txt` and `/llms-full.txt` on its documentation hub. All three hosted Cloudflare Workers (AgentKit, DomainCheck, and LLMsReady) serve `/llms.txt`, `/.well-known/x402`, and `/mcp.json` (Streamable HTTP MCP at `/mcp`), and AgentKit additionally serves `/openapi.json`.
+Hakimi Edge publishes `/llms.txt` and `/llms-full.txt` on its documentation hub. As listed in `/llms.txt`, AgentKit, DomainCheck, and LLMsReady each publish an x402 payment manifest at `/.well-known/x402`, while AgentKit also publishes an MCP manifest at `/mcp.json` (Streamable HTTP MCP at `/mcp`) and `/openapi.json`.
