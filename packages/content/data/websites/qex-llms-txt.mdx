@@ -1,0 +1,24 @@
+---
+name: 'Qex'
+description: 'Free dynamic QR code generator with instant ad-free redirects, scan analytics, REST API, and remote MCP server.'
+website: 'https://qexqr.com'
+llmsUrl: 'https://qexqr.com/llms.txt'
+llmsFullUrl: 'https://qexqr.com/llms-full.txt'
+category: 'developer-tools'
+publishedAt: '2026-12-27'
+---
+
+# Qex
+
+Qex makes free dynamic QR codes whose destination link can be changed after printing, with instant ad-free 302 redirects and scan analytics. Every dynamic code encodes an uppercase short link (`HTTPS://QEX.ME/AB3XK`) that fits in a compact 21×21 Version 1 grid.
+
+## Key Focus Areas
+
+- Dynamic QR codes editable after printing, plus ephemeral expiring codes (`expiresIn`)
+- Remote MCP server (`https://qexqr.com/mcp`) with OAuth 2.1 and interactive MCP Apps widgets
+- Zero-auth static QR image endpoint (`GET /v1/render`) and dynamic REST API (`/v1/codes`)
+- Browser-local bulk ZIP, Avery label PDF, QR checker, print-size calculator, and error-correction tools
+
+## About llms.txt Implementation
+
+`https://qexqr.com/llms.txt` indexes Qex's MCP server, REST API, OpenAPI 3.1 spec, tool guides, and `#url=` hand-off links for assistants, while `https://qexqr.com/llms-full.txt` bundles the complete API and MCP tool reference in one Markdown file.
