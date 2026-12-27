@@ -1,0 +1,24 @@
+---
+name: 'Ephemeral Chat'
+description: 'Private peer-to-peer WebCrypto browser chat that runs strictly in RAM with 60-digit SAS verification, optional WebRTC encrypted group mesh, fourteen themes, and zero disk writes.'
+website: 'https://ephemeral.nexuslink.gg'
+llmsUrl: 'https://ephemeral.nexuslink.gg/llms.txt'
+llmsFullUrl: 'https://ephemeral.nexuslink.gg/llms-full.txt'
+category: 'security-identity'
+publishedAt: '2026-12-27'
+---
+
+# Ephemeral Chat
+
+Ephemeral Chat v3 is a private peer-to-peer WebCrypto chat built by Nexus Link that runs strictly in browser RAM, with zero accounts and zero disk writes.
+
+## Key Focus Areas
+
+- End-to-end encryption using X25519 key agreement (with P-256 fallback), HKDF-SHA-256 key derivation, AES-256-GCM per-message encryption, and 60-digit SAS verification
+- Zero cookies, localStorage, IndexedDB, or service workers, with mutual burn that scrubs volatile memory on exit
+- Sovereign Groups: direct browser-to-browser WebRTC encrypted full-mesh for 3 to 16 peers with offline QR pairing or self-hosted signaling
+- Single-file offline HTML distribution, SHA-256 verified desktop launchers (macOS, Linux, Windows), fourteen themes, and Esc x2 Panic Camouflage
+
+## About llms.txt Implementation
+
+The `llms.txt` file documents the cryptography stack, zero-disk architecture, desktop launcher auto-update flow, WebRTC Sovereign Groups mode, canonical app and repository links, and publisher details. The `llms-full.txt` file provides the full Markdown digest.
