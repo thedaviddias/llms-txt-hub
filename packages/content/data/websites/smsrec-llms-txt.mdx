@@ -1,0 +1,26 @@
+---
+name: 'SMSRec'
+description: 'One-time virtual numbers for SMS verification codes with prices from $0.08 and automatic refund if no SMS arrives in 20 minutes. REST API for balance, prices and activations.'
+website: 'https://smsrec.com/'
+llmsUrl: 'https://smsrec.com/llms.txt'
+llmsFullUrl: 'https://smsrec.com/llms-full.txt'
+category: 'other'
+publishedAt: '2026-12-27'
+---
+
+# SMSRec
+
+One-time virtual numbers for SMS verification codes with prices from $0.08 and automatic refund if no SMS arrives in 20 minutes. REST API for balance, prices and activations.
+
+## What SMSRec is
+
+SMSRec sells one-time virtual phone numbers for receiving SMS verification codes. Each service and country has its own price and a measured success rate shown before purchase. Orders are paid from a prepaid USD balance; if no code arrives within 20 minutes the activation is cancelled and the price returns to the balance automatically.
+
+## Developer access
+
+- **REST API**: Bearer API keys; balance, services, prices, activations, status, finish and cancel; 60 requests per minute per key; an idempotency key on every purchase so a retry never buys twice. Docs: `https://smsrec.com/api/`
+- **Python SDK**: `https://github.com/blureshot/smsrec-python`
+
+## About the llms.txt
+
+SMSRec publishes `https://smsrec.com/llms.txt` with product facts, prices for the top services and countries, API endpoints and links to the documentation, and `https://smsrec.com/llms-full.txt` with the full text of those pages.
