@@ -1,0 +1,23 @@
+---
+name: 'CheckedPromo'
+description: 'Promo codes shown only after a recent check, with the check date and method, for shoppers and AI assistants.'
+website: 'https://checkedpromo.com'
+llmsUrl: 'https://checkedpromo.com/llms.txt'
+llmsFullUrl: 'https://checkedpromo.com/llms-full.txt'
+category: 'ecommerce-retail'
+publishedAt: '2026-12-27'
+---
+
+# CheckedPromo
+
+CheckedPromo lists promo codes for hosting, eSIM and AI tools, and shows a code only while a recent check backs it. Each code carries the date and method of that check.
+
+## Key Focus Areas
+
+- Checked promo codes and deals by merchant, with the check date and method
+- Merchant pages that say plainly when no active code was found, with the last check date
+- A remote MCP server at https://checkedpromo.com/mcp (Streamable HTTP, no authentication) with the tools find_codes, get_merchant and report_result
+
+## About llms.txt Implementation
+
+CheckedPromo publishes an `llms.txt` index that links to its merchant, category and documentation pages, plus an `llms-full.txt` with every merchant that currently has a checked code or deal, including the code, discount, check date and page URL.
