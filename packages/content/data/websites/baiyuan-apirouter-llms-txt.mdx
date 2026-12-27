@@ -1,0 +1,32 @@
+---
+category: 'developer-tools'
+description: 'REST and MCP gateway for bidding data and web search. It reserves credit before a request, settles on success and releases the hold on upstream failure.'
+llmsFullUrl: 'https://apirouter.quukk.com/llms-full.txt'
+llmsUrl: 'https://apirouter.quukk.com/llms.txt'
+name: 'Baiyuan APIRouter'
+publishedAt: '2026-12-27'
+website: 'https://apirouter.quukk.com/en/'
+---
+
+# Baiyuan APIRouter
+
+Baiyuan APIRouter gives applications and AI agents access to procurement data and web search through REST APIs (`/v1/*`) and separate Streamable HTTP MCP endpoints for each service.
+
+## Hosted Streamable HTTP MCP & REST Suites
+
+- **Unified Gateway MCP** (`https://apirouter.quukk.com/mcp`): Single remote endpoint exposing all active commercial data and search tools
+- **China Bidding & Procurement Intelligence** (`https://apirouter.quukk.com/mcp/bidding`): Nationwide government and enterprise tender notices, awards, corrections, and entity profiles ([/en/services/bidding/](https://apirouter.quukk.com/en/services/bidding/))
+- **Real-Time Web Search & Extraction** (`https://apirouter.quukk.com/mcp/search`): Bilingual live web search and clean full-text webpage extraction ([/en/services/search/](https://apirouter.quukk.com/en/services/search/))
+- **Two-phase billing**: The gateway reserves credit before sending a request. It settles the charge on success and releases the hold if the upstream provider times out or returns an error.
+
+## About llms.txt
+
+The [llms.txt](https://apirouter.quukk.com/llms.txt) and [llms-full.txt](https://apirouter.quukk.com/llms-full.txt) references provide complete endpoint catalogs, MCP client configuration snippets, pricing rules, OpenAPI 3.1 schema (`/openapi.json`), `/.well-known/mcp.json`, and `Accept: text/markdown` content negotiation.
+
+## Links
+
+- [Website](https://apirouter.quukk.com/en/)
+- [API & MCP Documentation](https://apirouter.quukk.com/en/docs/)
+- [OpenAPI Schema](https://apirouter.quukk.com/openapi.json)
+- [llms.txt](https://apirouter.quukk.com/llms.txt)
+- [llms-full.txt](https://apirouter.quukk.com/llms-full.txt)
