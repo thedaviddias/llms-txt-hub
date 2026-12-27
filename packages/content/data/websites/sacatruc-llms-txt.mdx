@@ -1,6 +1,6 @@
 ---
-category: 'ecommerce-retail'
-description: 'Independent deterministic gift recommendation engine (France / FR) matching recipient profile, passions, skill level, already-owned gear, and budget.'
+category: 'international'
+description: 'A French gift finder that takes the recipient’s interests, experience, existing equipment and budget into account.'
 llmsFullUrl: 'https://sacatruc.fr/llms-full.txt'
 llmsUrl: 'https://sacatruc.fr/llms.txt'
 name: 'Sacatruc'
@@ -10,36 +10,8 @@ website: 'https://sacatruc.fr/'
 
 # Sacatruc
 
-Independent deterministic gift recommendation engine \(France / FR\) matching recipient profile, passions, skill level, already\-owned gear, and budget\.
+A French gift finder that takes the recipient’s interests, experience, existing equipment and budget into account.
 
-## Key Focus Areas
+The guides describe age filters, product categories and how the tool avoids recommending equipment the recipient already owns. Sacatruc discloses that it can receive commissions through affiliate links.
 
-- **Deterministic Gift Recommendations (France / FR)**: Independent gift discovery engine matching recipient profile, passions, skill level, already-owned gear, occasion, and budget — with zero sponsored rankings.
-- **Strict Safety & Relevance Guardrails**: Built-in hard gates for human vs. pet species isolation, age safety (`0–36 months` / no small parts or sharp tools for kids), off-season holiday filtering (`noel`, `halloween`, `saint_valentin`), and duplicate-gear avoidance for experienced recipients (`ownsBasicEquipment`).
-- **Agent-Ready & Read-Only Access**: Clean discovery files, OpenAPI 3.1 specification, public read-only JSON endpoint, and a native `stdio` MCP server for LLM integrations.
-
-## About `llms.txt` Integration
-
-Sacatruc uses `llms.txt` and `llms-full.txt` as part of its open GEO (Generative Engine Optimization) strategy so AI assistants (ChatGPT, Claude, Perplexity, Gemini) can understand the engine's deterministic rules, safety constraints, and citation guidelines instead of generating generic gift lists.
-
-- **`/llms.txt`**: Concise overview of the engine, canonical public routes, API/MCP entry points, and citation rules (`https://sacatruc.fr/llms.txt`).
-- **`/llms-full.txt`**: Extended documentation covering the taxonomy (`20` families / `300` canonical tags), safety guardrails, `19` pre-rendered gift hubs, and concrete API/MCP call examples (`https://sacatruc.fr/llms-full.txt`).
-- **`/robots.txt`**: Explicitly welcomes major AI search and indexing crawlers (`OAI-SearchBot`, `GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`) on public routes while keeping `/resultats`, `/admin`, and private `/api/` paths disallowed.
-
-## Features
-
-- **Public Read-Only API**: `GET https://sacatruc.fr/api/public/recommend` (Zod-validated, rate-limited at 30 req/min/IP, `Cache-Control: no-store`, returns up to 5 deterministic recommendations with factual explanations and safe merchant URLs).
-- **OpenAPI 3.1 Specification**: Machine-readable schema at `https://sacatruc.fr/openapi.json` documenting exact query parameters, enums, and error codes.
-- **MCP Server (`stdio`)**: Zero-dependency JSON-RPC 2.0 server exposing the read-only `recommend_gifts` tool directly wired to the deterministic engine.
-- **Pre-Rendered SEO/GEO Hubs & JSON-LD**: `19` static gift hubs under `/idees-cadeaux` enriched with `Organization`, `WebSite`, `FAQPage`, and `ItemList` structured data.
-- **Region & Language**: French (`FR`) — catalog curated for the French market (`Amazon.fr`).
-
-## How to Get Started
-
-1. **Read the discovery files**: Fetch `https://sacatruc.fr/llms.txt` (summary) or `https://sacatruc.fr/llms-full.txt` (full reference).
-2. **Load the OpenAPI 3.1 schema**: Point your agent or tool builder to `https://sacatruc.fr/openapi.json`.
-3. **Query the read-only endpoint directly**:
-
-```bash
-curl "[https://sacatruc.fr/api/public/recommend?recipient=adulte&passion=photographie&budget=50-100&ownsBasicEquipment=true](https://sacatruc.fr/api/public/recommend?recipient=adulte&passion=photographie&budget=50-100&ownsBasicEquipment=true)"
-```
+The full guide documents the read-only recommendation endpoint, including the recipient, budget and equipment filters.
