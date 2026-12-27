@@ -1,0 +1,26 @@
+---
+name: 'NPIPulse'
+description: 'US healthcare NPI lookup with an HHS-OIG LEIE exclusion check in one search, $5 verification certificates and state lists of clinics with a new NPI. REST API and MCP server.'
+website: 'https://npipulse.com/'
+llmsUrl: 'https://npipulse.com/llms.txt'
+llmsFullUrl: 'https://npipulse.com/llms-full.txt'
+category: 'data-analytics'
+publishedAt: '2026-12-27'
+---
+
+# NPIPulse
+
+US healthcare NPI lookup with an HHS-OIG LEIE exclusion check in one search, $5 verification certificates and state lists of clinics with a new NPI. REST API and MCP server.
+
+## What NPIPulse is
+
+NPIPulse checks any NPI against the CMS NPPES NPI Registry and the HHS-OIG LEIE exclusion list and shows an OIG CLEAR, OIG EXCLUDED or OIG REVIEW badge. The lookup is free without signup. A $5 one-time Verification Certificate adds contacts, license and a timestamped exclusion check as PDF and JSON with a public verify link. A $15 one-time CSV lists organizations that received an NPI in the last 90 days in one state. NPIPulse Pro is $29 a month.
+
+## Developer access
+
+- **REST API**: NPI record with OIG result, OIG check by NPI or name, new clinics by state and category, coverage; Pro keys allow 20,000 requests a day. Docs: `https://npipulse.com/npi-registry-api/`
+- **MCP server**: `https://npipulse.com/mcp` (Streamable HTTP, read only) with `lookup_npi`, `search_providers`, `check_oig_exclusion` and `new_clinics` tools
+
+## About the llms.txt
+
+NPIPulse publishes `https://npipulse.com/llms.txt` with key facts, data sources, match rules, pricing and API endpoints, and `https://npipulse.com/llms-full.txt` with the full text of the main pages.
