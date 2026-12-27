@@ -1,16 +1,16 @@
 ---
 name: 'Sirenic'
 description: 'Official French and European company data API for AI agents'
-website: 'https://api.sirenic.eu'
+website: 'https://sirenic.eu/en'
 llmsUrl: 'https://api.sirenic.eu/llms.txt'
-llmsFullUrl: 'https://api.sirenic.eu/llms-full.txt'
+llmsFullUrl: ''
 category: 'finance-fintech'
 publishedAt: '2026-12-02'
 ---
 
 # Sirenic
 
-Sirenic is a company data API for France and Europe, built for AI agents, developers and compliance teams. It reads the official registers (INSEE Sirene, INPI RNE, BODACC, VIES, official sanctions lists and the national registers of other European countries) and serves them in one response shape, through a REST API and a remote MCP server. A free API key (email, no card) gives 150 calls a month, and agents can also pay per call with x402 in USDC or EURC on Base, without an account.
+Sirenic is a company data API for France and Europe, built for AI agents, developers and compliance teams. It reads the official registers (INSEE Sirene, INPI RNE, BODACC, VIES, official sanctions lists and the national registers of other European countries) and serves them in one response shape, through a REST API and a remote MCP server. A free API key (email, no card) gives up to 150 free calls a month on eligible routes, capped at EUR 2 of value, with a shared daily limit on model-backed routes and 100 free file lines a month on the batch identity route. Agents can also pay per call with x402 in USDC or EURC on Base, without an account.
 
 ## Key Focus Areas
 
@@ -22,4 +22,4 @@ Sirenic is a company data API for France and Europe, built for AI agents, develo
 
 ## About llms.txt Implementation
 
-Sirenic's llms.txt tells an agent when to call Sirenic, how to start for free, which core routes to use and what is never charged. The llms-full.txt is the complete reference: how to use the API, what is charged, spend controls for x402 clients, every endpoint, what each response returns with examples, and data and compliance notes.
+Sirenic's llms.txt tells an agent when to call Sirenic, how to start for free, which core routes to use and what is never charged.
