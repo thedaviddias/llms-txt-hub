@@ -1,0 +1,23 @@
+---
+name: 'GunsNation'
+description: 'Compare current US dealer prices for new and used guns, with specs, price history and a recoil calculator.'
+website: 'https://gunsnation.com'
+llmsUrl: 'https://gunsnation.com/llms.txt'
+category: 'ecommerce-retail'
+publishedAt: '2026-12-27'
+---
+
+# GunsNation
+
+GunsNation is a US firearm price comparison site. It collects prices from online dealers and shows them next to specs, price history and side-by-side comparisons. It does not sell guns. It links to the dealers and may earn affiliate commissions on purchases made through those links, as its About page explains.
+
+## Key Focus Areas
+
+- Current dealer prices and price history for handguns, rifles, shotguns and black powder guns
+- Monthly price reports with median prices for the models covered in each report
+- A recoil calculator and caliber pages with recoil, weights and barrel lengths
+- A remote MCP server at https://api.gunsnation.com/api/mcp that needs no key for searching guns, reading specs and offers, listing deals and estimating recoil
+
+## About llms.txt Implementation
+
+GunsNation publishes an `llms.txt` index that links to its main tools, reports and categories. Product, model, category, brand, caliber and article pages are also served as Markdown when a client sends `Accept: text/markdown`.
