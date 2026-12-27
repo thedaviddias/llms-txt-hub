@@ -79,12 +79,13 @@ export function buildReviewCard(input: ReviewCardInput): string {
   const status = {
     failed: 'Merge failed',
     merged: 'Merged',
-    planned: 'Merge planned (dry run)',
+    planned: 'Merge planned pending final checks',
     skipped: 'Not merged'
   }[input.mergeAction.status]
   const lines = [
     REVIEW_CARD_MARKER,
     '## Submission review',
+    `PR #${input.number} · ${plain(input.submission?.name ?? input.classification.lane)}`,
     '',
     `**${status}: ${plain(input.mergeAction.reason)}**`,
     '',

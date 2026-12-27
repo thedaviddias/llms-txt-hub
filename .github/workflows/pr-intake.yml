@@ -1,27 +1,35 @@
 name: PR Intake
 
 on:
-  pull_request_target:
-    branches: ['main']
-    types: [opened, reopened, synchronize, edited, ready_for_review]
+  workflow_run:
+    workflows: ['PR Review', 'PR Metadata']
+    types: [requested]
 
 jobs:
   intake:
     name: Intake
-    if: github.repository_owner == 'thedaviddias' && startsWith(github.event.pull_request.title, 'feat(community):')
+    if: github.repository_owner == 'thedaviddias'
     permissions:
       contents: read
       issues: write
       pull-requests: write
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v6
+      - name: Checkout trusted base
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          ref: main
+          persist-credentials: false
+
+      - id: resolve
+        uses: ./.github/actions/resolve-pr
 
       - name: Install
+        if: steps.resolve.outputs.community == 'true'
         uses: ./.github/actions/install
 
       - name: Ensure managed labels exist
+        if: steps.resolve.outputs.community == 'true'
         uses: actions/github-script@v8
         with:
           script: |
@@ -126,12 +134,20 @@ jobs:
             }
 
       - name: Collect PR context
+        if: steps.resolve.outputs.community == 'true'
         id: context
+        env:
+          PR_NUMBER: ${{ steps.resolve.outputs.number }}
         uses: actions/github-script@v8
         with:
           script: |
             const fs = require('node:fs')
-            const pullRequest = context.payload.pull_request
+            const { data: pullRequest } = await github.rest.pulls.get({
+              ...context.repo, pull_number: Number(process.env.PR_NUMBER)
+            })
+            if (pullRequest.state !== 'open' || pullRequest.head.sha !== context.payload.workflow_run.head_sha) {
+              throw new Error('Pull request changed during intake')
+            }
 
             const [files, commits] = await Promise.all([
               github.paginate(github.rest.pulls.listFiles, {
@@ -170,10 +186,12 @@ jobs:
             core.setOutput('pr_number', String(pullRequest.number))
 
       - name: Classify PR
+        if: steps.resolve.outputs.community == 'true'
         id: classify
         run: pnpm exec tsx scripts/pr-triage.ts pr-context.json > classification.json
 
       - name: Sync intake labels
+        if: steps.resolve.outputs.community == 'true'
         uses: actions/github-script@v8
         env:
           CLASSIFICATION_LABELS: ${{ steps.classify.outputs.labels }}
@@ -224,6 +242,7 @@ jobs:
             }
 
       - name: Upsert intake summary
+        if: steps.resolve.outputs.community == 'true'
         uses: actions/github-script@v8
         env:
           CLASSIFICATION_SUMMARY: ${{ steps.classify.outputs.summary }}

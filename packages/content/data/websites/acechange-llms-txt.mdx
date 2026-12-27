@@ -1,0 +1,28 @@
+---
+name: 'AceChange'
+description: 'Anonymous crypto swaps without an account or ID. 1,900+ cryptocurrencies on 130+ networks, with an API and MCP server for AI agents.'
+website: 'https://www.acechange.io/'
+llmsUrl: 'https://www.acechange.io/llms.txt'
+llmsFullUrl: 'https://www.acechange.io/llms-full.txt'
+category: 'finance-fintech'
+publishedAt: '2026-12-26'
+---
+
+# AceChange
+
+AceChange swaps one cryptocurrency for another. You choose the pair, enter the wallet address that receives your coins and send the deposit. There is no account to open and no ID to upload. The service has been online since 2019.
+
+## Which file to use
+
+- [llms.txt](https://www.acechange.io/llms.txt) is the short map: what the service does, the main pages, the guides and the endpoints for AI agents.
+- [llms-full.txt](https://www.acechange.io/llms-full.txt) holds the full text of the main guides, fee details and a longer FAQ, so an assistant can answer without opening each page.
+
+## What an assistant can answer from it
+
+- Which coins and networks can be swapped, and why the network has to match the receiving address.
+- How long a swap takes. USDT, SOL and ETH usually finish in about 5 minutes. Bitcoin and Monero can take 45 minutes to 3 hours.
+- What a fixed and a floating rate mean, and that the fee is already included in the rate shown.
+
+## For AI agents
+
+Agents can use the same swaps through a REST API, a remote MCP server and open-source SDKs for Python and TypeScript. The agent keeps its own private keys. The [agent documentation](https://www.acechange.io/ai-agent-docs/) lists every endpoint and tool.

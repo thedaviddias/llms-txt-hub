@@ -1,7 +1,9 @@
 name: Label PRs
 
 on:
-  - pull_request_target
+  workflow_run:
+    workflows: ['PR Review', 'PR Metadata']
+    types: [requested]
 
 jobs:
   triage:
@@ -13,7 +15,17 @@ jobs:
 
     if: github.repository_owner == 'thedaviddias'
     steps:
+      - name: Checkout trusted base
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          ref: main
+          persist-credentials: false
+
+      - id: resolve
+        uses: ./.github/actions/resolve-pr
+
       - name: Ensure managed labels exist
+        if: steps.resolve.outputs.number != ''
         uses: actions/github-script@v8
         with:
           script: |
@@ -118,6 +130,8 @@ jobs:
             }
 
       - uses: actions/labeler@v6
+        if: steps.resolve.outputs.number != ''
         with:
           repo-token: "${{ secrets.GITHUB_TOKEN }}"
+          pr-number: ${{ steps.resolve.outputs.number }}
           sync-labels: true

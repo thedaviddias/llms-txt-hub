@@ -1,0 +1,32 @@
+---
+category: 'developer-tools'
+description: 'Pytml runs Python in the browser using Pyodide or MicroPython, with helpers for building interfaces and games in HTML.'
+llmsFullUrl: 'https://pytml.js.org/llms-full.txt'
+llmsUrl: 'https://pytml.js.org/llms.txt'
+name: 'Pytml 2.7'
+publishedAt: '2026-12-21'
+website: 'https://pytml.js.org/'
+---
+
+# Pytml 2.7
+
+Pytml runs Python in the browser using Pyodide or MicroPython, with helpers for building interfaces and games in HTML.
+
+The index introduces setup and runtime selection. The extended reference includes event handlers, background workers, local file handling and the Game Kit. The example below binds a button to a Python function.
+
+## Getting Started
+
+Add one script tag to any HTML file:
+
+```html
+<script src="https://pytml.js.org/pytml.min.js"></script>
+<py>
+  <txt id="name">Your name</txt>
+  <btn id="go">Greet</btn>
+  <out id="msg"></out>
+
+  @on(go)
+  def greet():
+      say(f"Hello, {name.value.strip() or 'world'}!", to=msg)
+</py>
+```

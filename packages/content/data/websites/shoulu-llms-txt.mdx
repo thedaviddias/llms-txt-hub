@@ -1,0 +1,23 @@
+---
+category: 'developer-tools'
+description: 'Google fast indexing & technical SEO platform (no GSC required) with 4 free diagnostic tools, Markdown content negotiation, OpenAPI 3.1, and a zero-auth 9-tool MCP server.'
+llmsFullUrl: 'https://shoulu.co/llms-full.txt'
+llmsUrl: 'https://shoulu.co/llms.txt'
+name: 'Shoulu'
+publishedAt: '2026-12-15'
+website: 'https://shoulu.co'
+---
+
+# Shoulu
+
+Shoulu is a bilingual (English and Simplified Chinese) Google fast indexing and technical SEO platform built for SEO engineers, indie developers, e-commerce teams, and link-building agencies.
+
+## Key Focus Areas
+
+- **No-GSC Google Fast Indexing**: Submit new pages, programmatic e-commerce SKUs, and third-party backlinks via dashboard or idempotent REST API (`POST https://api.shoulu.co/v1/urls`) without Search Console ownership.
+- **Free Technical SEO Tools**: Four zero-login tools — RFC 9309 `robots.txt` tester, live page indexability checker, XML sitemap extractor, and Google index checker.
+- **Zero-Auth MCP Server (`co.shoulu/shoulu`)**: Streamable HTTP MCP endpoint at `https://api.shoulu.co/mcp` exposing 9 read-only technical SEO & indexing tools, 2 resources, and 2 prompts.
+
+## About llms.txt Implementation
+
+Shoulu provides both `/llms.txt` (structured index across product facts, pricing, API docs, comparisons, and guides) and `/llms-full.txt` (complete bilingual corpus), alongside `/ai-info`, `Accept: text/markdown` content negotiation with `X-Markdown-Tokens`, OpenAPI 3.1 (`/openapi.json`), and RFC 9727 API Catalog (`/.well-known/api-catalog`).

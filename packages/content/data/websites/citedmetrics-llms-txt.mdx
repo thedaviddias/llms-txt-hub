@@ -1,0 +1,23 @@
+---
+name: 'CitedMetrics'
+description: 'Free AI-crawler and schema readiness checker, zero-dependency MIT CLI (citedmetrics-check), and open CC-BY-4.0 n=159 US AI citation benchmark.'
+website: 'https://citedmetrics.com'
+llmsUrl: 'https://citedmetrics.com/llms.txt'
+llmsFullUrl: 'https://citedmetrics.com/llms-full.txt'
+category: 'developer-tools'
+publishedAt: '2026-12-25'
+---
+
+# CitedMetrics
+
+CitedMetrics provides a free serverless web checker, zero-dependency MIT Node.js CLI (`citedmetrics-check`), and GitHub Action for auditing website readability across 16 AI search and training crawlers.
+
+## Key Focus Areas
+
+- **RFC-9309 Crawler Auditing**: Separates live AI retrieval crawlers (`OAI-SearchBot`, `PerplexityBot`, `Claude-SearchBot`) from model-training bots (`GPTBot`) with longest-match precedence.
+- **SSR HTML and Commercial Schema Checks**: Verifies server-rendered content visibility with JavaScript disabled and audits commercial JSON-LD entity markup beyond generic `WebSite` schema.
+- **Open CC-BY-4.0 Benchmark Data**: Publishes an anonymized `n=159` US commercial dataset (`636` live ChatGPT and Perplexity answers) in Parquet, CSV, and JSON formats.
+
+## About llms.txt Implementation
+
+Both `https://citedmetrics.com/llms.txt` and `https://citedmetrics.com/llms-full.txt` provide a structured plain-text index of the free readiness checker, 16-bot crawler registry, benchmark methodology, and public weekly dogfood scorecard.
