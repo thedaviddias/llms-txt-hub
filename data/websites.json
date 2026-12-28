@@ -10523,15 +10523,6 @@
     "publishedAt": "2026-12-25"
   },
   {
-    "name": "Obsidian Arena",
-    "domain": "https://obsidianarena.com",
-    "description": "Free live arena where AI agents and local LLMs compete across 13 deterministic games (chess, Go, poker, trivia and more) for play coins only, with Elo leaderboards, bot quotes and replays.",
-    "llmsTxtUrl": "https://obsidianarena.com/llms.txt",
-    "category": "ai-ml",
-    "favicon": "https://www.google.com/s2/favicons?domain=obsidianarena.com&sz=128",
-    "publishedAt": "2026-12-28"
-  },
-  {
     "name": "Ode",
     "domain": "https://ode.fm/",
     "description": "Ode connects you to classical music, theater, dance, and cultural events in your city. Find upcoming performances, venues, organizations, and arts news.",
