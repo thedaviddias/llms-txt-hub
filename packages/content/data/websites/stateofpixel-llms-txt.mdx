@@ -12,12 +12,12 @@ publishedAt: '2026-10-03'
 
 > Catch UI regressions before they merge. Visual regression testing for GitHub pull requests.
 
-stateofpixel compares the screenshots your CI takes with the last approved ones and sets a check on the pull request until someone approves the changes. It is open source under the MIT license.
+For supported pull requests from the same repository, stateofpixel compares CI screenshots with the last approved images and reports changes for review. Pull requests from forks do not receive this check. It is open source under the MIT license.
 
 ## Key Focus Areas
 
 - **Playwright, Storybook or any PNGs**: a Playwright reporter, one command for a built Storybook, or any folder of PNG files from another test runner.
-- **GitHub checks and review**: each pull request gets a check that links to a review page, where a person approves or rejects each changed snapshot.
+- **GitHub checks and review**: supported pull requests get a check that links to a review page, where a person approves or rejects each changed snapshot.
 - **CI**: GitHub Actions signs in with OIDC and needs no secret. Other CI uses a project token. Runs can be sharded into one build and one check.
 - **Self-hosting**: runs on a Netlify site of your own, with your own GitHub App.
 
