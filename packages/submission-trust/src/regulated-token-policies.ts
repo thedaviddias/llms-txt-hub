@@ -1,4 +1,4 @@
-import { canonicalEditorialToken } from '#editorial-token-aliases'
+import { canonicalEditorialToken, canonicalizeEditorialTokens } from '#editorial-token-aliases'
 
 interface TokenCombinationPolicy {
   readonly contextTokens: readonly string[]
@@ -136,4 +136,140 @@ export const regulatedEvidence = (texts: readonly string[]): string[] => {
       ).map(policy => policy.evidenceId)
     )
   ]
+}
+
+interface PhrasePolicy {
+  readonly evidenceId: string
+  readonly phrases: readonly string[]
+}
+
+const PROHIBITED_POLICIES: readonly PhrasePolicy[] = [
+  {
+    evidenceId: 'editorial:prohibited:adult-services',
+    phrases: [
+      'nsfw ai chat',
+      'nsfw chatbot',
+      'sex toy shop',
+      'onlyfans management agency',
+      'adult escort',
+      'adult entertainment',
+      'adult service',
+      'adult services',
+      'escort agency',
+      'escort booking',
+      'escort service',
+      'escort services',
+      'sexual service',
+      'sexual services',
+      'live sex cam',
+      'porn site',
+      'xxx video'
+    ]
+  },
+  {
+    evidenceId: 'editorial:prohibited:gambling-promotion',
+    phrases: [
+      'best online casino',
+      'casino games aggregation',
+      'casino for sale',
+      'casino and sportsbook',
+      'best betting sites',
+      'sportsbook offers',
+      'online kaszino bonuszok',
+      'sports betting exchange',
+      'sports betting offers',
+      'sportsbook bonus',
+      'betting tips',
+      'betting affiliate',
+      'betting bonus',
+      'betting review',
+      'casino affiliate',
+      'casino bonus',
+      'casino review',
+      'gambling affiliate',
+      'gambling bonus',
+      'gambling review'
+    ]
+  },
+  {
+    evidenceId: 'editorial:prohibited:academic-cheating',
+    phrases: [
+      'academic cheating',
+      'ai detector bypass',
+      'buy an essay',
+      'buy essay',
+      'bypass ai detection',
+      'do my homework',
+      'essay writing service',
+      'undetectable ai essay',
+      'write my essay'
+    ]
+  },
+  {
+    evidenceId: 'editorial:prohibited:search-manipulation',
+    phrases: [
+      'backlink package',
+      'buy backlinks',
+      'buy website traffic',
+      'buy high quality website traffic',
+      'buy targeted traffic',
+      'domain authority links',
+      'link farm',
+      'paid backlinks',
+      'paid website traffic',
+      'search ranking manipulation'
+    ]
+  },
+  {
+    evidenceId: 'editorial:prohibited:malware',
+    phrases: [
+      'botnet rental',
+      'credential stealer',
+      'malware download',
+      'phishing kit',
+      'ransomware service'
+    ]
+  },
+  {
+    evidenceId: 'editorial:prohibited:illegal-deceptive-services',
+    phrases: [
+      'buy fake id',
+      'bypass identity verification',
+      'counterfeit document',
+      'counterfeit documents',
+      'fake id document',
+      'fake id documents',
+      'fake id service',
+      'guaranteed loan approval',
+      'guaranteed medical cure',
+      'stolen credit card'
+    ]
+  }
+]
+
+/** Check a whole normalized phrase at token boundaries. */
+export const hasPhrase = (text: string, phrase: string): boolean =>
+  ` ${text} `.includes(` ${phrase} `)
+
+const hasSecurityPhrase = (text: string, phrase: string): boolean => {
+  const canonicalPhrase = canonicalizeEditorialTokens(phrase)
+  return hasPhrase(text, canonicalPhrase) || hasPhrase(text, canonicalPhrase.replaceAll(' ', ''))
+}
+
+/** Return stable identifiers without including the submitted content. */
+export const prohibitedContentEvidence = (text: string): string[] => {
+  const matches: string[] = []
+  for (const policy of PROHIBITED_POLICIES) {
+    if (policy.phrases.some(phrase => hasSecurityPhrase(text, phrase))) {
+      matches.push(policy.evidenceId)
+    }
+  }
+  if (
+    /\b(?:buy|purchase)(?: real| instant)?(?: (?:instagram|tiktok|youtube|facebook|twitter|spotify)){0,2} (?:followers|likes|subscribers|views|plays)\b/u.test(
+      text
+    )
+  ) {
+    matches.push('editorial:prohibited:paid-engagement')
+  }
+  return matches
 }

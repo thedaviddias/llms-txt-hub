@@ -1,0 +1,23 @@
+---
+name: 'SafeCLI'
+description: 'Public website checks for release owners. Compare a deployment time with the last observed DNS, website entry and sign-in steps.'
+website: 'https://safecli.org/'
+llmsUrl: 'https://safecli.org/llms.txt'
+llmsFullUrl: 'https://safecli.org/llms-full.txt'
+category: 'developer-tools'
+priority: 'medium'
+publishedAt: '2026-12-26'
+---
+
+# SafeCLI
+
+A release finishes at 14:32 UTC. A website report opened at 14:35 was actually collected at 14:29. The earlier report is a useful baseline. The release owner still needs an observation after deployment.
+
+## Which file to use
+
+- [llms.txt](https://safecli.org/llms.txt) lists the hosted MCP tools, client setup and machine-readable interface descriptions. The public website tool accepts a single public hostname.
+- [llms-full.txt](https://safecli.org/llms-full.txt) describes the checks and their limits. It explains which steps require evidence from the site owner.
+
+## Reading a report
+
+Compare the observation time with the deployment time. Identify the last verified step and the next step that needs a test. For example, reaching a published sign-in page leaves account access unverified. See the [agent guide](https://safecli.org/agents.md) for inputs and authorization.

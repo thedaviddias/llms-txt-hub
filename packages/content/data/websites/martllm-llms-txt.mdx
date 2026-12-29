@@ -1,0 +1,23 @@
+---
+name: 'MartLLM'
+description: 'One API key for video, image, music, speech, 3D and text models, with an MCP server for AI assistants and agents.'
+website: 'https://martllm.com/docs'
+llmsUrl: 'https://martllm.com/llms.txt'
+llmsFullUrl: 'https://martllm.com/llms-full.txt'
+category: 'ai-ml'
+publishedAt: '2026-12-26'
+---
+
+# MartLLM
+
+MartLLM is one OpenAI- and Anthropic-compatible API key for video, image, music, speech, 3D and text models, paid from a prepaid balance.
+
+## Key Focus Areas
+
+- **Media generation API**: Text-to-video, image-to-video, image generation and editing, music, speech and 3D through one base URL (`https://api.martllm.com/v1`).
+- **Free dry runs**: Any media request sent with `"validate": true` returns its price and the corrected request without making or charging anything; `max_cost` caps a request's price.
+- **MCP server**: A keyless, read-only price server at `https://api.martllm.com/mcp/public`, and a signed-in server at `https://api.martllm.com/mcp/connect` for chat apps that sign in with OAuth.
+
+## About llms.txt Implementation
+
+MartLLM's `llms.txt` opens with a step-by-step guide for AI agents (pick a model from the live list, dry run, submit, poll, download), then links to every model's own Markdown spec, the error codes, the OpenAPI file and the MCP setup. `llms-full.txt` holds the full reference in one file.

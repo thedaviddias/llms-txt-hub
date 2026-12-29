@@ -1,0 +1,28 @@
+---
+category: 'international'
+description: 'JobUnikat turns your Master Profile and any job description into a tailored, ATS-readable CV and cover letter. EU-hosted in Frankfurt, no subscription.'
+llmsFullUrl: ''
+llmsUrl: 'https://jobunikat.de/llms.txt'
+name: 'JobUnikat'
+publishedAt: '2026-12-26'
+website: 'https://jobunikat.de/'
+---
+
+# JobUnikat
+
+JobUnikat turns your Master Profile and any job description into a tailored, ATS\-readable CV and cover letter\. EU\-hosted in Frankfurt, no subscription\.
+
+# JobUnikat
+
+JobUnikat turns your Master Profile and any job description into a tailored, ATS-readable CV and cover letter. EU-hosted in Frankfurt, no subscription.
+
+## Key Focus Areas
+
+- **AI Integration**: JobUnikat uses AI for interactive Gap Analysis against real job descriptions and for tailoring CVs and cover letters from a structured Master Profile, without inventing experience.
+- **API Documentation**: Documents the public agent search endpoint (`https://jobunikat.de/.well-known/search?q={query}` with optional `locale=de|en` and `limit=1-10`), which returns Markdown with ranked passages and canonical URLs, alongside structured links to core pages and guides.
+- **Developer Tools**: Built around a Typst PDF engine that renders structured profile data into clean, single-layer, ATS-readable PDFs, paired with a Markdown search endpoint for AI agents and language models.
+- **Data Processing**: Combines a user's structured Master Profile (Single Source of Truth) with job descriptions (including URL import) to run Gap Analysis and generate tailored PDFs. User profile and application data are stored in Supabase (Auth and PostgreSQL) in Frankfurt (`eu-central-1`, EU), with full data export and account deletion support.
+
+## About llms.txt Implementation
+
+Our `llms.txt` file (`https://jobunikat.de/llms.txt`) gives language models and AI agents a clear, structured overview of JobUnikat, including what the platform does and does not do, transparent one-time pass pricing (no subscriptions), EU/Frankfurt data hosting details, and categorized German and English links to core pages and ATS/career guides. It also documents the `/.well-known/search` endpoint so agents can retrieve ranked Markdown passages and canonical URLs directly.

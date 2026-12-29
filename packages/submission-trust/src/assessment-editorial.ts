@@ -1,6 +1,7 @@
-import type { EditorialPolicyResult } from '#editorial-policy'
+import { SUBMISSION_MAX_REDIRECTS, SUBMISSION_POLICY_VERSION } from '#constants'
+import { type EditorialPolicyResult, isExcludedDirectoryUrl } from '#editorial-policy'
 import { sanitizeAssessmentEvidenceDetails } from '#evidence'
-import type { AssessmentEvidence } from '#types'
+import type { AssessmentEvidence, ResourceInspectionResult, SubmissionAssessment } from '#types'
 
 const MANUAL_MESSAGE =
   'Your submission is safe to review, but one or more directory guidelines need a maintainer decision.'
@@ -71,3 +72,24 @@ export const createEditorialOutcome = (
       }
   }
 }
+
+/** Reject an excluded host with the current policy version and no submitted URLs. */
+export const excludedHostDecision = (now: Date): SubmissionAssessment => ({
+  ...createEditorialOutcome({
+    decision: 'reject',
+    evidenceIds: ['editorial:prohibited:excluded-host'],
+    reasonCode: 'prohibited_content'
+  }),
+  checkedAt: now.toISOString(),
+  policyVersion: SUBMISSION_POLICY_VERSION
+})
+
+/** Check only the bounded redirect chain and the final destination. */
+export const hasExcludedDestination = (result: ResourceInspectionResult): boolean =>
+  Boolean(
+    result?.ok &&
+      (isExcludedDirectoryUrl(result.resource.finalUrl) ||
+        result.resource.redirectUrls
+          .slice(0, SUBMISSION_MAX_REDIRECTS)
+          .some(isExcludedDirectoryUrl))
+  )

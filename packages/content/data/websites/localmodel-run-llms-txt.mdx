@@ -1,0 +1,23 @@
+---
+name: 'localmodel.run'
+description: 'Free API and site that tells you whether a device can run a given local AI model, with an estimate of the memory it needs.'
+website: 'https://localmodel.run'
+llmsUrl: 'https://localmodel.run/llms.txt'
+llmsFullUrl: 'https://localmodel.run/llms-full.txt'
+category: 'developer-tools'
+publishedAt: '2026-07-10'
+---
+
+# localmodel.run
+
+localmodel.run is a free reference for which AI models run on which Macs, PCs and phones. It covers text, image, video and audio models. Model file sizes come from Ollama and HuggingFace. For text models, the memory needed while running is an estimate, worked out from file size and context length.
+
+## Key Focus Areas
+
+- Device fit checks - whether a model runs on a given device, and at which quantization
+- Sourced inputs, estimated results - each model and device entry links its sources, and runtime memory for text models is labelled as an estimate
+- Open JSON API - no key needed, callable from the browser, described by an OpenAPI 3.1 spec at /api/openapi.json
+
+## About llms.txt Implementation
+
+llms.txt lists every tracked model with its size or memory need and a link to its page, so an agent can answer "can I run X locally?" without scraping the site. llms-full.txt adds the full dataset behind it: quantization sizes, memory estimates, devices and sources.

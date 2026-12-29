@@ -1,9 +1,11 @@
 import fs from 'node:fs'
 import path from 'node:path'
+import { violatesDirectoryPolicy } from '@thedaviddias/submission-trust/editorial-policy'
 import matter from 'gray-matter'
 
 interface WebsiteEntry {
   file: string
+  body: string
   name: string
   description: string
   website: string
@@ -80,10 +82,11 @@ function getEntries(): WebsiteEntry[] {
   return files.map(file => {
     const filePath = path.join(websitesDirectory, file)
     const content = fs.readFileSync(filePath, 'utf8')
-    const { data } = matter(content)
+    const { data, content: body } = matter(content)
 
     return {
       file,
+      body,
       name: String(data.name || ''),
       description: String(data.description || ''),
       website: String(data.website || ''),
@@ -132,6 +135,10 @@ function validateEntries(entries: WebsiteEntry[], warnDescriptions: boolean) {
   const llmsUrlToFiles = new Map<string, string[]>()
 
   for (const entry of entries) {
+    if (violatesDirectoryPolicy(entry, entry.body)) {
+      errors.push(`${entry.file}: listing violates the directory content policy`)
+    }
+
     if (!fileNamePattern.test(entry.file)) {
       errors.push(`${entry.file}: filename must end with -llms-txt.mdx`)
     }
