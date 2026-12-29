@@ -2337,16 +2337,6 @@
     "category": "developer-tools"
   },
   {
-    "slug": "fantasy-sports-app-development-company",
-    "webSlug": "fantasy-sports-app-llms-txt",
-    "name": "Fantasy Sports App Development Company",
-    "domain": "https://www.vinfotech.com/",
-    "description": "Vinfotech specializes in custom software development for fantasy sports, iGaming, opinion trading platforms, and fan engagement solutions.",
-    "llmsTxtUrl": "https://www.vinfotech.com/llms.txt",
-    "llmsFullTxtUrl": "https://www.vinfotech.com/llms-full.txt",
-    "category": "developer-tools"
-  },
-  {
     "slug": "farcaster-miniapps",
     "webSlug": "farcaster-miniapps-llms-txt",
     "name": "Farcaster MiniApps",
@@ -2611,15 +2601,6 @@
     "domain": "https://outscal.com",
     "description": "Outscal is a platform for game developers who want a job in the gaming industry or want to learn game development.",
     "llmsTxtUrl": "https://outscal.com/llms.txt",
-    "category": "developer-tools"
-  },
-  {
-    "slug": "gaminator",
-    "webSlug": "gaminator-llms-txt",
-    "name": "Gaminator",
-    "domain": "https://www.gamsystem.org",
-    "description": "Buy Gaminator gaming system for online casino. Special offer! The original Gaminator series with a wide range of the most addictive and generous games. Here you can play online casino Gaminators in trial mode (for fun) and for real money to get the impressive cash prizes!",
-    "llmsTxtUrl": "https://www.gamsystem.org/llms.txt",
     "category": "developer-tools"
   },
   {
@@ -2978,15 +2959,6 @@
     "domain": "https://htmly.com.br",
     "description": "Hospedagem grátis de sites HTML criados com ChatGPT, Claude e outras IAs. Publique em segundos com URL própria, HTTPS e CDN.",
     "llmsTxtUrl": "https://htmly.com.br/llms.txt",
-    "category": "developer-tools"
-  },
-  {
-    "slug": "hub88",
-    "webSlug": "hub88-llms-txt",
-    "name": "Hub88",
-    "domain": "https://hub88.io",
-    "description": "Hub88 offers the fastest casino games aggregation with a simple API for quick, secure, and seamless integration. See our leaderboard for top-speed integrations!",
-    "llmsTxtUrl": "https://docs.hub88.io/llms.txt",
     "category": "developer-tools"
   },
   {
