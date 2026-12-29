@@ -1,0 +1,24 @@
+---
+category: 'developer-tools'
+description: 'Read-only Rust CLI that audits local Claude Code and Codex session logs for secret exposure, destructive commands, external network calls, and risky permissions with zero writes or telemetry.'
+llmsFullUrl: 'https://whereisdw.github.io/ward/llms-full.txt'
+llmsUrl: 'https://whereisdw.github.io/ward/llms.txt'
+name: 'ward'
+publishedAt: '2026-12-29'
+website: 'https://whereisdw.github.io/ward/'
+---
+
+# ward
+
+Read-only Rust CLI that audits local Claude Code and Codex session logs on your machine for secret exposure, destructive shell commands, external network calls, and overly broad permission configs—with zero writes, zero network calls, and zero telemetry.
+
+## Key Focus Areas
+
+- Local read-only audit (`ward audit`) of Claude Code (`~/.claude/projects`) and Codex (`~/.codex/sessions`) JSONL logs
+- Secret-pattern detection with automatic `[masked]` redaction in output (never prints raw tokens or keys)
+- Destructive command, external network call, and `settings.local.json` wildcard permission findings
+- Distribution via Homebrew (`brew install whereisdw/ward/ward`), Cargo (`crates.io`), Aqua/mise, Claude Code & Codex plugins, and Raycast Store
+
+## About llms.txt Implementation
+
+The `llms.txt` and `llms-full.txt` files provide canonical installation methods, CLI flags, read-only privacy guarantees, Raycast/plugin integration guides, and documentation index for `ward`.
