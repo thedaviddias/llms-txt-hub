@@ -1,0 +1,33 @@
+---
+name: 'AIVoiceDB'
+description: 'Look up ElevenLabs voice IDs, find replacements for Default voices that expire December 31, 2026, and compare measured speaking rates.'
+website: 'https://aivoicedb.com/'
+llmsUrl: 'https://aivoicedb.com/llms.txt'
+llmsFullUrl: 'https://aivoicedb.com/llms-full.txt'
+category: 'ai-ml'
+publishedAt: '2026-12-29'
+---
+
+# AIVoiceDB
+
+AIVoiceDB is an independent directory of ElevenLabs voice IDs. It shows what happens to 54 old IDs, which voice ElevenLabs lists in their place, and how fast 16 Voice Library voices speak.
+
+## For AI assistants
+
+- **MCP server:** `https://aivoicedb.com/mcp` (Streamable HTTP, seven read-only tools, no key)
+- **Look up one old ID:** `https://aivoicedb.com/fix/VOICE_ID.md`
+- [Agent skills on GitHub](https://github.com/aivoicedb/skills)
+
+## Machine-readable sources
+
+- [llms.txt](https://aivoicedb.com/llms.txt): tools, platform guides and voices
+- [llms-full.txt](https://aivoicedb.com/llms-full.txt): the full catalog and migration index
+- [Replacement data](https://aivoicedb.com/dec-31.json) and [voice data](https://aivoicedb.com/voices.json) as JSON
+- [OpenAPI description](https://aivoicedb.com/openapi.json)
+
+## Free tools
+
+- [Fix voice_not_found](https://aivoicedb.com/voice-not-found)
+- [Scan a config for old IDs](https://aivoicedb.com/scanner), in the browser
+
+AIVoiceDB is not affiliated with ElevenLabs. It creates and promotes some catalog voices and may earn rewards when you use those voices.
