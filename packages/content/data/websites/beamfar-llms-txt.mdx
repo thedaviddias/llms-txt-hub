@@ -1,0 +1,42 @@
+---
+name: 'Beamfar'
+description: 'Website monitoring from the EU: why a site went down and what changed just before. A read-only MCP server, and a check of any website without an account.'
+website: 'https://beamfar.com/'
+llmsUrl: 'https://beamfar.com/llms.txt'
+llmsFullUrl: 'https://beamfar.com/llms-full.txt'
+category: 'developer-tools'
+publishedAt: '2026-12-29'
+---
+
+# Beamfar
+
+Beamfar watches websites from outside, from two regions in the EU (Germany and Finland), and tells you what broke and what changed just before it: DNS records, the SSL certificate, redirects, deploys, or a page that search engines may no longer show.
+
+## For AI assistants
+
+- **Check any website without an account:** `https://api.beamfar.com/mcp/check` (MCP over Streamable HTTP, nine read-only tools)
+- **Ask about the websites you watch:** `https://api.beamfar.com/mcp` (17 read-only tools, OAuth 2.1 or a read-only API key)
+- [Set-up for each assistant](https://beamfar.com/mcp-server)
+- [Plugins and skills on GitHub](https://github.com/Beamfar/integrations)
+
+## Machine-readable sources
+
+- [llms.txt](https://beamfar.com/llms.txt): what Beamfar is, its pages, plans and tools
+- [llms-full.txt](https://beamfar.com/llms-full.txt): the same with the text of the main pages
+- [pricing.md](https://beamfar.com/pricing.md): the plans as plain text
+- [OpenAPI description](https://app.beamfar.com/api/v1/openapi.json) of the REST API
+
+## Free tools
+
+- [Free check of one website](https://beamfar.com/scan)
+- [All free tools](https://beamfar.com/tools), without an account
+
+## Pricing
+
+Paid prices are per month and exclude VAT. The MCP server only reads, on every plan.
+
+- **Free (€0, no card):** 1 site, checked every 5 minutes
+- **Solo (€19):** 10 sites, checked every minute
+- **Team (€59):** 40 sites, checked every 30 seconds
+- **Agency (€149):** 100 sites
+- **Agency Plus (€249):** 200 sites
