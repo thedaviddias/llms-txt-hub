@@ -1,0 +1,27 @@
+---
+name: 'Pathmint'
+description: 'Pre-payment checks for AI agents that pay x402 endpoints: ping a paid URL to see if it is live or a ghost listing, compare the listed price with the live 402 price, and see outside USDC payments to the seller. Paid per call with x402 USDC on Base.'
+website: 'https://pathmint.edge.report/'
+llmsUrl: 'https://pathmint.edge.report/llms.txt'
+llmsFullUrl: ''
+category: 'finance-fintech'
+publishedAt: '2026-12-29'
+---
+
+# Pathmint
+
+Pathmint helps an AI agent check an x402 seller before it pays. It is available as a REST API with an OpenAPI spec and as a remote MCP server at `https://pathmint.edge.report/mcp`.
+
+## Endpoints
+
+- `GET /v1/ping?url=` ($0.01): live or dead (ghost listing) check for an x402 resource URL.
+- `GET /v1/listing-check?url=` ($0.02): listed price versus the live 402 price, and whether the payee is one wallet.
+- `GET /v1/seller-payments?url=` ($0.02): outside USDC paid to that payTo, with self-traffic removed.
+- `POST /v1/paths/x402-pay-clearance/compile` ($0.25): CLEAR, CAUTION or ABORT for a payTo before sending USDC.
+
+## Links
+
+- llms.txt: https://pathmint.edge.report/llms.txt
+- OpenAPI: https://pathmint.edge.report/openapi.json
+- Site: https://pathmint.edge.report/?ref=llmstxthub
+- Catalog (free): https://pathmint.edge.report/v1/catalog

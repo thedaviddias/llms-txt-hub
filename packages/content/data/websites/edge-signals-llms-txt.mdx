@@ -1,0 +1,29 @@
+---
+name: 'Edge Signals'
+description: 'Pay-per-call crypto and on-chain data API and remote MCP server for AI agents: live EVM gas fees, token risk and graded token verdicts, wallet balances, token prices, price history, crypto news and funding signals. Paid per call with x402 USDC on Base, no API key.'
+website: 'https://signals.edge.report/'
+llmsUrl: 'https://signals.edge.report/llms.txt'
+llmsFullUrl: ''
+category: 'finance-fintech'
+publishedAt: '2026-12-29'
+---
+
+# Edge Signals
+
+Edge Signals sells live crypto and on-chain data to AI agents, paid per call with x402 (USDC on Base). It is available as a REST API with an OpenAPI spec and as a remote MCP server at `https://signals.edge.report/mcp`.
+
+## Endpoints
+
+- `GET /v1/gas` ($0.001): live gas fee snapshot for Base before submitting an EVM transaction.
+- `GET /v1/gas/multi` ($0.003): gas across Base, Ethereum, Arbitrum and Optimism.
+- `GET /v1/token-verdict` ($0.01): graded token due diligence, letter grade A-F and SAFE, CAUTION or AVOID band.
+- `GET /v1/token-risk` ($0.001): honeypot, tax and owner-power flags for an ERC-20.
+- `GET /v1/trade/preflight` ($0.05): gas, token verdict and wallet readiness in one call.
+
+## Links
+
+- llms.txt: https://signals.edge.report/llms.txt
+- OpenAPI: https://signals.edge.report/openapi.json
+- Site: https://signals.edge.report/?ref=llmstxthub
+- Catalog (free): https://signals.edge.report/v1/catalog
+- Agent Skills and framework kits: https://github.com/konstantinbozukov/x402-edge-skills
