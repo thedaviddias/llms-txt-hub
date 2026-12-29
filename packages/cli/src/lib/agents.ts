@@ -8,7 +8,7 @@ import {
   unlinkSync
 } from 'node:fs'
 import { homedir } from 'node:os'
-import { dirname, join, relative, resolve } from 'node:path'
+import { dirname, join, relative, resolve, sep } from 'node:path'
 
 export interface AgentConfig {
   name: string
@@ -55,7 +55,8 @@ export function sanitizeSlug(slug: string): string {
 export function assertPathContainment(fullPath: string, parentDir: string): void {
   const resolved = resolve(fullPath)
   const expectedParent = resolve(parentDir)
-  if (!resolved.startsWith(`${expectedParent}/`)) {
+  // Use the platform separator so valid child paths also pass on Windows
+  if (!resolved.startsWith(`${expectedParent}${sep}`)) {
     throw new Error(`Path traversal detected: "${fullPath}" escapes "${parentDir}"`)
   }
 }

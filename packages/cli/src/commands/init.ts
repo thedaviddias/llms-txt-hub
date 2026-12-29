@@ -18,6 +18,7 @@ import { fetchLlmsTxt } from '../lib/fetcher.js'
 import { addEntry } from '../lib/lockfile.js'
 import * as logger from '../lib/logger.js'
 import { getAllEntries, loadRegistry, searchRegistry } from '../lib/registry.js'
+import { findInstalledSlug } from '../lib/renamed-slugs.js'
 import { installToAgents, isInstalled } from '../lib/storage.js'
 import { track } from '../lib/telemetry.js'
 import type { DetectedMatch, RegistryEntry } from '../types/index.js'
@@ -234,6 +235,18 @@ async function searchByName(projectDir: string, depSlugs: Set<string>): Promise<
 }
 
 /**
+ * Whether an entry is installed, including a renamed listing kept under its old slug.
+ */
+function isEntryInstalled(projectDir: string, slug: string): boolean {
+  return (
+    findInstalledSlug({
+      slug,
+      isInstalled: candidate => isInstalled({ projectDir, slug: candidate })
+    }) !== undefined
+  )
+}
+
+/**
  * Show a multiselect list and return chosen entries.
  */
 async function pickFromList(
@@ -242,7 +255,7 @@ async function pickFromList(
   depSlugs: Set<string>
 ): Promise<RegistryEntry[]> {
   const optionsList = entries.map(entry => {
-    const already = isInstalled({ projectDir, slug: entry.slug })
+    const already = isEntryInstalled(projectDir, entry.slug)
     const isDep = depSlugs.has(entry.slug)
     const hints: string[] = []
     if (already) hints.push('installed')
@@ -354,7 +367,7 @@ async function installEntries({
 }: InstallEntriesInput): Promise<void> {
   if (options.dryRun) {
     for (const entry of entries) {
-      const already = isInstalled({ projectDir, slug: entry.slug })
+      const already = isEntryInstalled(projectDir, entry.slug)
       const status = already ? pc.dim(' (already installed)') : ''
       p.log.message(`  ${pc.cyan(entry.name)}${status}`)
     }
@@ -373,7 +386,7 @@ async function installEntries({
       format === 'llms-full.txt' && entry.llmsFullTxtUrl ? 'llms-full.txt' : 'llms.txt'
     const url = actualFormat === 'llms-full.txt' ? entry.llmsFullTxtUrl! : entry.llmsTxtUrl
 
-    if (isInstalled({ projectDir, slug: entry.slug })) {
+    if (isEntryInstalled(projectDir, entry.slug)) {
       skipped++
       continue
     }

@@ -16,6 +16,7 @@ import { fetchLlmsTxt } from '../lib/fetcher.js'
 import { addEntry } from '../lib/lockfile.js'
 import * as logger from '../lib/logger.js'
 import { loadRegistry, resolveSlug, searchRegistry } from '../lib/registry.js'
+import { findInstalledSlug } from '../lib/renamed-slugs.js'
 import { installToAgents, isInstalled } from '../lib/storage.js'
 import { track } from '../lib/telemetry.js'
 
@@ -125,10 +126,16 @@ export async function install({ names, options }: InstallInput): Promise<void> {
       }
     }
 
-    if (!options.force && isInstalled({ projectDir, slug: entry.slug })) {
+    // A renamed listing can still be installed under its old slug; reuse it so there is one copy
+    const installedSlug = findInstalledSlug({
+      slug: entry.slug,
+      isInstalled: slug => isInstalled({ projectDir, slug })
+    })
+    if (!options.force && installedSlug) {
       p.log.info(`${entry.name} already installed (use --force to re-download)`)
       continue
     }
+    const targetSlug = installedSlug ?? entry.slug
 
     const wantFull = options.full
     const url = wantFull && entry.llmsFullTxtUrl ? entry.llmsFullTxtUrl : entry.llmsTxtUrl
@@ -150,7 +157,7 @@ export async function install({ names, options }: InstallInput): Promise<void> {
         agents: installedTo
       } = installToAgents({
         projectDir,
-        slug: entry.slug,
+        slug: targetSlug,
         entry,
         content: result.content,
         format,
@@ -159,7 +166,7 @@ export async function install({ names, options }: InstallInput): Promise<void> {
       addEntry({
         projectDir,
         entry: {
-          slug: entry.slug,
+          slug: targetSlug,
           format,
           sourceUrl: url,
           etag: result.etag,

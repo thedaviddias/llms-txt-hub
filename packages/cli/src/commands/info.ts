@@ -3,6 +3,7 @@ import pc from 'picocolors'
 import { getEntry as getLockfileEntry } from '../lib/lockfile.js'
 import * as logger from '../lib/logger.js'
 import { loadRegistry, resolveSlug } from '../lib/registry.js'
+import { findInstalledSlug } from '../lib/renamed-slugs.js'
 import { isInstalled } from '../lib/storage.js'
 
 /**
@@ -30,8 +31,15 @@ export async function info(name: string): Promise<void> {
   }
 
   const projectDir = process.cwd()
-  const installed = isInstalled({ projectDir, slug: entry.slug })
-  const lockEntry = getLockfileEntry({ projectDir, slug: entry.slug })
+  // A renamed listing can still be installed under its old slug
+  const installedSlug = findInstalledSlug({
+    slug: entry.slug,
+    isInstalled: slug => isInstalled({ projectDir, slug })
+  })
+  const installed = installedSlug !== undefined
+  const lockEntry = installedSlug
+    ? getLockfileEntry({ projectDir, slug: installedSlug })
+    : undefined
 
   p.log.step(pc.bold(pc.cyan(entry.name)))
   p.log.message(pc.dim(entry.slug))
