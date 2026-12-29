@@ -1,6 +1,6 @@
 ---
 category: 'developer-tools'
-description: 'Read-only Rust CLI that audits local Claude Code and Codex session logs for secret exposure, destructive commands, external network calls, and risky permissions with zero writes or telemetry.'
+description: 'Read-only Rust CLI that audits local Claude Code and Codex session logs for secret exposure, destructive commands, external network calls, and risky permissions with zero network calls or telemetry (optional --since-last writes a local checkpoint).'
 llmsFullUrl: 'https://whereisdw.github.io/ward/llms-full.txt'
 llmsUrl: 'https://whereisdw.github.io/ward/llms.txt'
 name: 'ward'
@@ -10,7 +10,7 @@ website: 'https://whereisdw.github.io/ward/'
 
 # ward
 
-Read-only Rust CLI that audits local Claude Code and Codex session logs on your machine for secret exposure, destructive shell commands, external network calls, and overly broad permission configs—with zero writes, zero network calls, and zero telemetry.
+Read-only Rust CLI that audits local Claude Code and Codex session logs on your machine for secret exposure, destructive shell commands, external network calls, and overly broad permission configs—with zero network calls and zero telemetry (default `ward audit` performs zero writes; optional `--since-last` writes a local checkpoint).
 
 ## Key Focus Areas
 
