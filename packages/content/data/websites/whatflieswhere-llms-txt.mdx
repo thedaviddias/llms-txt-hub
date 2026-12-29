@@ -1,0 +1,24 @@
+---
+name: 'WhatFliesWhere'
+description: 'Flight routes and airline schedules worldwide: the airlines on each route with days, times and aircraft, the destinations of each airport, and routes that start or end soon.'
+website: 'https://whatflieswhere.com/'
+llmsUrl: 'https://whatflieswhere.com/llms.txt'
+category: 'developer-tools'
+publishedAt: '2026-12-29'
+---
+
+# WhatFliesWhere
+
+WhatFliesWhere shows which airlines fly between two places, on which days, at what local times and on what aircraft, and when a seasonal route starts and ends. It has a page for each airport and each airline, a JSON API and a hosted MCP server.
+
+## Key Focus Areas
+
+- **Routes**: the airlines between two airports or cities, with days, times, aircraft and season dates.
+- **Airports and airlines**: every destination from an airport and every route of an airline.
+- **Route changes**: the routes that start, resume, pause or end in the coming months.
+- **API**: the same data as JSON, with an OpenAPI file at `https://data.whatflieswhere.com/v1/openapi.json`.
+- **Hosted MCP server**: Streamable HTTP at `https://mcp.whatflieswhere.com/mcp`, no sign-in.
+
+## About llms.txt Implementation
+
+WhatFliesWhere publishes `/llms.txt` with its index pages, its data files, the docs and plans of its API, and the steps an AI agent takes to get a key for a person.
