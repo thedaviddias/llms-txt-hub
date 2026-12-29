@@ -1,0 +1,34 @@
+---
+name: 'UpvotePulse'
+description: 'Read-only public Reddit data API, private Atom 1.0 feeds, HMAC-SHA256 webhooks, and a 7-tool hosted Streamable HTTP MCP server. Unaffiliated with Reddit, Inc.'
+website: 'https://upvotepulse.com/'
+llmsUrl: 'https://upvotepulse.com/llms.txt'
+llmsFullUrl: 'https://upvotepulse.com/llms-full.txt'
+category: 'developer-tools'
+publishedAt: '2026-12-29'
+---
+
+# UpvotePulse
+
+UpvotePulse provides read-only public Reddit posts, nested comment trees, keyword search, and author snapshots through REST endpoints, private Atom 1.0 feeds, HMAC-SHA256 webhooks, and a hosted Streamable HTTP MCP server (`io.github.upvotepulse/upvotepulse-mcp`). Unaffiliated with Reddit, Inc.
+
+## For AI assistants
+
+- **Hosted MCP (Streamable HTTP):** `https://upvotepulse.com/mcp` (7 read-only tools, Bearer `UPVOTEPULSE_API_KEY`)
+- [MCP setup docs](https://upvotepulse.com/mcp/)
+- [MCP server repository on GitHub](https://github.com/upvotepulse/upvotepulse-mcp)
+
+## Machine-readable sources
+
+- [llms.txt](https://upvotepulse.com/llms.txt): product overview, endpoints, pricing, and links
+- [llms-full.txt](https://upvotepulse.com/llms-full.txt): full documentation index
+- [OpenAPI 3.1 spec](https://upvotepulse.com/openapi.json): REST API schema
+- [API catalog](https://upvotepulse.com/.well-known/api-catalog): RFC 9727 linkset
+- [MCP server card](https://upvotepulse.com/.well-known/mcp/server-card.json): hosted MCP metadata
+
+## Pricing
+
+- **Free Developer ($0, no card):** 12,500 credits / 50 requests per UTC month (`limit <= 25`, cache-first, 1 QPS / 1 concurrency)
+- **PAYG credit packs (non-expiring):** Starter $10, Builder $50 (+10%), Scale $250 (+15%); 50% warm-cache discount, $0 on `4xx`/`5xx`/`202`/`stale`
+- **Managed Monitors:** Feed $19/mo, Signal $49/mo, Desk $99/mo (private Atom 1.0, Slack, Discord, Telegram, HMAC-SHA256 webhooks)
+- **Optional x402:** accountless Base Mainnet USDC on the 6 REST GET endpoints
