@@ -1,0 +1,25 @@
+---
+name: 'Reify'
+description: 'Deterministic C++23 game engine SDK and CLI library built for AI coding agents, featuring a frozen 208-byte C ABI, reverse-causal diagnostics, formal verification, and bit-exact cross-ISA replay.'
+website: 'https://reify-engine.dev'
+llmsUrl: 'https://reify-engine.dev/llms.txt'
+llmsFullUrl: 'https://reify-engine.dev/llms-full.txt'
+category: 'developer-tools'
+publishedAt: '2026-12-29'
+---
+
+# Reify
+
+Reify is an open-source (`Apache-2.0 OR MIT`) deterministic C++23 game engine SDK and command-line developer toolchain designed for AI coding agents. Game plugins compile against a frozen 208-byte C ABI (`ae_game_v3_entry`, `AeGameV3`) with zero `libm` drift, enabling bit-exact replay hashes (`state_chain_sha256`) across `x86_64` and `ARM64` alongside native Vulkan and Metal rendering and 48 kHz spatial audio.
+
+## Key Focus Areas
+
+- Single-file C++23 game plugin SDK (`reify new-game`, `reify build`, `reify run`, `reify play`)
+- Reverse-causal diagnostics (`why-invisible`, `why-silent`, `why-ignored`, `diff`, `query-causal`)
+- Fail-closed verification gates, fuzzing, CoW+Merkle state exploration, and continuous ULP formal proofs (`gate`, `fuzz`, `explore`, `prove`, `multiverse`)
+- Optional external MCP stdio adapter (`adapters/mcp/` in `reify-engine/reify`)
+
+## About the llms.txt Implementation
+
+- `llms.txt` summarizes the Reify mental model, ABI v3 layout hash (`0x2aef63a7477ad85e`), installation commands (`brew install reify-engine/tap/reify` and `install.sh`), and section index.
+- `llms-full.txt` provides the complete single-file developer manual with exact C struct layouts, offsets, CLI flags, and verification workflows for direct ingestion by AI coding agents.
