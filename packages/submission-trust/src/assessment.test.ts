@@ -939,3 +939,26 @@ describe('assessPublicationFields', () => {
     expect(result).toMatchObject({ decision: 'reject', reasonCode: 'invalid_optional_resource' })
   })
 })
+
+describe('directory exclusions', () => {
+  it.each(['website', 'llmsUrl', 'llmsFullUrl'])(
+    'blocks a known host in %s before network access',
+    async field => {
+      const inspect = vi.fn(resource)
+      const result = await assessPublicationFields(
+        { ...FIELDS, [field]: 'https://Docs.BETMASTER.ie./llms.txt' },
+        dependencies(async url => inspect(url))
+      )
+      expect(result).toMatchObject({ decision: 'reject', reasonCode: 'prohibited_content' })
+      expect(inspect).not.toHaveBeenCalled()
+    }
+  )
+
+  it('blocks a redirect through a previously removed host', async () => {
+    const result = await assessPublicationFields(
+      FIELDS,
+      dependencies(async url => resource(url, { redirectUrls: ['https://api.hypedudes.com/'] }))
+    )
+    expect(result.decision).toBe('reject')
+  })
+})

@@ -2,8 +2,8 @@ import { getDomainWithoutSuffix } from 'tldts'
 import { MAX_ADDITIONAL_CONTENT_CHARACTERS, normalizeAdditionalContent } from '#additional-content'
 import { SUBMISSION_HOMEPAGE_MAX_BYTES, SUBMISSION_LLMS_MAX_BYTES } from '#constants'
 import { normalizeEditorialInputs } from '#editorial-normalization'
-import { canonicalEditorialToken, canonicalizeEditorialTokens } from '#editorial-token-aliases'
-import { regulatedEvidence } from '#regulated-token-policies'
+import { canonicalEditorialToken } from '#editorial-token-aliases'
+import { hasPhrase, prohibitedContentEvidence, regulatedEvidence } from '#regulated-token-policies'
 import type { SubmissionFields } from '#types'
 
 /** Category metadata projected from the application's canonical category list. */
@@ -40,97 +40,49 @@ export type EditorialPolicyResult =
       readonly reasonCode: 'prohibited_content'
     }
 
-interface PhrasePolicy {
-  readonly evidenceId: string
-  readonly phrases: readonly string[]
-}
-
-const PROHIBITED_POLICIES: readonly PhrasePolicy[] = [
-  {
-    evidenceId: 'editorial:prohibited:adult-services',
-    phrases: [
-      'adult escort',
-      'adult entertainment',
-      'adult service',
-      'adult services',
-      'escort agency',
-      'escort booking',
-      'escort service',
-      'escort services',
-      'sexual service',
-      'sexual services',
-      'live sex cam',
-      'porn site',
-      'xxx video'
-    ]
-  },
-  {
-    evidenceId: 'editorial:prohibited:gambling-promotion',
-    phrases: [
-      'betting affiliate',
-      'betting bonus',
-      'betting review',
-      'casino affiliate',
-      'casino bonus',
-      'casino review',
-      'gambling affiliate',
-      'gambling bonus',
-      'gambling review'
-    ]
-  },
-  {
-    evidenceId: 'editorial:prohibited:academic-cheating',
-    phrases: [
-      'academic cheating',
-      'ai detector bypass',
-      'buy an essay',
-      'buy essay',
-      'bypass ai detection',
-      'do my homework',
-      'essay writing service',
-      'undetectable ai essay',
-      'write my essay'
-    ]
-  },
-  {
-    evidenceId: 'editorial:prohibited:search-manipulation',
-    phrases: [
-      'backlink package',
-      'buy backlinks',
-      'buy website traffic',
-      'domain authority links',
-      'link farm',
-      'paid backlinks',
-      'paid website traffic',
-      'search ranking manipulation'
-    ]
-  },
-  {
-    evidenceId: 'editorial:prohibited:malware',
-    phrases: [
-      'botnet rental',
-      'credential stealer',
-      'malware download',
-      'phishing kit',
-      'ransomware service'
-    ]
-  },
-  {
-    evidenceId: 'editorial:prohibited:illegal-deceptive-services',
-    phrases: [
-      'buy fake id',
-      'bypass identity verification',
-      'counterfeit document',
-      'counterfeit documents',
-      'fake id document',
-      'fake id documents',
-      'fake id service',
-      'guaranteed loan approval',
-      'guaranteed medical cure',
-      'stolen credit card'
-    ]
-  }
+// Reinstatement requires a fresh review and an explicit change here.
+const EXCLUDED_HOSTS = [
+  'ay-worldcup2026.zeabur.app',
+  'betmaster.co.uk',
+  'betmaster.com.mx',
+  'betmaster.ie',
+  'bettingtop10.ca',
+  'bigbagmanagement.com',
+  'casinos-jackpot.net',
+  'casinosbroker.com',
+  'casinospacebe.com',
+  'froggyads.com',
+  'gamsystem.org',
+  'goalsguru.co.uk',
+  'hub88.io',
+  'hypedudes.com',
+  'icasino-reviews.co.nz',
+  'kaszino-world.com',
+  'leomax.fyi',
+  'magyarkaszinooldalak.com',
+  'nextpart.ai',
+  'nlcasinospace.com',
+  'ohmygodz.fr',
+  'online-casinosbe.com',
+  'pandyadhruv.com',
+  'playsafehu.com',
+  'racebrain.io',
+  'teoads.com',
+  'vinfotech.com',
+  'voi.bet'
 ]
+
+/** Match the complete DNS name or a subdomain, never a path or a lookalike suffix. */
+export const isExcludedDirectoryUrl = (value?: string): boolean => {
+  if (!value) return false
+  try {
+    const host = new URL(value).hostname.replace(/\.+$/u, '')
+    return EXCLUDED_HOSTS.some(domain => host === domain || host.endsWith(`.${domain}`))
+  } catch {
+    // URL syntax is checked separately.
+    return false
+  }
+}
 
 const CATEGORY_KEYWORDS: Readonly<Record<string, readonly string[]>> = {
   'agency-services': ['agency', 'consultancy', 'consulting service', 'service provider'],
@@ -226,21 +178,18 @@ const MAX_KEYWORD_STUFFING_TOKENS = 256
 const MAX_NAME_CHARACTERS = 512
 const MAX_METADATA_SECURITY_CHARACTERS = MAX_NAME_CHARACTERS + MAX_DESCRIPTION_CHARACTERS + 1
 
-const hasPhrase = (text: string, phrase: string): boolean => ` ${text} `.includes(` ${phrase} `)
-
-const hasSecurityPhrase = (text: string, phrase: string): boolean => {
-  const canonicalPhrase = canonicalizeEditorialTokens(phrase)
-  return hasPhrase(text, canonicalPhrase) || hasPhrase(text, canonicalPhrase.replaceAll(' ', ''))
-}
-
-const matchingEvidence = (text: string, policies: readonly PhrasePolicy[]): string[] => {
-  const matches: string[] = []
-  for (const policy of policies) {
-    if (policy.phrases.some(phrase => hasSecurityPhrase(text, phrase))) {
-      matches.push(policy.evidenceId)
-    }
-  }
-  return matches
+/** Check a repository listing without fetching any contributor-supplied URL. */
+export const violatesDirectoryPolicy = (
+  fields: Partial<SubmissionFields>,
+  body: string
+): boolean => {
+  if ([fields.website, fields.llmsUrl, fields.llmsFullUrl].some(isExcludedDirectoryUrl)) return true
+  return [[fields.name ?? '', fields.description ?? ''], [body]].some(values => {
+    // Old imported descriptions can contain stray C1 control characters.
+    const clean = values.map(value => value.replace(/[\u0080-\u009f]/gu, ''))
+    const normalized = normalizeEditorialInputs(clean, { securityMatch: true })
+    return normalized.overflow || prohibitedContentEvidence(normalized.text).length > 0
+  })
 }
 
 const hasKeywordStuffing = (description: string): boolean => {
@@ -452,7 +401,7 @@ export const assessEditorialPolicy = (input: EditorialPolicyInput): EditorialPol
   const name = normalizedName.text
   const inspectedTexts = [normalizedHomepage.text, normalizedLlms.text, normalizedLlmsFull.text]
   const prohibitedEvidence = [
-    ...new Set(securityInputs.flatMap(result => matchingEvidence(result.text, PROHIBITED_POLICIES)))
+    ...new Set(securityInputs.flatMap(result => prohibitedContentEvidence(result.text)))
   ]
   if (prohibitedEvidence.length > 0) {
     return {
@@ -463,6 +412,13 @@ export const assessEditorialPolicy = (input: EditorialPolicyInput): EditorialPol
   }
 
   const manualEvidence = [
+    ...(securityInputs.some(({ text }) =>
+      /\b(?:igaming|sportsbooks?|betting|gambling|kaszino[a-z]*|apuestas deportivas|casino (?:jackpot|game|operator|software)|online casino|nsfw|onlyfans|sextoys?|personal blog|personal website|buy (?:high quality |targeted )?(?:website )?traffic)\b/u.test(
+        text
+      )
+    )
+      ? ['editorial:content:review-required']
+      : []),
     ...regulatedEvidence([name, description, normalizedAdditional.text, ...inspectedTexts]),
     ...descriptionEvidence(normalizedAdditional.text),
     ...(additionalContent.hasUnassessedDestinations

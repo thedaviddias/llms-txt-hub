@@ -364,7 +364,7 @@ ${body}
     })
   })
 
-  it('preserves a plausible non-tool category as a passing guideline result', async () => {
+  it('requires evidence of technical value before accepting a personal site', async () => {
     const result = await assessSubmissionGuidelines({
       frontmatter: {
         ...baseFrontmatter,
@@ -375,9 +375,9 @@ ${body}
       now: () => new Date(checkedAt)
     })
 
-    expect(result.guidelineStatus).toBe('pass')
-    expect(result.policyEligible).toBe(true)
-    expect(result.guidelineReasons).toEqual(['No guideline concerns detected.'])
+    expect(result.guidelineStatus).toBe('warn')
+    expect(result.policyEligible).toBe(false)
+    expect(result.guidelineReasons[0]).toContain('maintainer decision')
   })
 
   it('fails when llms.txt is inaccessible', async () => {

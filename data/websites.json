@@ -2849,15 +2849,6 @@
     "publishedAt": "2026-05-31"
   },
   {
-    "name": "betmaster.com.mx",
-    "domain": "https://betmaster.com.mx/es-mx",
-    "description": "Disfruta de juegos de casino, apuestas deportivas y Esports en Betmaster México. ¡Regístrate y obtén tu bono de bienvenida hoy mismo!",
-    "llmsTxtUrl": "https://betmaster.com.mx/llms.txt",
-    "category": "data-analytics",
-    "favicon": "https://www.google.com/s2/favicons?domain=betmaster.com.mx/es-mx&sz=128",
-    "publishedAt": "2026-05-31"
-  },
-  {
     "name": "Better Auth",
     "domain": "https://www.better-auth.com",
     "description": "The most comprehensive authentication library for TypeScript.",
@@ -2874,15 +2865,6 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=betterdatingphotos.com&sz=128",
     "publishedAt": "2026-06-30"
-  },
-  {
-    "name": "BettingTop10 Canada",
-    "domain": "https://www.bettingtop10.ca/",
-    "description": "Compare the best betting sites in Canada, handpicked and tested by BettingTop10 experts. Get exclusive bonuses and daily picks for online sports betting.",
-    "llmsTxtUrl": "https://www.bettingtop10.ca/llms.txt",
-    "category": "ai-ml",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.bettingtop10.ca&sz=128",
-    "publishedAt": "2026-05-31"
   },
   {
     "name": "bewoplaner.de",
@@ -3768,34 +3750,6 @@
     "llmsTxtUrl": "https://www.casadecampo.com.do/llms.txt",
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.casadecampo.com.do&sz=128",
-    "publishedAt": "2026-05-31"
-  },
-  {
-    "name": "Casino Space België",
-    "domain": "https://casinospacebe.com/",
-    "description": "Bekijk onze onafhankelijke vergelijking van erkende Belgische online casino’s met vergunning. Vergelijk bonussen, spellen & uitbetalingen voor een veilige gokervaring in 2026 bij ons.",
-    "llmsTxtUrl": "https://casinospacebe.com/llms.txt",
-    "llmsFullTxtUrl": "https://casinospacebe.com/llms-full.txt",
-    "category": "data-analytics",
-    "favicon": "https://www.google.com/s2/favicons?domain=casinospacebe.com&sz=128",
-    "publishedAt": "2026-05-31"
-  },
-  {
-    "name": "Casinos Jackpot",
-    "domain": "https://casinos-jackpot.net/",
-    "description": "CASINOS JACKPOT juin 2026 , le guide des établissements pour jouer et gagner le jackpot, les meilleurs établissements francophones, liste des jeux gratuits",
-    "llmsTxtUrl": "https://casinos-jackpot.net/llms.txt",
-    "category": "ai-ml",
-    "favicon": "https://www.google.com/s2/favicons?domain=casinos-jackpot.net&sz=128",
-    "publishedAt": "2026-05-31"
-  },
-  {
-    "name": "CasinosBroker",
-    "domain": "https://casinosbroker.com/",
-    "description": "Looking for Casinos for Sale? CasinosBroker.com offers curated iGaming listings, expert guidance, and instant alerts on new casino opportunities for buyers.",
-    "llmsTxtUrl": "https://casinosbroker.com/llms.txt",
-    "category": "ai-ml",
-    "favicon": "https://www.google.com/s2/favicons?domain=casinosbroker.com&sz=128",
     "publishedAt": "2026-05-31"
   },
   {
@@ -7026,16 +6980,6 @@
     "publishedAt": "2025-08-26"
   },
   {
-    "name": "Fantasy Sports App Development Company",
-    "domain": "https://www.vinfotech.com/",
-    "description": "Vinfotech specializes in custom software development for fantasy sports, iGaming, opinion trading platforms, and fan engagement solutions.",
-    "llmsTxtUrl": "https://www.vinfotech.com/llms.txt",
-    "llmsFullTxtUrl": "https://www.vinfotech.com/llms-full.txt",
-    "category": "developer-tools",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.vinfotech.com&sz=128",
-    "publishedAt": "2025-06-10"
-  },
-  {
     "name": "Farcaster MiniApps",
     "domain": "https://miniapps.farcaster.xyz",
     "description": "Learn to build and distribute apps to Farcaster users",
@@ -7138,6 +7082,16 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=buildwithfern.com&sz=128",
     "publishedAt": "2025-08-26"
+  },
+  {
+    "name": "FiberForge",
+    "domain": "https://fiberforge.io/",
+    "description": "Web-based fiber optic network mapping, FTTH Auto-Design, strand-level splice editor, ONT-to-OLT optical tracing, staking sheets, and pole profiles for ISPs.",
+    "llmsTxtUrl": "https://fiberforge.io/llms.txt",
+    "llmsFullTxtUrl": "https://fiberforge.io/llms-full.txt",
+    "category": "infrastructure-cloud",
+    "favicon": "https://www.google.com/s2/favicons?domain=fiberforge.io&sz=128",
+    "publishedAt": "2026-12-27"
   },
   {
     "name": "Fillo",
@@ -7825,15 +7779,6 @@
     "publishedAt": "2025-08-07"
   },
   {
-    "name": "Gaminator",
-    "domain": "https://www.gamsystem.org",
-    "description": "Buy Gaminator gaming system for online casino. Special offer! The original Gaminator series with a wide range of the most addictive and generous games. Here you can play online casino Gaminators in trial mode (for fun) and for real money to get the impressive cash prizes!",
-    "llmsTxtUrl": "https://www.gamsystem.org/llms.txt",
-    "category": "developer-tools",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.gamsystem.org&sz=128",
-    "publishedAt": "2025-08-26"
-  },
-  {
     "name": "Gaslighting Check",
     "domain": "https://www.gaslightingcheck.com",
     "description": "AI-powered tool that analyzes text, audio, and conversations to detect manipulation tactics like gaslighting and emotional abuse.",
@@ -8167,15 +8112,6 @@
     "category": "data-analytics",
     "favicon": "https://www.google.com/s2/favicons?domain=goalprior.com&sz=128",
     "publishedAt": "2026-12-14"
-  },
-  {
-    "name": "Goals Guru",
-    "domain": "https://www.goalsguru.co.uk/",
-    "description": "Smarter football betting starts here. Get expert tips, in-play insights, and data-driven picks that help you bet with confidence, not guesswork.",
-    "llmsTxtUrl": "https://www.goalsguru.co.uk/llms.txt",
-    "category": "data-analytics",
-    "favicon": "https://www.google.com/s2/favicons?domain=www.goalsguru.co.uk&sz=128",
-    "publishedAt": "2026-05-31"
   },
   {
     "name": "Goldie Locks®",
@@ -8928,15 +8864,6 @@
     "publishedAt": "2026-05-31"
   },
   {
-    "name": "Hub88",
-    "domain": "https://hub88.io",
-    "description": "Hub88 offers the fastest casino games aggregation with a simple API for quick, secure, and seamless integration. See our leaderboard for top-speed integrations!",
-    "llmsTxtUrl": "https://docs.hub88.io/llms.txt",
-    "category": "developer-tools",
-    "favicon": "https://www.google.com/s2/favicons?domain=hub88.io&sz=128",
-    "publishedAt": "2025-08-26"
-  },
-  {
     "name": "Huberman Lab",
     "domain": "https://www.hubermanlab.com/",
     "description": "Get science-based tools for better health, sleep, focus and performance. Join Dr. Andrew Huberman's #1 health podcast. New episodes every week.",
@@ -9198,15 +9125,6 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=ibara.app&sz=128",
     "publishedAt": "2026-10-07"
-  },
-  {
-    "name": "icasinoreviews",
-    "domain": "https://icasino-reviews.co.nz/",
-    "description": "Best Online Casinos for New Zealand Players ➤ Exclusive Bonus Offers ✅ Approved by New Zealand Gambling Experts ⚡ Actual TOP Casino List for May 2026 ⏩ Play!",
-    "llmsTxtUrl": "https://icasinoreviews.co.nz/llms.txt",
-    "category": "ai-ml",
-    "favicon": "https://www.google.com/s2/favicons?domain=icasino-reviews.co.nz&sz=128",
-    "publishedAt": "2026-05-31"
   },
   {
     "name": "IcePanel",
@@ -10142,16 +10060,6 @@
     "category": "developer-tools",
     "favicon": "https://www.google.com/s2/favicons?domain=www.karrier.one&sz=128",
     "publishedAt": "2025-08-26"
-  },
-  {
-    "name": "Kaszino World",
-    "domain": "https://kaszino-world.com/hu-hu/",
-    "description": "Legjobb online casino magyar játékosoknak 2026-ban ✓ Legális magyar online kaszinó oldalak rangsora, SZTFH licenc, gyors kifizetés. 18+ Felelős játék!",
-    "llmsTxtUrl": "https://kaszino-world.com/llms.txt",
-    "llmsFullTxtUrl": "https://kaszino-world.com/llms-full.txt",
-    "category": "ai-ml",
-    "favicon": "https://www.google.com/s2/favicons?domain=kaszino-world.com/hu-hu&sz=128",
-    "publishedAt": "2026-05-31"
   },
   {
     "name": "KeeDesk",
@@ -11589,16 +11497,6 @@
     "publishedAt": "2026-05-31"
   },
   {
-    "name": "Magyarkaszinooldalak",
-    "domain": "https://magyarkaszinooldalak.com/",
-    "description": "A legjobb online kaszinók Magyarországon 🇭🇺 A legnépszerűbb kaszinójátékok ✅ Online nyerőgépek ✅ Biztonságos pénzfelvétel ✅ Játssz mobilon!",
-    "llmsTxtUrl": "https://magyarkaszinooldalak.com/llms.txt",
-    "llmsFullTxtUrl": "https://magyarkaszinooldalak.com/llms-full.txt",
-    "category": "data-analytics",
-    "favicon": "https://www.google.com/s2/favicons?domain=magyarkaszinooldalak.com&sz=128",
-    "publishedAt": "2026-05-31"
-  },
-  {
     "name": "Mainline Menswear",
     "domain": "https://www.mainlinemenswear.co.uk/",
     "description": "Mainline Menswear provides AI-readable documentation through llms.txt.",
@@ -12971,15 +12869,6 @@
     "publishedAt": "2025-06-19"
   },
   {
-    "name": "Nextpart.ai",
-    "domain": "https://nextpart.ai/",
-    "description": "Unfiltered NSFW AI Chat with lifelike AI characters. Create your dream AI Girlfriend and enjoy limitless, personalized interactions anytime, anywhere.",
-    "llmsTxtUrl": "https://nextpart.ai/llms.txt",
-    "category": "ai-ml",
-    "favicon": "https://www.google.com/s2/favicons?domain=nextpart.ai&sz=128",
-    "publishedAt": "2026-05-31"
-  },
-  {
     "name": "Nexus Shell",
     "domain": "https://nexusshell.app/",
     "description": "Native macOS workspace for SSH, SFTP, Docker, server and network monitoring, with local-first security and an optional Agent Bridge.",
@@ -13085,16 +12974,6 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=nivana.one&sz=128",
     "publishedAt": "2026-11-10"
-  },
-  {
-    "name": "nlcasinospace.com",
-    "domain": "https://nlcasinospace.com/",
-    "description": "Speel bij de beste Nederlandse online casinoʼs 🎰 met topbonussen, snelle uitbetalingen & veilige betalingen! Ontdek licentie-casinoʼs en geniet van een top 🚀 gokervaring!",
-    "llmsTxtUrl": "https://nlcasinospace.com/llms.txt",
-    "llmsFullTxtUrl": "https://nlcasinospace.com/llms-full.txt",
-    "category": "data-analytics",
-    "favicon": "https://www.google.com/s2/favicons?domain=nlcasinospace.com&sz=128",
-    "publishedAt": "2026-05-31"
   },
   {
     "name": "NoctHost",
@@ -13528,16 +13407,6 @@
     "llmsTxtUrl": "https://online-profession.de/llms.txt",
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=online-profession.de&sz=128",
-    "publishedAt": "2026-05-31"
-  },
-  {
-    "name": "OnlineCasinosBe",
-    "domain": "https://online-casinosbe.com/",
-    "description": "Vergelijk 20+ legale online casino's in België (2025) met vergunning. Ontdek bonussen, snelle uitbetalingen & veilige betaalmethoden in Belgische casino online platforms.",
-    "llmsTxtUrl": "https://onlinecasinosbe.com/llms.txt",
-    "llmsFullTxtUrl": "https://onlinecasinosbe.com/llms-full.txt",
-    "category": "data-analytics",
-    "favicon": "https://www.google.com/s2/favicons?domain=online-casinosbe.com&sz=128",
     "publishedAt": "2026-05-31"
   },
   {
@@ -14556,16 +14425,6 @@
     "publishedAt": "2026-05-31"
   },
   {
-    "name": "Play Safe Kaszinó Magyar",
-    "domain": "https://playsafehu.com/",
-    "description": "A legjobb online casinos áttekintése Magyarországon ✔️ Olvassa el az online kaszinókban való biztonságos játékról szóló útmutatónkat. A legjobb szolgáltatók bónuszokkal és játékokkal itt!",
-    "llmsTxtUrl": "https://playsafehu.com/llms.txt",
-    "llmsFullTxtUrl": "https://playsafehu.com/llms-full.txt",
-    "category": "data-analytics",
-    "favicon": "https://www.google.com/s2/favicons?domain=playsafehu.com&sz=128",
-    "publishedAt": "2026-05-31"
-  },
-  {
     "name": "PlayAI",
     "domain": "https://play.ai/",
     "description": "The Voice AI Platform: TTS Models, Voice Agents, & More.",
@@ -14593,6 +14452,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=plazmi.gg&sz=128",
     "publishedAt": "2026-10-12"
+  },
+  {
+    "name": "PloyHQ",
+    "domain": "https://ployhq.com/",
+    "description": "App hosting built for AI agents. Four plain HTTP calls from signup to a live HTTPS URL, with prepaid per-second billing from $1.50/month and native MCP support.",
+    "llmsTxtUrl": "https://ployhq.com/llms.txt",
+    "category": "infrastructure-cloud",
+    "favicon": "https://www.google.com/s2/favicons?domain=ployhq.com&sz=128",
+    "publishedAt": "2026-12-27"
   },
   {
     "name": "PluginSprout",

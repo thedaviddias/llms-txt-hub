@@ -1,4 +1,8 @@
-import { createEditorialOutcome } from '#assessment-editorial'
+import {
+  createEditorialOutcome,
+  excludedHostDecision,
+  hasExcludedDestination
+} from '#assessment-editorial'
 import {
   assessmentEvidenceDetails,
   hasSameSiteFamily,
@@ -13,7 +17,7 @@ import {
   SUBMISSION_MAX_REDIRECTS,
   SUBMISSION_POLICY_VERSION
 } from '#constants'
-import { assessEditorialPolicy } from '#editorial-policy'
+import { assessEditorialPolicy, isExcludedDirectoryUrl } from '#editorial-policy'
 import { sanitizeAssessmentEvidenceDetails } from '#evidence'
 import { classifyLlmsTextBody } from '#llms-content-classifier'
 import type {
@@ -419,10 +423,14 @@ export const assessPublicationFields = async (
       url: fields.llmsFullUrl
     })
   }
+  if (targets.some(target => isExcludedDirectoryUrl(target.url))) {
+    return excludedHostDecision(dependencies.now?.() ?? new Date())
+  }
   const results = await Promise.all(
     targets.map(target => inspect(target, dependencies.inspectResource))
   )
   const now = dependencies.now?.() ?? new Date()
+  if (results.some(hasExcludedDestination)) return excludedHostDecision(now)
   const outcomes = targets.flatMap((target, index) => {
     const result = results[index]
     return result ? evaluateResource(target, result, fields.website, now.getTime()) : []

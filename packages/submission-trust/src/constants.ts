@@ -1,5 +1,5 @@
 /** Version of the publication trust policy enforced by this package. */
-export const SUBMISSION_POLICY_VERSION = '2026-08-01.v1'
+export const SUBMISSION_POLICY_VERSION = '2026-12-28.v1'
 
 /** Maximum age in milliseconds for a successful Web Risk lookup. */
 export const WEB_RISK_FRESHNESS_MS = 10 * 60 * 1000

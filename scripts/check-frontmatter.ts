@@ -1,11 +1,24 @@
 import fs from 'node:fs'
 import path from 'node:path'
+import { violatesDirectoryPolicy } from '@thedaviddias/submission-trust/editorial-policy'
+import type { SubmissionFields } from '@thedaviddias/submission-trust/types'
 import chalk from 'chalk'
 import yaml from 'js-yaml'
-import type { WebsiteMetadata } from '../apps/web/lib/mdx'
 
 const websitesDirectory = path.join(process.cwd(), 'packages/content/data/websites')
 
+const isListing = (value: unknown): value is Partial<SubmissionFields> =>
+  !!value &&
+  typeof value === 'object' &&
+  !Array.isArray(value) &&
+  ['name', 'description', 'website', 'llmsUrl', 'llmsFullUrl', 'category'].every(
+    key => !(key in value) || typeof Reflect.get(value, key) === 'string'
+  )
+
+/**
+ * Validate one listing or the entire directory, repairing common formatting errors.
+ * @param filePath Optional path to a single listing.
+ */
 async function checkFrontmatter(filePath?: string) {
   let hasErrors = false
   let hasFixed = false
@@ -20,12 +33,23 @@ async function checkFrontmatter(filePath?: string) {
         return null
       }
 
-      let yamlContent = parts[1].trim()
-      let data: Partial<WebsiteMetadata>
+      const yamlContent = parts[1].trim()
+      let data: Partial<SubmissionFields>
 
       try {
         // Try to parse the YAML
-        data = yaml.load(yamlContent) as Partial<WebsiteMetadata>
+        const parsed: unknown = yaml.load(yamlContent)
+        // A null optional guide is equivalent to an omitted URL in legacy YAML.
+        if (
+          parsed &&
+          typeof parsed === 'object' &&
+          'llmsFullUrl' in parsed &&
+          parsed.llmsFullUrl === null
+        ) {
+          Reflect.deleteProperty(parsed, 'llmsFullUrl')
+        }
+        if (!isListing(parsed)) throw new Error('Expected website metadata with text fields')
+        data = parsed
       } catch (error) {
         if (error instanceof Error) {
           console.error(chalk.red(`\nError parsing YAML in ${file}:`))
@@ -37,7 +61,7 @@ async function checkFrontmatter(filePath?: string) {
       }
 
       // Check and fix required fields
-      const requiredFields: (keyof WebsiteMetadata)[] = [
+      const requiredFields: (keyof SubmissionFields)[] = [
         'name',
         'description',
         'website',
@@ -75,6 +99,12 @@ async function checkFrontmatter(filePath?: string) {
         needsUpdate = true
         hasFixed = true
         console.log(chalk.green(`Fixed llmsUrl in ${file}`))
+      }
+
+      if (violatesDirectoryPolicy(data, parts.slice(2).join('---'))) {
+        console.log(chalk.red(`${file}: listing violates the directory content policy`))
+        hasErrors = true
+        return null
       }
 
       // If we made any changes, update the file

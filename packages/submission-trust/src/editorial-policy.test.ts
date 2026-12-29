@@ -1,5 +1,9 @@
 import { describe, expect, it } from 'vitest'
-import { assessEditorialPolicy } from './editorial-policy.js'
+import {
+  assessEditorialPolicy,
+  isExcludedDirectoryUrl,
+  violatesDirectoryPolicy
+} from './editorial-policy.js'
 import type { SubmissionFields } from './types.js'
 
 const CATEGORIES = [
@@ -585,5 +589,112 @@ describe('assessEditorialPolicy', () => {
       evidenceIds: ['editorial:prohibited:gambling-promotion'],
       reasonCode: 'prohibited_content'
     })
+  })
+})
+
+describe('directory exclusions', () => {
+  it.each([
+    'Buy real Instagram & TikTok followers, likes and views.',
+    'Buy YouTube subscribers today.',
+    'Unfiltered NSFW AI chat with characters.',
+    'Online sports betting exchange.',
+    'Compare the best online casinos.',
+    'Exclusive sportsbook bonuses.',
+    'Get football betting tips.',
+    'Online kaszinó bónuszok.',
+    'Casino games aggregation for operators.',
+    'Casino for sale',
+    'Buy high quality website traffic',
+    'OnlyFans management agency.'
+  ])('rejects commercial promotion even under a new domain — %s', text => {
+    for (const key of ['homepageText', 'llmsText', 'llmsFullText']) {
+      expect(assess({}, { [key]: text }).decision).toBe('reject')
+    }
+    expect(assess({ description: text }).decision).toBe('reject')
+    expect(assess({ mdxContent: text }).decision).toBe('reject')
+  })
+
+  it.each([
+    'Expert horse racing picks for betting.',
+    'iGaming solutions',
+    'Sportsbook integration',
+    'Personal blog about books',
+    'NSFW character generator'
+  ])('holds ambiguous cases for review — %s', text => {
+    expect(assess({}, { llmsText: text }).decision).toBe('manual_review')
+  })
+
+  it.each([
+    'Booking slots for appointments.',
+    'Prevent gambling addiction.',
+    'Poker probability and statistics.',
+    'Organic Instagram follower analytics.'
+  ])('does not reject incidental references — %s', description => {
+    expect(assess({ description }).decision).not.toBe('reject')
+  })
+
+  it.each([
+    'notbetmaster.ie',
+    'betmaster.ie.example.org',
+    'acme.dev/path/hypedudes.com',
+    'other.zeabur.app'
+  ])('respects DNS boundaries for %s', url => {
+    expect(isExcludedDirectoryUrl(`https://${url}`)).toBe(false)
+  })
+})
+
+describe('repository screening', () => {
+  it.each([
+    'www.betmaster.ie',
+    'betmaster.co.uk',
+    'betmaster.com.mx',
+    'exchange.voi.bet',
+    'bettingtop10.ca',
+    'casinospacebe.com',
+    'casinos-jackpot.net',
+    'goalsguru.co.uk',
+    'icasino-reviews.co.nz',
+    'kaszino-world.com',
+    'magyarkaszinooldalak.com',
+    'nlcasinospace.com',
+    'online-casinosbe.com',
+    'playsafehu.com',
+    'racebrain.io',
+    'nextpart.ai',
+    'hypedudes.com',
+    'casinosbroker.com',
+    'vinfotech.com',
+    'www.gamsystem.org',
+    'hub88.io',
+    'teoads.com',
+    'ohmygodz.fr',
+    'bigbagmanagement.com',
+    'froggyads.com',
+    'ay-worldcup2026.zeabur.app',
+    'pandyadhruv.com',
+    'leomax.fyi'
+  ])('excludes previously removed listings — %s', host => {
+    const url = `https://${host}/llms.txt`
+    for (const field of ['website', 'llmsUrl', 'llmsFullUrl']) {
+      expect(violatesDirectoryPolicy({ ...FIELDS, [field]: url }, '')).toBe(true)
+    }
+  })
+
+  it('checks repository metadata and the full MDX body', () => {
+    expect(violatesDirectoryPolicy(FIELDS, 'Buy Instagram followers')).toBe(true)
+    expect(violatesDirectoryPolicy({ ...FIELDS, description: 'Sports betting exchange' }, '')).toBe(
+      true
+    )
+    expect(violatesDirectoryPolicy(FIELDS, 'Book a time slot')).toBe(false)
+  })
+
+  it.each([
+    'Juegos de casino y apuestas deportivas',
+    'Casino jackpot',
+    'Online kaszinók',
+    "Legale online casino's",
+    'Buy high quality website traffic'
+  ])('does not auto-approve a renamed promotion — %s', description => {
+    expect(assess({}, { llmsFullText: description }).decision).not.toBe('auto_publish')
   })
 })
