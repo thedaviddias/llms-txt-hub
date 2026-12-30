@@ -1,0 +1,23 @@
+---
+name: 'BMWAIR'
+description: 'BMW, MINI, Rolls-Royce, and BMW Motorrad VIN decoder, public REST API, S-codes directory, CBS icon guide, and official BMW AIR dealer history reports.'
+website: 'https://airbmw.ru/'
+llmsUrl: 'https://airbmw.ru/llms.txt'
+llmsFullUrl: ''
+category: 'other'
+publishedAt: '2026-12-30'
+---
+
+# BMWAIR
+
+BMWAIR is a specialized vehicle data service and open reference hub for BMW, MINI, Rolls-Royce, and BMW Motorrad vehicles (EU, US, Korea, China LBV, Japan, and Russia builds).
+
+## Key Resources
+
+- **Public REST API (`https://airbmw.ru/api`)**: Free, keyless, CORS-enabled JSON endpoints for decoding 17-character BMW Group VINs (`/api/vin/decode?vin=...&lang=en`) and looking up factory option S-codes (`/api/options?code=S337A`).
+- **Interactive Tools**: Free browser-based VIN decoder, 72 factory S-codes directory, visual CBS service icon guide, recall checker (EGR, IBS, starter, Takata), and customs calculator.
+- **Open-Source Datasets & CLI**: Companion Python package (`AntonioTimas/bmw-vin-decoder`) and open WMI/CBS/S-code datasets (`AntonioTimas/bmw-vin-reference`).
+
+## About llms.txt Implementation
+
+BMWAIR publishes `/llms.txt` and `/catalog.json` with structured documentation of its public API endpoints, free interactive tools, model-specific buyer guides, and BMW AIR dealer service report specifications.
