@@ -1,0 +1,18 @@
+---
+category: 'security-identity'
+description: 'Client-side PDF security tool for 2.0x pixel-burn redaction, XMP metadata removal, and local PII tokenization before sharing documents with AI prompts.'
+llmsFullUrl: 'https://scrubpdfapp.com/llms-full.txt'
+llmsUrl: 'https://scrubpdfapp.com/llms.txt'
+name: 'ScrubPDFApp'
+publishedAt: '2026-12-30'
+website: 'https://scrubpdfapp.com/'
+---
+
+# ScrubPDFApp
+
+ScrubPDFApp is a client-side PDF security tool executing locally in browser RAM. It rasterizes redacted PDF pages at 2.0x Retina resolution so underlying selectable text streams are permanently removed, strips hidden XMP and `/Info` metadata dictionaries, and tokenizes sensitive identifiers for compliance workflows and LLM prompts.
+
+## About the llms.txt files
+
+- `llms.txt` indexes the offline PDF redactor, metadata wiper, ChatGPT PII tokenizer, and redaction verification guides.
+- `llms-full.txt` covers vector black-box leak failure modes, `%%EOF` incremental revision stripping, and zero-upload verification tests.
