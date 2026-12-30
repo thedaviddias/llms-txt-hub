@@ -1,0 +1,25 @@
+---
+name: 'Reify'
+description: 'Deterministic C++23 game engine SDK (v0.3.0) built for AI coding agents: 18 selective-link CMake modules, 29 CLI subcommands, 29 1:1 MCP stdio tools, frozen 208-byte C ABI, native macOS Metal and Linux Vulkan pixel provenance, and 4-way cross-ISA 0-bit determinism.'
+website: 'https://reify-engine.dev'
+llmsUrl: 'https://reify-engine.dev/llms.txt'
+llmsFullUrl: 'https://reify-engine.dev/llms-full.txt'
+category: 'developer-tools'
+publishedAt: '2026-12-30'
+---
+
+# Reify
+
+Reify v0.3.0 is an open-source (`Apache-2.0 OR MIT`) deterministic C++23 game engine SDK and CLI toolchain with 0% authoring GUI and 0% embedded LLM, built for AI coding agents. Game plugins compile against a frozen 208-byte C ABI (`AeGameV3`, layout hash `0x2aef63a7477ad85e`) plus zero-padding sidecars (`ae/cut_desc_v1.h`, `ae/rig_pose_v1.h` at `0xad869175ef14be0f`), achieving 4-way cross-ISA 0-bit parity across Linux `x86_64` (Clang 18, GCC 13, ASan+UBSan) and Apple M4 Max `ARM64` with native Metal and Vulkan rendering and 48 kHz deterministic audio.
+
+## Key Focus Areas
+
+- 18 selective-link CMake modules (`15` Core Production + `3` Standalone/Experimental: `jit`, `continuum`, `consensus`) with 0 `libm` calls in Zone-A static archives and 0% bundled regional `.ttf` fonts
+- 29 `reify` CLI subcommands and 29 1:1 `reify-mcp` zero-dependency Python stdio MCP tools (`adapters/mcp/` in `reify-engine/reify`)
+- Native macOS Apple Silicon Metal and Linux Vulkan pixel-level causal attribution (`reify inspect --pixel`, `why-invisible`, `vision-sheet`, `play`) plus `why-silent`, `why-ignored`, `diff`, and `fork-patch`
+- Fail-closed sandboxed verification gates (`reify gate` writing `report.json` + SHA-256 tamper-evident receipt `receipt.sha256`), CoW+Merkle reachability (`explore`), sparse SDF cleavage (`continuum`), conservative symplectic reversal (`chrono-crowd`), and transport-agnostic in-memory rollback state kernel (`consensus`, 64-byte session anchor)
+
+## About the llms.txt Implementation
+
+- `llms.txt` (128 lines, 11 KB) summarizes the Reify v0.3.0 mental model, ABI v3 (`0x2aef63a7477ad85e`) and `rig_pose_v1` (`0xad869175ef14be0f`) contracts, install commands (`brew install reify-engine/tap/reify` and `install.sh`), and exact `sed -n` line ranges into `llms-full.txt`.
+- `llms-full.txt` (882 lines, 104 KB) delivers the complete single-file developer manual: all 29 CLI subcommands, 29 MCP tools, 18 CMake modules, C ABI struct offsets, a complete 3D game, five procedural kernels, and `UNMEASURED_v0.3.0` honesty boundaries.
