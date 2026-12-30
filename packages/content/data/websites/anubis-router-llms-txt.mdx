@@ -1,0 +1,23 @@
+---
+name: 'Anubis Router'
+description: 'One API key for Claude, GPT, Gemini, DeepSeek, Qwen and other models, through OpenAI- and Anthropic-compatible endpoints.'
+website: 'https://anubisrouter.com/'
+llmsUrl: 'https://anubisrouter.com/llms.txt'
+llmsFullUrl: 'https://anubisrouter.com/llms-full.txt'
+category: 'ai-ml'
+publishedAt: '2026-12-27'
+---
+
+# Anubis Router
+
+Anubis Router is a hosted gateway to models from several labs, paid from a prepaid balance. The same key works with OpenAI and Anthropic clients.
+
+## Key Focus Areas
+
+- **Two API formats**: OpenAI Chat Completions and Responses at `https://api.anubisrouter.com/v1`, and Anthropic Messages at `https://api.anubisrouter.com`.
+- **Fallback routes**: When a model has more than one route, a call that fails before the answer starts goes to the next one, and the `x-anubis-fallback` response header says so.
+- **MCP server**: At `https://api.anubisrouter.com/mcp`, a coding agent can hand a task to another model or ask it for a code review. It uses the same key.
+
+## About llms.txt Implementation
+
+Anubis Router's `llms.txt` lists the base URLs, the key format, how calls are billed and the MCP tools, then links to the docs, the guides and the model pages. `llms-full.txt` holds the API reference in one file: authentication, streaming, tools, caching, limits and errors.
