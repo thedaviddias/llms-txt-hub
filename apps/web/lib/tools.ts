@@ -11,6 +11,14 @@ export interface Tool {
 
 export const tools: Tool[] = [
   {
+    name: 'Tokino AI Visibility for WordPress',
+    slug: 'tokino-ai-visibility-wordpress',
+    icon: Code2,
+    url: 'https://wordpress.org/plugins/tokino-ai-visibility/',
+    description:
+      'Free WordPress plugin that writes llms.txt and LocalBusiness schema from a local business\'s own details. No account.'
+  },
+  {
     name: 'Chrome Extension',
     slug: 'chrome-extension',
     icon: Chrome,
