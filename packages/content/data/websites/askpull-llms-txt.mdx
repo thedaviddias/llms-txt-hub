@@ -1,0 +1,19 @@
+---
+name: 'AskPull'
+description: 'API and MCP server that asks Doubao, DeepSeek, ChatGPT, Gemini and other AI platforms a question and returns the answers with their sources and citations.'
+website: 'https://askpull.app/en'
+llmsUrl: 'https://askpull.app/llms.txt'
+llmsFullUrl: 'https://askpull.app/llms-full.txt'
+category: 'data-analytics'
+publishedAt: '2026-12-29'
+---
+
+# AskPull
+
+AskPull asks AI platforms a question on their website or mobile app and returns the answer their users see, with its sources, citations and search queries. It covers Doubao, DeepSeek, Yuanbao, Qwen, Kimi, ERNIE, ChatGPT, Gemini, Perplexity, Google AI Overviews and others, over REST, MCP and an OpenAI compatible API. Collected answers are paid per valid answer; quotes and visibility reports are free.
+
+## About the llms.txt files
+
+- `llms.txt` gives the base addresses, authentication, the quote-first rule for paid calls and the retry rules, then links every page with a one-line summary.
+- `llms-full.txt` holds the full English text of the site and the documentation.
+- A Chinese version is at `/zh/llms.txt`, and every page has a Markdown copy at the same address with `.md` added.
