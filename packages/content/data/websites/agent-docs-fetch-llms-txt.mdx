@@ -16,7 +16,7 @@ agent-docs-fetch saves a documentation site, one section of it, or the docs of a
 
 - **Finds the pages**: it reads the site's `llms.txt` first, then `sitemap.xml`, then follows links.
 - **Prefers Markdown**: it asks for the Markdown version of each page and converts the HTML when there is none.
-- **Reports what failed**: the last line and `index.json` list every page that could not be downloaded, so a broken link in an `llms.txt` shows up.
+- **Reports what failed**: `index.json` lists every page it tried and could not download, and the last line shows the first 20. Links outside the chosen site or section are not tried, so they are not reported.
 
 ## About llms.txt Implementation
 
