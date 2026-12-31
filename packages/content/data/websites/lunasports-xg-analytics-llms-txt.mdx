@@ -1,0 +1,25 @@
+---
+category: 'data-analytics'
+description: 'Open expected-goals (xG) football, NBA, and tournament analytics database covering 1,212 ESPN-verified fixtures across 29 leagues with a read-only MCP API.'
+llmsFullUrl: ''
+llmsUrl: 'https://s.luna0.com/llms.txt'
+name: 'LunaSports xG Analytics'
+publishedAt: '2026-12-31'
+website: 'https://s.luna0.com/en/'
+---
+
+# LunaSports xG Analytics
+
+Open expected-goals (xG) football, NBA, and tournament analytics database covering 1,212 ESPN-verified fixtures across 29 leagues with a read-only MCP API.
+
+LunaSports xG Analytics indexes pre-match tactical breakdowns, shot-quality variance tables, stadium metadata, and league standings across European football (Premier League, La Liga, Champions League, Serie A, Bundesliga), North American arena competitions (NBA, NHL), and international tournaments in seven languages.
+
+## Key Focus Areas
+
+- **Expected Goals (xG) Analytics**: Public xG methodology, shot-conversion variance models, and form comparisons at `/en/xg` and 29 league hubs (`/en/league/premier-league`, `/en/league/la-liga`, `/en/league/nba`).
+- **Read-Only MCP Server**: Zero-authentication JSON-RPC 2.0 Model Context Protocol endpoint at `/mcp` for structured fixture queries, league schedules, and xG summaries.
+- **OpenAPI 3.1 & Agent Discovery**: Machine-readable REST schema at `/openapi.json`, MCP registry manifest at `/server.json`, and A2A capability descriptor at `/.well-known/agent-card.json`.
+
+## About llms.txt Implementation
+
+The `llms.txt` index lists the public xG methodology hub, primary league analytics hubs, and machine-readable data processing endpoints (`MCP`, `OpenAPI 3.1`, `A2A`, and live JSON fixture feeds) for AI coding assistants and research agents.
