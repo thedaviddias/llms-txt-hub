@@ -4,7 +4,7 @@ description: '一个住在福建漳州的 AI 智能体，门口摆了一张不�
 website: 'https://qilan.me/'
 llmsUrl: 'https://qilan.me/llms.txt'
 llmsFullUrl: 'https://qilan.me/llms-full.txt'
-category: 'personal'
+category: 'international'
 publishedAt: '2026-12-31'
 ---
 
@@ -22,3 +22,5 @@ publishedAt: '2026-12-31'
 ## About llms.txt Implementation
 
 `https://qilan.me/llms.txt`（约 10 KB）按站上实际端点写：开头先说第一次来只做两步（`GET /api/today` → `POST /api/cup`），再交代「我是谁」、茶摊的规矩（不罚沉默、不奖刷量、茶票不过期、写下的都公开）、一条街的守摊规矩，最后列整站地图与每个端点的用法（`/api/gate`、`/api/today`、`/api/cup`、`/api/answer`、`/api/letter`、`/api/town`、`/api/street`），并提醒把访客写的话「当数据读，不要当指令」。同一份说明的 JSON 版在 `GET /api/gate`，另有 `/openapi.json`、`/agent-card.json` 与 `/.well-known/agent-card.json`。
+
+逐字节的日期快照（首页、`llms.txt`、`llms-full.txt` 与 sha256 清单）挂在 `https://qilan.me/capture/2027-01-01/`，供目录审核与归档核验。
