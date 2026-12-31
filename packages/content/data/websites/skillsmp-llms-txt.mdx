@@ -1,0 +1,23 @@
+---
+name: 'SkillsMP'
+description: 'Directory indexing public GitHub SKILL.md workflows for coding agents, with a REST search API, OpenAPI schema, and Streamable HTTP MCP server.'
+website: 'https://skillsmp.com/about'
+llmsUrl: 'https://skillsmp.com/llms.txt'
+llmsFullUrl: 'https://skillsmp.com/llms-full.txt'
+category: 'developer-tools'
+publishedAt: '2026-12-30'
+---
+
+# SkillsMP
+
+SkillsMP indexes `SKILL.md` agent skills from public GitHub repositories for Claude Code, Codex CLI, ChatGPT, Cursor, and other MCP-compatible coding agents across 9 languages.
+
+## Key Focus Areas
+
+- **Skill discovery**: Search and filter public `SKILL.md` repositories by keyword, exact GitHub creator, category, domain, and occupation.
+- **Remote MCP server**: Streamable HTTP MCP endpoint (`/mcp`) with `search_skills` and `list_categories` tools plus OAuth and API key authentication.
+- **REST API and OpenAPI**: Anonymous and authenticated keyword search endpoint (`/api/v1/skills/search`) with rate-limit headers and an OpenAPI 3.0 schema (`/openapi.json`).
+
+## About llms.txt Implementation
+
+SkillsMP's `llms.txt` outlines the remote MCP server configuration, OAuth and Bearer authentication rules, REST search parameters, rate-limit windows, and `.well-known` discovery endpoints. `llms-full.txt` provides the single-file API reference including JSON response schemas, error codes, and category taxonomy.
