@@ -1,0 +1,23 @@
+---
+name: 'agent-docs-fetch'
+description: 'Command line developer tool that downloads a documentation site or the docs of a GitHub repository to disk as Markdown, for coding agents to search. It finds pages through llms.txt first.'
+website: 'https://marcellozamproni.com/agent-docs-fetch/'
+llmsUrl: 'https://marcellozamproni.com/agent-docs-fetch/llms.txt'
+llmsFullUrl: ''
+category: 'developer-tools'
+publishedAt: '2026-12-31'
+---
+
+# agent-docs-fetch
+
+agent-docs-fetch saves a documentation site, one section of it, or the docs of a GitHub repository as local Markdown: one file per page, plus one file with everything. It is one Python file with no dependencies, under the MIT license.
+
+## How it uses llms.txt
+
+- **Finds the pages**: it reads the site's `llms.txt` first, then `sitemap.xml`, then follows links.
+- **Prefers Markdown**: it asks for the Markdown version of each page and converts the HTML when there is none.
+- **Reports what failed**: the last line and `index.json` list every page that could not be downloaded, so a broken link in an `llms.txt` shows up.
+
+## About llms.txt Implementation
+
+Its own `llms.txt` gives the command to run, the output files, the exit codes and the limits, then links to the README, the agent skill and the changelog as plain Markdown.
