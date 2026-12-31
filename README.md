@@ -36,6 +36,7 @@ We organize projects into primary categories (🤖 **AI & ML**, 💻 **Developer
 | ⚡ **LLMs.txt Generator** | Generate llms.txt from sitemap, crawled pages and AI            | [LLMs.txt Generator](https://llmstxtgenerator.co/)                                                            |
 | 🛠 **llmstxt-cli**        | Install llms.txt docs as skills into 35+ AI coding agents       | [npm](https://www.npmjs.com/package/llmstxt-cli) · [README](packages/cli/README.md)                           |
 | 🔍 **QueryRev AI Readiness** | CLI, MCP server and GitHub Action: validate llms.txt and check AI crawler access in robots.txt | [GitHub](https://github.com/QueryRevAI/ai-readiness)                                                          |
+| 📄 **llms.txt & security.txt GEO Studio** | Zero-dependency Python CLI & GitHub Action to generate `llms.txt`/`llms-full.txt`, audit AI crawlers, and validate `llms.txt` + RFC 9116 `security.txt` with SARIF 2.1.0 output | [GitHub](https://github.com/77svene/llms-txt-geo-studio-action) |
 
 <!-- LLMS-LIST:START - Do not remove or modify this section -->
 ## LLM Tools and Resources
