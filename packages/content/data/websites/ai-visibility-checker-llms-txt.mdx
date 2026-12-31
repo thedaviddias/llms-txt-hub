@@ -1,0 +1,23 @@
+---
+name: 'AI Visibility Checker'
+description: 'Free browser-only tool that checks whether AI search crawlers can reach a site: paste robots.txt for per-crawler verdicts and a fixed robots.txt, plus an llms.txt template builder.'
+website: 'https://sangda.github.io/ai-visibility-checker/'
+llmsUrl: 'https://sangda.github.io/ai-visibility-checker/llms.txt'
+category: 'developer-tools'
+publishedAt: '2026-12-30'
+---
+
+# AI Visibility Checker
+
+AI Visibility Checker is a free, browser-only tool that checks whether AI search crawlers can reach a website. Paste a robots.txt and it returns a per-crawler verdict for 10 AI crawlers (OAI-SearchBot, ChatGPT-User, GPTBot, Claude-SearchBot, Claude-User, ClaudeBot, PerplexityBot, Google-Extended, Googlebot and CCBot), the exact matching rule, and a ready-to-paste fixed robots.txt.
+
+## Key Focus Areas
+
+- **Per-crawler robots.txt verdicts**: Matches exact user-agent groups, falls back to `User-agent: *`, and applies longest-path and Allow-wins-ties rules, with some edge-case simplifications.
+- **Fix and template**: Generates a corrected robots.txt from the pasted content, and includes a separate llms.txt template builder that takes site details as input.
+- **Free 15-point checklist**: An interactive AI search readiness checklist covers robots.txt, llms.txt, AI crawler access and content structure.
+- **Local processing**: Pasted text is processed in the browser - no backend, no uploads, no account. The hosted page loads analytics and a hit counter.
+
+## About llms.txt Implementation
+
+The site's `llms.txt` lists the tool, the free checklist and the MIT-licensed source code, then links to the limits and optional paid checklist pack, playbook and manual fix service.
