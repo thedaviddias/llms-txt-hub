@@ -8,7 +8,7 @@ import {
   unlinkSync
 } from 'node:fs'
 import { homedir } from 'node:os'
-import { dirname, join, relative, resolve } from 'node:path'
+import { dirname, isAbsolute, join, relative, sep } from 'node:path'
 
 export interface AgentConfig {
   name: string
@@ -53,9 +53,8 @@ export function sanitizeSlug(slug: string): string {
  * Verify a resolved path stays within the expected parent directory.
  */
 export function assertPathContainment(fullPath: string, parentDir: string): void {
-  const resolved = resolve(fullPath)
-  const expectedParent = resolve(parentDir)
-  if (!resolved.startsWith(`${expectedParent}/`)) {
+  const child = relative(parentDir, fullPath)
+  if (!child || child === '..' || child.startsWith(`..${sep}`) || isAbsolute(child)) {
     throw new Error(`Path traversal detected: "${fullPath}" escapes "${parentDir}"`)
   }
 }
