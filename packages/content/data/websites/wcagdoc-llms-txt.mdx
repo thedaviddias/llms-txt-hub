@@ -14,8 +14,8 @@ WCAGDoc Studio (published by PREPFLORA LTD) is a deterministic PDF accessibility
 
 ## Key Focus Areas
 
-- **4-Gate Machine Verification**: Combines veraPDF 1.30 ISO 14289-1 structural validation (Gate 1), 240-DPI rendered WCAG 1.4.3 color-contrast auditing (Gate 2), forensic semantic MCID text-coverage checks with a >=98% threshold (Gate 3), and visual SSIM parity verification (Gate 4), as documented in `/llms.txt` and archived in our open 3,022-PDF benchmark (`doi:10.5281/zenodo.25660457`).
-- **Ephemeral Zero-Retention Architecture**: Hosted US-West cloud processes public non-PHI PDFs in volatile RAM (`tmpfs`, 0 bytes written to disk, automatic <=30-minute overwrite shred), with an air-gapped Self-Hosted Customer-VPC Docker option for regulated environments.
+- **4-Gate Machine Verification**: Combines veraPDF 1.30 ISO 14289-1 structural validation (Gate 1), 240-DPI rendered WCAG 1.4.3 color-contrast auditing (Gate 2), forensic semantic MCID text-coverage checks with a at least 98% threshold (Gate 3), and visual SSIM parity verification (Gate 4), as documented in `/llms.txt` and archived in our open 3,022-PDF benchmark (`doi:10.5281/zenodo.25660457`).
+- **Ephemeral Zero-Retention Architecture**: Hosted US-West cloud processes public non-PHI PDFs in volatile RAM (`tmpfs`, 0 bytes written to disk, automatic up to 30-minute overwrite shred), with an air-gapped Self-Hosted Customer-VPC Docker option for regulated environments.
 - **Developer API & Remote MCP**: Exposes OpenAPI 3.1 REST endpoints, Markdown content negotiation (`?format=md` / `Accept: text/markdown`), and a Streamable HTTP MCP server (`com.wcagdoc/wcagdoc`) at `https://wcagdoc.com/mcp`.
 
 ## About llms.txt Implementation
