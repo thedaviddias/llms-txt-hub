@@ -1,0 +1,23 @@
+---
+name: 'Gostomat'
+description: 'Guest registration software for Slovenian hosts (AJPES eTurizem), verified tourist tax calculator for 170+ municipalities, and read-only public MCP server.'
+website: 'https://gostomat.si'
+llmsUrl: 'https://gostomat.si/llms.txt'
+llmsFullUrl: 'https://gostomat.si/llms-full.txt'
+category: 'international'
+publishedAt: '2026-12-31'
+---
+
+# Gostomat
+
+Gostomat automates mandatory guest registration to Slovenia's AJPES eTurizem system (ZPPreb-1) and municipal tourist & promotional tax calculations (ZSRT-1) for Slovenian apartments, rooms, holiday homes, camps, and hotels. Guests self-check-in by scanning their ID or passport in 34 languages without storing photos on disk.
+
+## Key Focus Areas
+
+- Public read-only Streamable HTTP MCP server (`https://gostomat.si/mcp`, docs at `https://gostomat.si/ai`) for municipal tourist tax lookups, ZSRT-1 stay calculations, AJPES error decoding, and statutory host rules
+- Verified municipal tourist & 25% promotional tax rates and interactive calculator covering 170+ of Slovenia's 212 municipalities (`/turisticna-taksa`)
+- Searchable AJPES eTurizem error-code lookup (`/vodnik/napake-eturizem`), 34-language pre-arrival guest check-in message generator (`/orodja/sporocilo-za-goste`), and Slovenian/English compliance guides
+
+## About llms.txt Implementation
+
+`https://gostomat.si/llms.txt` indexes Gostomat's public MCP endpoint, deep-link query formats for AI assistants, competitor comparisons, Slovenian and English guides, and all 170+ verified municipality tax pages, while `https://gostomat.si/llms-full.txt` bundles the full statutory reference, tax codes, and AJPES error remediation guide in one Markdown document.
