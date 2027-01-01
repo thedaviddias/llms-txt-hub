@@ -386,7 +386,8 @@ async function installEntries({
       const {
         checksum,
         size,
-        agents: installedTo
+        agents: installedTo,
+        failedAgents
       } = installToAgents({
         projectDir,
         slug: entry.slug,
@@ -410,6 +411,9 @@ async function installEntries({
         }
       })
       spin.succeed(`${entry.name} ${pc.dim(`→ ${installedTo.join(', ')}`)}`)
+      if (failedAgents.length) {
+        p.log.warn(`Could not link ${entry.name} for ${failedAgents.join(', ')}.`)
+      }
       installed++
       installedSlugs.push(entry.slug)
     } catch (err) {
@@ -433,7 +437,7 @@ async function installEntries({
     syncClaudeMd(projectDir)
   }
 
-  p.outro(`Done! Your AI agents now have access to ${installed} documentation skill(s).`)
+  p.outro(`Saved ${installed} documentation skill(s) in .agents/skills.`)
 
   // Telemetry
   track({

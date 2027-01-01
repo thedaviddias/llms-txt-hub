@@ -60,7 +60,7 @@ export async function update(name: string | undefined, options: UpdateOptions): 
 
       const registryEntry = getRegistryEntry(entry.slug)
       if (registryEntry) {
-        const { checksum, size } = installToAgents({
+        const { checksum, size, failedAgents } = installToAgents({
           projectDir,
           slug: entry.slug,
           entry: registryEntry,
@@ -77,6 +77,9 @@ export async function update(name: string | undefined, options: UpdateOptions): 
           updatedSlugs.push(entry.slug)
         }
 
+        if (failedAgents.length) {
+          p.log.warn(`Could not link ${entry.name} for ${failedAgents.join(', ')}.`)
+        }
         addEntry({
           projectDir,
           entry: {

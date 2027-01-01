@@ -1,3 +1,4 @@
+import * as p from '@clack/prompts'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { install } from '../install.js'
 
@@ -23,7 +24,8 @@ const mocks = vi.hoisted(() => {
     installToAgents: vi.fn(() => ({
       checksum: 'checksum',
       size: 12,
-      agents: ['cursor']
+      agents: ['cursor'],
+      failedAgents: [] as string[]
     })),
     track: vi.fn()
   }
@@ -106,6 +108,17 @@ describe('install telemetry', () => {
       value: originalIsTTY
     })
     process.exitCode = undefined
+  })
+
+  it('names agents whose links failed after saving the skill', async () => {
+    mocks.installToAgents.mockReturnValueOnce({
+      checksum: 'checksum',
+      size: 12,
+      agents: ['universal'],
+      failedAgents: ['Cursor']
+    })
+    await install({ names: ['turbo'], options: {} })
+    expect(p.log.warn).toHaveBeenCalledWith(expect.stringContaining('for Cursor.'))
   })
 
   it('records the selected target agents instead of initially detected agents', async () => {
