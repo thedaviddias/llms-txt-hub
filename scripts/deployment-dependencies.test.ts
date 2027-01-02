@@ -1,9 +1,10 @@
-import { readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 
 interface PackageManifest {
   dependencies?: Record<string, string>
   packageManager?: string
+  scripts?: Record<string, string>
 }
 
 interface TurboConfig {
@@ -56,5 +57,30 @@ describe('production deployment dependencies', () => {
 
     expect(manifest.packageManager).toBe('pnpm@10.7.1')
     expect(turboConfig.tasks.build.env).toContain('ENABLE_EXPERIMENTAL_COREPACK')
+  })
+})
+
+describe('repository script entry points', () => {
+  const scriptPathPattern = /(?<![\w./-])scripts\/[\w./-]+\.(?:[cm]?[jt]s|py|sh)\b/g
+  const workflowDirectory = '.github/workflows'
+  const sources = [
+    {
+      content: Object.values(readJson<PackageManifest>('package.json').scripts ?? {}).join('\n'),
+      source: 'package.json'
+    },
+    ...readdirSync(workflowDirectory)
+      .filter(file => /\.ya?ml$/.test(file))
+      .map(file => ({
+        content: readFileSync(`${workflowDirectory}/${file}`, 'utf8'),
+        source: `${workflowDirectory}/${file}`
+      }))
+  ]
+
+  it.each(sources)('$source only runs scripts that exist', ({ content }) => {
+    const missingScripts = (content.match(scriptPathPattern) ?? []).filter(
+      path => !existsSync(path)
+    )
+
+    expect(missingScripts).toEqual([])
   })
 })
