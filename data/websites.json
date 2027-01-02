@@ -16905,5 +16905,15 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.xugj520.cn&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "RankInPublic",
+    "domain": "https://rankinpublic.xyz",
+    "description": "Curated SaaS, AI tool, and indie product launch directory (DR 55) with a zero-auth submission REST API and Streamable HTTP MCP server for AI agents.",
+    "llmsTxtUrl": "https://rankinpublic.xyz/llms.txt",
+    "llmsFullTxtUrl": "https://rankinpublic.xyz/llms-full.txt",
+    "category": "developer-tools",
+    "favicon": "https://www.google.com/s2/favicons?domain=rankinpublic.xyz&sz=128",
+    "publishedAt": "2027-01-02"
   }
 ]
