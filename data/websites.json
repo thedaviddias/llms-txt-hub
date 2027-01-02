@@ -21609,5 +21609,14 @@
     "category": "ai-ml",
     "favicon": "https://www.google.com/s2/favicons?domain=www.xugj520.cn&sz=128",
     "publishedAt": "2026-05-31"
+  },
+  {
+    "name": "Artificial Persona",
+    "domain": "https://artificialpersona.org",
+    "description": "Shared memory, drive, AGENTS.md instructions, SKILL.md skills, and isolated MCP connections across AI apps (ChatGPT, Claude, Cursor, VS Code, Codex).",
+    "llmsTxtUrl": "https://artificialpersona.org/llms.txt",
+    "category": "ai-ml",
+    "favicon": "https://artificialpersona.org/logo-mark.png",
+    "publishedAt": "2027-01-02"
   }
 ]
