@@ -61,7 +61,7 @@ describe('production deployment dependencies', () => {
 })
 
 describe('repository script entry points', () => {
-  const scriptPathPattern = /(?<![\w./-])scripts\/[\w./-]+\.(?:[cm]?[jt]s|py)\b/g
+  const scriptPathPattern = /(?<![\w./-])scripts\/[\w./-]+\.(?:[cm]?[jt]s|py|sh)\b/g
   const workflowDirectory = '.github/workflows'
   const sources = [
     {
