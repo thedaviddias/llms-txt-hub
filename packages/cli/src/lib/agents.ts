@@ -3,6 +3,7 @@ import {
   lstatSync,
   mkdirSync,
   readlinkSync,
+  realpathSync,
   rmSync,
   symlinkSync,
   unlinkSync
@@ -364,7 +365,11 @@ export function createAgentSymlink({ projectDir, slug, agent }: CreateAgentSymli
   if (!existsSync(canonicalPath)) return false
 
   // Create parent directory
-  mkdirSync(dirname(agentSkillPath), { recursive: true })
+  try {
+    mkdirSync(dirname(agentSkillPath), { recursive: true })
+  } catch {
+    return false
+  }
 
   // Remove existing symlink/directory if present (use lstat to detect dangling symlinks)
   try {
@@ -372,7 +377,7 @@ export function createAgentSymlink({ projectDir, slug, agent }: CreateAgentSymli
     if (stat.isSymbolicLink()) {
       const target = readlinkSync(agentSkillPath)
       const expectedTarget = relative(dirname(agentSkillPath), canonicalPath)
-      if (target === expectedTarget) return true
+      if (target === expectedTarget || target === realpathSync(canonicalPath)) return true
       unlinkSync(agentSkillPath)
     } else {
       rmSync(agentSkillPath, { recursive: true, force: true })
@@ -386,8 +391,14 @@ export function createAgentSymlink({ projectDir, slug, agent }: CreateAgentSymli
     symlinkSync(relTarget, agentSkillPath, 'dir')
     return true
   } catch {
-    // Symlink failed (e.g., Windows without dev mode) — skip
-    return false
+    if (process.platform !== 'win32') return false
+    // Directory junctions work without Developer Mode and need an absolute target.
+    try {
+      symlinkSync(realpathSync(canonicalPath), agentSkillPath, 'junction')
+      return true
+    } catch {
+      return false
+    }
   }
 }
 

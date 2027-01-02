@@ -79,6 +79,7 @@ export interface InstallResult {
   checksum: string
   size: number
   agents: string[]
+  failedAgents: string[]
 }
 
 export interface InstallToAgentsInput {
@@ -105,6 +106,7 @@ export function installToAgents({
 }: InstallToAgentsInput): InstallResult {
   const checksum = createHash('sha256').update(content).digest('hex')
   const size = Buffer.byteLength(content, 'utf-8')
+  const failedAgents: string[] = []
   const installedAgents: string[] = []
 
   // 1. Write canonical copy to .agents/skills/<slug>/
@@ -134,13 +136,15 @@ export function installToAgents({
     const linked = createAgentSymlink({ projectDir, slug, agent })
     if (linked) {
       installedAgents.push(agent.name)
+    } else {
+      failedAgents.push(agent.displayName)
     }
   }
 
   // 3. Keep lockfile metadata dir
   mkdirSync(join(projectDir, LLMS_DIR), { recursive: true })
 
-  return { checksum, size, agents: installedAgents }
+  return { checksum, size, agents: installedAgents, failedAgents }
 }
 
 // ── Multi-target remove ─────────────────────────────────────────

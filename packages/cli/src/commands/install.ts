@@ -147,7 +147,8 @@ export async function install({ names, options }: InstallInput): Promise<void> {
       const {
         checksum,
         size,
-        agents: installedTo
+        agents: installedTo,
+        failedAgents
       } = installToAgents({
         projectDir,
         slug: entry.slug,
@@ -172,6 +173,9 @@ export async function install({ names, options }: InstallInput): Promise<void> {
       })
       const agentList = installedTo.join(', ')
       spin2.succeed(`${entry.name} ${pc.dim(`→ ${agentList}`)}`)
+      if (failedAgents.length) {
+        p.log.warn(`Could not link ${entry.name} for ${failedAgents.join(', ')}.`)
+      }
       installed++
       installedSlugs.push(entry.slug)
     } catch (err) {
