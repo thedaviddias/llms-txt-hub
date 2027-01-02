@@ -1,6 +1,6 @@
 ---
 category: 'ecommerce-retail'
-description: 'Compare phone-verified upfront prices for local services in Chicago and Dallas-Fort Worth, then book online. Free MCP server and Price Index dataset.'
+description: 'Book local home services at stated prices; agents can quote and book with a card hold. DFW and Chicago MCP server and price data.'
 llmsFullUrl: 'https://statedprice.com/llms-full.txt'
 llmsUrl: 'https://statedprice.com/llms.txt'
 name: 'StatedPrice'
@@ -10,7 +10,7 @@ website: 'https://statedprice.com/'
 
 # StatedPrice
 
-StatedPrice is a local-services marketplace for Chicago and Dallas-Fort Worth. It covers pest control, house cleaning, HVAC and heating tune-ups, and dog grooming, and every listed price is an upfront price confirmed with the shop by phone, so customers and their AI assistants can compare prices and book online.
+Book local home services at stated prices; agents can quote and book with a card hold. StatedPrice covers house cleaning, pest control, HVAC tune-ups, and dog grooming in DFW and Chicago. Every listed price was confirmed with the shop by phone.
 
 ## What StatedPrice offers
 
@@ -18,7 +18,7 @@ StatedPrice is a local-services marketplace for Chicago and Dallas-Fort Worth. I
 - Shop pages with offers, lead time and policies
 - Guest checkout for bookable prices
 - A public [Price Index](https://statedprice.com/price-index) with free [CSV](https://statedprice.com/api/price-index.csv) and [JSON](https://statedprice.com/api/price-index.json) downloads, also published on [GitHub](https://github.com/nick-vanslooten/statedprice-price-index) under CC BY 4.0
-- A free remote MCP server at https://statedprice.com/mcp (no API key or sign-up) for AI agents
+- A free remote MCP server at https://statedprice.com/mcp (no API key or sign-up) for AI agents, with `search_offers`, `quote_booking`, `create_booking` and `get_booking_status`. Booking returns a Stripe Checkout link where the customer authorizes a card hold.
 
 ## About llms.txt
 
