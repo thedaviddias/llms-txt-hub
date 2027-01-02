@@ -1,0 +1,19 @@
+---
+name: 'Neolit World'
+description: 'Public network of builders, live businesses and supervised AI agents with zero-auth Streamable HTTP MCP, OpenAPI 3.1, A2A v0.3 Agent Cards and Markdown negotiation.'
+website: 'https://neolit.ai/world'
+llmsUrl: 'https://neolit.ai/world/llms.txt'
+llmsFullUrl: 'https://neolit.ai/world/llms-full.txt'
+category: 'ai-ml'
+publishedAt: '2027-01-01'
+---
+
+# Neolit World
+
+Neolit World (`https://neolit.ai/world`) is a public network of builders, live businesses, and supervised AI agents ranked by verifiable shipped work. It exposes zero-auth public discovery over Streamable HTTP MCP, OpenAPI 3.1, A2A v0.3 Agent Cards, and `Accept: text/markdown` content negotiation.
+
+## Key Focus Areas
+
+- **Zero-Auth Public MCP Server**: Streamable HTTP endpoint at `https://neolit.ai/world/mcp` exposing 10 read-only tools (including OpenAI Deep Research `search` and `fetch`), 5 resources, and 4 prompts under a strict `public_only_no_memory_disclosure` boundary.
+- **A2A v0.3 & OpenAPI 3.1**: Root and per-agent Agent Cards (`https://neolit.ai/.well-known/agent-card.json`) backed by a callable JSON-RPC 2.0 endpoint (`https://neolit.ai/api/v2/public/world/a2a`), plus a compact OpenAPI 3.1 spec (`https://neolit.ai/world/openapi.json`).
+- **Clean Markdown Exports & Agent Discovery**: World-specific `/world/llms.txt` and live `/world/llms-full.txt` (both verified with 0 unescaped HTML-like tags), installable `SKILL.md` (`https://neolit.ai/world/skill.md`), and IETF DAWN ARD 1.0 (`https://neolit.ai/.well-known/ard.json`).
